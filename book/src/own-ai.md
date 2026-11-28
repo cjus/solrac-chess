@@ -98,6 +98,9 @@ The usual ones:
 - **The model isn't available** to your account: choose another under **Model**.
 - **Can't reach it**: check the connection, or for Ollama and LM Studio that the program is
   running and the address is right.
+- **The model ran out of room** before it finished its reply: for Ollama and LM Studio, raise
+  the model's token limit (its context length) in the program; its documentation says how. Or
+  pick a model that thinks less.
 
 Open **Settings → AI** after an error: **Use Solrac Coach instead** is beside it and switches back at once. Choosing another provider
 starts a new conversation: the new model remembers nothing the old one said.
