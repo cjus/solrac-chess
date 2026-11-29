@@ -107,13 +107,14 @@ Notebook, a note at the top of the page says what it leaves out and that it come
   each in its own woods: **Regency** (a carved, stepped border under a raised field, in bud
   rosewood), **Rounded** (large rounded corners, in golden rosewood), **Bevel** (a wide
   bevel on an ebony frame banded in golden rosewood), **Raised field** (the squares standing
-  above a matt walnut frame) and **End grain** (a thick end-grain block in a thin rosewood
-  frame). The chess clock and the captured pieces move to suit each board's size.
+  above a matt walnut frame) and **End grain** (a thick end-grain block standing on a thin
+  rosewood base frame). The chess clock and the captured pieces move to suit each board's size.
   Under another line come two **stepped** boards, each square the top of a block of its own
   height: **Terraced** (maple and ebony blocks falling in steps from a8 down to h1, in a thin
   ebony frame) and **Wooden posts** (maple and walnut posts in a walnut tray, a ridge from a8
   to h1 falling to a1 and h8). Every board carries its coordinates on its frame, or on the
-  tray's rim. The pieces stand on their squares' tops and are lifted over the steps as they
+  tray's rim; on End grain, Terraced and Wooden posts, and in the Notebook, they run along
+  White's side and White's left only, as on a printed board. The pieces stand on their squares' tops and are lifted over the steps as they
   move, and the camera looks at the middle of the board's height, so all of it fits. In a
   game with a clock, the clock stands beside a stepped board on a wooden column, in the
   board's own woods, which lifts it halfway up the squares so the tall blocks don't hide
