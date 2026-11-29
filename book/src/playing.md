@@ -78,8 +78,8 @@ back its room; click it again to bring the clock back. The panel's clocks stay e
 Solrac remembers your choice.
 Beside the Terraced and Wooden posts boards, whose squares stand tall, the clock stands on a
 wooden column that lifts it halfway up the squares, so you can see it over them.
-On the 2D board there is no 3D clock; the panel's clocks are the clocks. In the Notebook, two
-sketched analog dials stand in for it (see [The Notebook](#the-notebook)).
+On the 2D board there is no 3D clock; the panel's clocks are the clocks. In the Sketch view, two
+sketched analog dials stand in for it (see [The Sketch view](#the-sketch-view)).
 
 **The analog clock.** **Settings → Chess Set → Clock → Style** swaps the digital clock
 for a wooden one with two dials: choose **Analog**, or click the panel's analog clock button
@@ -231,9 +231,9 @@ Settings → Chess Set. The pieces are drawn again for the size of the board whe
 resize the window. The **Flip** button, or **View → Flip Board**, turns the board over to the
 other side at once. The game's clocks are in the panel, and the camera keys below don't apply.
 
-## The Notebook
+## The Sketch view
 
-**Settings → Chess Set → Main view → Notebook** draws the board and pieces as a page of an
+**Settings → Chess Set → Main view → Sketch** draws the board and pieces as a page of an
 inventor's notebook: in ink on parchment, the pieces hatched by the light falling on them, their
 shadows washed in, and the board ruled on the page, its files and ranks lettered round it in
 ink when **Show board coordinates** is on (or press `L`). Round it are the inventor's notes and studies:
@@ -250,10 +250,10 @@ from the chat are drawn in the page's second ink. On the same page, choose its *
 (**Sepia ink**, **Red chalk** or **Blue paper**), whether its lines **boil**, drawn afresh ten
 times a second like a hand-drawn film, and whether it shows its **Notes and sketches**: turn them
 off for a clean sheet with only the board. **Black and white** (Settings → Environment → Scene) doesn't apply to
-it, and Automatic never picks it. From the Notebook, the panel's **2D** button shows the 2D
-board, and its **3D** button there the 3D board; choose Notebook in Settings to come back.
+it, and Automatic never picks it. From the Sketch view, the panel's **2D** button shows the 2D
+board, and its **3D** button there the 3D board; choose Sketch in Settings to come back.
 
-![The Notebook in a game with a clock: two sketched analog dials beside the board, each with its red flag lifted as its minute hand nears 12](images/notebook-clock.png)
+![The Sketch view in a game with a clock: two sketched analog dials beside the board, each with its red flag lifted as its minute hand nears 12](images/notebook-clock.png)
 
 ## The Floating board
 
