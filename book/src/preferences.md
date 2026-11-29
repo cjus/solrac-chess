@@ -107,12 +107,13 @@ Notebook, a note at the top of the page says what it leaves out and that it come
   each in its own woods: **Regency** (a carved, stepped border under a raised field, in bud
   rosewood), **Rounded** (large rounded corners, in golden rosewood), **Bevel** (a wide
   bevel on an ebony frame banded in golden rosewood), **Raised field** (the squares standing
-  above a matt walnut frame) and **End grain** (a thick block with no frame, so it has no
-  coordinates). The chess clock and the captured pieces move to suit each board's size.
+  above a matt walnut frame) and **End grain** (a thick end-grain block standing on a thin
+  rosewood base frame). The chess clock and the captured pieces move to suit each board's size.
   Under another line come two **stepped** boards, each square the top of a block of its own
-  height: **Terraced** (maple and ebony blocks falling in steps from a8 down to h1) and
-  **Wooden posts** (maple and walnut posts in a walnut tray, a ridge from a8 to h1 falling to
-  a1 and h8). The pieces stand on their squares' tops and are lifted over the steps as they
+  height: **Terraced** (maple and ebony blocks falling in steps from a8 down to h1, in a thin
+  ebony frame) and **Wooden posts** (maple and walnut posts in a walnut tray, a ridge from a8
+  to h1 falling to a1 and h8). Every board carries its coordinates on its frame, or on the
+  tray's rim. The pieces stand on their squares' tops and are lifted over the steps as they
   move, and the camera looks at the middle of the board's height, so all of it fits. In a
   game with a clock, the clock stands beside a stepped board on a wooden column, in the
   board's own woods, which lifts it halfway up the squares so the tall blocks don't hide
@@ -127,8 +128,8 @@ Notebook, a note at the top of the page says what it leaves out and that it come
 - **Light squares** and **Dark squares** (2D board): each from a colour picker with its own
   **Reset**. **Reset board colours** appears once you change either, and puts both back. The
   dark squares' colour is also the colour of the border round the board.
-- **Show board coordinates**: the letters a–h and figures 1–8 round the board, on both boards,
-  on to start. The **L** key and the panel's labels button switch them too.
+- **Show board coordinates**: the letters a–h and figures 1–8 round the board, on every board
+  and in every main view (the Notebook letters them in ink round its board), on to start. The **L** key and the panel's labels button switch them too.
 - **Style** (3D board): which chess clock stands beside the board in a game with a clock.
   **Digital** is the usual one. **Analog** is a wooden clock with two dials, whose hands, flags
   and buttons follow the game (see [Playing a game](playing.md)).
