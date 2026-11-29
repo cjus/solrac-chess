@@ -25,7 +25,7 @@ Every key Solrac answers to. Press **F1** in Solrac for the same list. Keys are 
 
 ## Camera
 
-These work only while the 3D camera is unlocked (the panel's **Lock** button), and not while the move list, Engine Thinking or a text box has the keys. On the 2D board use the panel's **Flip** button or **View → Flip Board**.
+These work on the 3D board, but not while the move list, Engine Thinking or a text box has the keys. On the 2D board use the panel's **Flip** button or **View → Flip Board**.
 
 - **← → ↑ ↓**: Turn and tilt the camera, a step a press, continuously while held
 - **F**: Flip the board

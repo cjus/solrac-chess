@@ -8,6 +8,9 @@ Click a piece, then a square, or drag it. A dragged piece lifts off the board an
 pointer. If you let go on a square it can't reach, it glides back. Castle by moving the king two
 squares or onto its rook.
 
+On an iPad, tap instead of click, and drag with a finger. With a keyboard's trackpad or a mouse,
+the iPad works as a computer does: click, drag, and scroll with two fingers.
+
 The board marks what matters. The square you picked is lit, a dot shows each quiet move the
 piece can make and a ring shows each capture. The last move is lit, and so is a king in check.
 
@@ -73,13 +76,17 @@ The panel shows both clocks, White's beside Black's, with who plays each side an
 control. The side whose time is running is lit, and a time below ten seconds turns red and shows
 tenths. The 3D clock on the table shows the same times, with a lamp on the running side and a
 flag that falls at 0:00. It takes no clicks. You can also move it with **Settings → Clock Position**.
+The panel's chess clock button hides it, and the board, the captured pieces and the camera take
+back its room; click it again to bring the clock back. The panel's clocks stay either way, and
+Solrac remembers your choice.
 Beside the Terraced and Wooden posts boards, whose squares stand tall, the clock stands on a
 wooden column that lifts it halfway up the squares, so you can see it over them.
-On the 2D board there is no 3D clock; the panel's clocks are the clocks. In the Notebook, two
-sketched analog dials stand in for it (see [The Notebook](#the-notebook)).
+On the 2D board there is no 3D clock; the panel's clocks are the clocks. In the Sketch view, two
+sketched analog dials stand in for it (see [The Sketch view](#the-sketch-view)).
 
-**The analog clock.** **Settings → Chess Set → Chess clock → Style** swaps the digital clock
-for a wooden one with two dials: choose **Analog**. Each dial shows its side's time left the
+**The analog clock.** **Settings → Chess Set → Clock → Style** swaps the digital clock
+for a wooden one with two dials: choose **Analog**, or click the panel's analog clock button
+(lit while the analog clock stands there; click it again for the digital one). Each dial shows its side's time left the
 old way, as the hands' way to 12 o'clock: a 5-minute game starts at 11:55, and the time runs
 out at 12. The hands sweep while that side's time runs, its small second hand too, and an
 increment turns them back. A red flag by the 11 is lifted by the minute hand in the last
@@ -227,11 +234,12 @@ Settings → Chess Set. The pieces are drawn again for the size of the board whe
 resize the window. The **Flip** button, or **View → Flip Board**, turns the board over to the
 other side at once. The game's clocks are in the panel, and the camera keys below don't apply.
 
-## The Notebook
+## The Sketch view
 
-**Settings → Chess Set → Main view → Notebook** draws the board and pieces as a page of an
+**Settings → Chess Set → Main view → Sketch** draws the board and pieces as a page of an
 inventor's notebook: in ink on parchment, the pieces hatched by the light falling on them, their
-shadows washed in, and the board ruled on the page. Round it are the inventor's notes and studies:
+shadows washed in, and the board ruled on the page, its files and ranks lettered round it in
+ink when **Show board coordinates** is on (or press `L`). Round it are the inventor's notes and studies:
 gears and pulleys, an aerial screw, birds in flight, chess pieces turned on a lathe, an armoured
 car and a wing, drafted with dimensions, lettered callouts and scales. Zoom out or turn the camera
 to see them all. The room and the table aren't drawn. In a game with a clock, the 3D clock is
@@ -245,10 +253,10 @@ from the chat are drawn in the page's second ink. On the same page, choose its *
 (**Sepia ink**, **Red chalk** or **Blue paper**), whether its lines **boil**, drawn afresh ten
 times a second like a hand-drawn film, and whether it shows its **Notes and sketches**: turn them
 off for a clean sheet with only the board. **Black and white** (Settings → Environment → Scene) doesn't apply to
-it, and Automatic never picks it. From the Notebook, the panel's **2D** button shows the 2D
-board, and its **3D** button there the 3D board; choose Notebook in Settings to come back.
+it, and Automatic never picks it. From the Sketch view, the panel's **2D** button shows the 2D
+board, and its **3D** button there the 3D board; choose Sketch in Settings to come back.
 
-![The Notebook in a game with a clock: two sketched analog dials beside the board, each with its red flag lifted as its minute hand nears 12](images/notebook-clock.png)
+![The Sketch view in a game with a clock: two sketched analog dials beside the board, each with its red flag lifted as its minute hand nears 12](images/notebook-clock.png)
 
 ## The Floating board
 
@@ -274,20 +282,19 @@ board; choose Floating board in Settings to come back.
 
 ## The camera
 
-On an iPad the camera has no lock: put two fingers on the board and drag them to orbit, twist
+On an iPad, put two fingers on the board and drag them to orbit, twist
 them to turn the board round, and pinch to zoom. Tap twice with two fingers to return to the
-usual view. **Zoom to Fit** in **Actions** zooms in as far as the board allows.
+usual view. With a trackpad, scroll with two fingers over the board to orbit. **Zoom to Fit**
+in **Actions** zooms in as far as the board allows.
 
-On a computer, the camera is locked when Solrac starts, and stays locked each time: the panel's **Lock** button
-unlocks it (the button is lit while locked). Unlocked, right-drag or scroll with two fingers to
-orbit, and use the wheel or pinch to zoom. You can zoom out to about one and a half times the
+On a computer, right-drag or scroll with two fingers to orbit, and use the wheel or pinch to
+zoom. You can zoom out to about one and a half times the
 distance at which the board fits, no farther, so the board stays large enough to play on. The
 arrow keys steer it, one step a press and
 continuously while held. `F` flips the board, `Z` zooms to fit and `R` returns to the usual view.
-All of these keys work only while the camera is unlocked.
 
-Without unlocking, **Flip** (the panel's button, or **View → Flip Board**) always works, and so
-does `L`, which shows or hides the labels round the board. **Tab** hides the whole interface:
+**Flip** (the panel's button beside **2D**, or **View → Flip Board**) turns the camera slowly
+round to the other side, and `L` shows or hides the labels round the board. **Tab** hides the whole interface:
 the panel, the menu bar and the chat strip. Press it again to bring them back; what you were
 typing in the chat is still there.
 
