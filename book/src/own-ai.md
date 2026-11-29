@@ -101,6 +101,8 @@ The usual ones:
 - **The model ran out of room** before it finished its reply: for Ollama and LM Studio, raise
   the model's token limit (its context length) in the program; its documentation says how. Or
   pick a model that thinks less.
+- **The model asked for a tool Solrac doesn't have**: it got Solrac's controls wrong, which some
+  models do now and then. Try again, or choose another model under **Model**.
 
 Open **Settings → AI** after an error: **Use Solrac Coach instead** is beside it and switches back at once. Choosing another provider
 starts a new conversation: the new model remembers nothing the old one said.
