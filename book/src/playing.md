@@ -231,7 +231,8 @@ other side at once. The game's clocks are in the panel, and the camera keys belo
 
 **Settings → Chess Set → Main view → Notebook** draws the board and pieces as a page of an
 inventor's notebook: in ink on parchment, the pieces hatched by the light falling on them, their
-shadows washed in, and the board ruled on the page. Round it are the inventor's notes and studies:
+shadows washed in, and the board ruled on the page, its files and ranks lettered round it in
+ink when **Show board coordinates** is on (or press `L`). Round it are the inventor's notes and studies:
 gears and pulleys, an aerial screw, birds in flight, chess pieces turned on a lathe, an armoured
 car and a wing, drafted with dimensions, lettered callouts and scales. Zoom out or turn the camera
 to see them all. The room and the table aren't drawn. In a game with a clock, the 3D clock is
