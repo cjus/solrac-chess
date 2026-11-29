@@ -8,6 +8,9 @@ Click a piece, then a square, or drag it. A dragged piece lifts off the board an
 pointer. If you let go on a square it can't reach, it glides back. Castle by moving the king two
 squares or onto its rook.
 
+On an iPad, tap instead of click, and drag with a finger. With a keyboard's trackpad or a mouse,
+the iPad works as a computer does: click, drag, and scroll with two fingers.
+
 The board marks what matters. The square you picked is lit, a dot shows each quiet move the
 piece can make and a ring shows each capture. The last move is lit, and so is a king in check.
 
@@ -281,7 +284,7 @@ board; choose Floating board in Settings to come back.
 
 On an iPad, put two fingers on the board and drag them to orbit, twist
 them to turn the board round, and pinch to zoom. Tap twice with two fingers to return to the
-usual view. **Zoom to Fit** in **Actions** zooms in as far as the board allows.
+usual view. With a trackpad, scroll with two fingers over the board to orbit. **Zoom to Fit** in **Actions** zooms in as far as the board allows.
 
 On a computer, right-drag or scroll with two fingers to orbit, and use the wheel or pinch to
 zoom. You can zoom out to about one and a half times the
