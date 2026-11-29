@@ -23,12 +23,12 @@ board, but not on Chess Set or Environment, so you can see your changes as you m
 
 Settings shows only what works with the board you are using, and says so. With the 2D board,
 Environment has only **User Interface** and **Sounds**, and Chess Set has no 3D chess set or
-chess clock. In the Notebook and on the Floating board, Environment has the same two tabs, and
+chess clock. In the Sketch view and on the Floating board, Environment has the same two tabs, and
 Chess Set has no chess clock. A note at the top of the page names the board you are using and
 what comes back when you switch to the 3D board. The View and Settings menus leave out the
-camera, Environment and Clock Position with the 2D board; the Notebook and the Floating board
+camera, Environment and Clock Position with the 2D board; the Sketch view and the Floating board
 keep the camera. If you are on Scene, Table and floor or Lighting when you switch to the 2D
-board, the Notebook or the Floating board, Settings moves you to User Interface.
+board, the Sketch view or the Floating board, Settings moves you to User Interface.
 
 Solrac also remembers the size of its window. If the screen is too small for it, Solrac
 shrinks the window to fit, keeping its shape, and remembers that size instead.
@@ -73,29 +73,29 @@ Under **Chess puzzles** (not on an iPad, which has the starter set):
 ![Settings, the Chess Set page with the 2D board](images/preferences-chess-set-2d.png)
 
 Two columns: **Board**, and **Chess clock** (3D board only). With the 2D board, or in the
-Notebook, a note at the top of the page says what it leaves out and that it comes back on the
+Sketch view, a note at the top of the page says what it leaves out and that it comes back on the
 3D board.
 
 - **Main view**: **Automatic**, **3D board** (the photographic board and pieces, the choice to start), **2D board**
-  (a large flat board, see [Playing a game](playing.md)), **Notebook** (the board and pieces
+  (a large flat board, see [Playing a game](playing.md)), **Sketch** (the board and pieces
   drawn in ink on parchment, as a page of an inventor's notebook) or **Floating board** (the
   board afloat in a daytime sky, as an optical illusion: Solrac's pieces hang beneath it and
   yours stand on it). A line under
   it says what Automatic chose. Automatic picks the 2D board on a computer with a weak graphics
-  card, and never the Notebook or the Floating board; see
+  card, and never the Sketch view or the Floating board; see
   [On a slower computer](slow-computers.md).
-- **Paper and ink** (Notebook): **Sepia ink** (brown iron-gall ink on parchment, to start),
+- **Paper and ink** (Sketch view): **Sepia ink** (brown iron-gall ink on parchment, to start),
   **Red chalk** (on cream paper) or **Blue paper** (grey metalpoint on blue paper, washed in
   brown).
-- **Boiling lines** (Notebook): each line is drawn afresh ten times a second, so the drawing
+- **Boiling lines** (Sketch view): each line is drawn afresh ten times a second, so the drawing
   shimmers as a hand-drawn film does. Off to start.
-- **Notes and sketches** (Notebook): the inventor's written notes and drafted studies round the
+- **Notes and sketches** (Sketch view): the inventor's written notes and drafted studies round the
   board. Turn them off for a clean sheet with only the board. On to start.
-- **Chess set** (3D board, Notebook and Floating board): **Classic wood** (to start), **Ebony + maple** or **Medieval pewter**, each
+- **Chess set** (3D board, Sketch view and Floating board): **Classic wood** (to start), **Ebony + maple** or **Medieval pewter**, each
   its pieces on its own board. **Medieval pewter** is a set of cast figures (a king with his
   sword, a queen, a bishop with his crozier, an armoured warhorse and a brick tower) in
   polished and blackened pewter on oak. Hover a set to read what it is made of.
-- **Pieces** and **Board** (3D board, Floating board and Notebook, which draws the pieces on a
+- **Pieces** and **Board** (3D board, Floating board and Sketch view, which draws the pieces on a
   board of its own): any pieces on any board, say the Medieval pewter figures on the maple and ebony board. **Pieces** has three more sets of pieces besides the
   three sets': **Jade + black** and **Carrara + Nero**, the Classic pieces' shapes in stone,
   and **1852 Staunton**, the heavier Staunton of the first sets, with its carved knight, in
@@ -117,7 +117,7 @@ Notebook, a note at the top of the page says what it leaves out and that it come
   move, and the camera looks at the middle of the board's height, so all of it fits. In a
   game with a clock, the clock stands beside a stepped board on a wooden column, in the
   board's own woods, which lifts it halfway up the squares so the tall blocks don't hide
-  it. The Notebook draws the pieces on its flat board as usual, and the Floating board draws a
+  it. The Sketch view draws the pieces on its flat board as usual, and the Floating board draws a
   stepped board thin, its steps with it.
 
   ![The Terraced and Wooden posts boards](images/stepped-boards.png)
@@ -129,7 +129,7 @@ Notebook, a note at the top of the page says what it leaves out and that it come
   **Reset**. **Reset board colours** appears once you change either, and puts both back. The
   dark squares' colour is also the colour of the border round the board.
 - **Show board coordinates**: the letters a–h and figures 1–8 round the board, on every board
-  and in every main view (the Notebook letters them in ink round its board), on to start. The **L** key and the panel's labels button switch them too.
+  and in every main view (the Sketch view letters them in ink round its board), on to start. The **L** key and the panel's labels button switch them too.
 - **Style** (3D board): which chess clock stands beside the board in a game with a clock.
   **Digital** is the usual one. **Analog** is a wooden clock with two dials, whose hands, flags
   and buttons follow the game (see [Playing a game](playing.md)).
@@ -147,7 +147,7 @@ Notebook, a note at the top of the page says what it leaves out and that it come
 
 How Solrac looks and sounds around the game, in five tabs: **Scene** (with black and white),
 **Table and floor** and **Lighting** for the 3D board's look, **User Interface** for the text,
-the graphics and the panels, and **Sounds**. With the 2D board, in the Notebook and on the
+the graphics and the panels, and **Sounds**. With the 2D board, in the Sketch view and on the
 Floating board, Environment has only User Interface and Sounds, with a note saying why; the 2D
 board's **Background** is on Chess Set.
 
@@ -181,7 +181,7 @@ sees in the colours. **Grit** is punchy, with deep blacks, bright whites and coa
 high-contrast film. **Selenium** has cool purple-black shadows and neutral whites, like a toned
 fine-art print. **Film** has a gentle curve, fine grain and faintly warm paper. **Mono +
 sharpen** is Mono with its fine detail sharpened. Only the 3D board turns grey: the panels, the
-menus and the chat stay in colour, and so do the 2D board, the Notebook and the Engine Mind
+menus and the chat stay in colour, and so do the 2D board, the Sketch view and the Engine Mind
 view. The arrows and marks on the board turn grey with it; they still show by their brightness
 and shape. The grain of Grit and Film stands still: the same pattern on every frame, whether
 the board moves or not.
@@ -271,9 +271,9 @@ Captions.
 - **Avatar**: **Male**, **Female** or **Neutral** Solrac, shown at the top of the panel and on
   the title screen. A picture of it sits beside the choices.
 - **Animate Solrac**: on to start. Turn it off and the avatar shows only stills, awake or asleep.
-- **Show Solrac in the panel** (not on an iPad): on to start. Turn it off and the panel starts
-  with its row of buttons, leaving more room below; Solrac's face still shows in the chat bar.
-  On an iPad the panel on the right has no avatar: Solrac's face is in the chat bar.
+- **Show Solrac in the panel**: on to start. Turn it off and the panel starts with its row of
+  buttons (on an iPad, with how strongly Solrac plays), leaving more room below; Solrac's face
+  still shows in the chat bar.
 
 **Explanation**
 
