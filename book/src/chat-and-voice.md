@@ -43,7 +43,7 @@ kept. The chat can also have a window of its own (see below).
   player's when there is none). If a reply still names a move the analysis didn't give, a
   note under it says so.
 - It can turn, tilt, zoom and fit the camera or face a side, and change the clock, strength,
-  think time, lights, environment, sound and voice, labels, the camera lock and the panel.
+  think time, lights, environment, sound and voice, labels and the panel.
 - It can take back, offer or answer a draw, copy the position or the game, save or load a game
   from text, step through a game, and play on from a position.
 - When it describes a line, it **plays it out on the board** with arrows and rings, timed to
