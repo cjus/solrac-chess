@@ -22,13 +22,14 @@ wide, the row scrolls sideways. **Done** (or Esc on a keyboard) puts it away. Th
 board, but not on Chess Set or Environment, so you can see your changes as you make them.
 
 Settings shows only what works with the board you are using, and says so. With the 2D board,
-Environment has only **User Interface** and **Sounds**, and Chess Set has no 3D chess set or
-chess clock. In the Sketch view and on the Floating board, Environment has the same two tabs, and
-Chess Set has no chess clock. A note at the top of the page names the board you are using and
+Environment has **Scene** (with only Black and white on it), **User Interface** and **Sounds**,
+and Chess Set has no 3D chess set or chess clock. In the Sketch view and on the Floating board,
+Environment has only User Interface and Sounds, and Chess Set has no chess clock. A note at the top of the page names the board you are using and
 what comes back when you switch to the 3D board. The View and Settings menus leave out the
 camera, Environment and Clock Position with the 2D board; the Sketch view and the Floating board
-keep the camera. If you are on Scene, Table and floor or Lighting when you switch to the 2D
-board, the Sketch view or the Floating board, Settings moves you to User Interface.
+keep the camera. If you are on a tab the board you switch to leaves out, Settings moves you to
+its first tab: Scene with the 2D board, User Interface in the Sketch view and on the Floating
+board.
 
 Solrac also remembers the size of its window. If the screen is too small for it, Solrac
 shrinks the window to fit, keeping its shape, and remembers that size instead.
@@ -147,11 +148,11 @@ Sketch view, a note at the top of the page says what it leaves out and that it c
 
 How Solrac looks and sounds around the game, in five tabs: **Scene** (with black and white),
 **Table and floor** and **Lighting** for the 3D board's look, **User Interface** for the text,
-the graphics and the panels, and **Sounds**. With the 2D board, in the Sketch view and on the
-Floating board, Environment has only User Interface and Sounds, with a note saying why; the 2D
-board's **Background** is on Chess Set.
+the graphics and the panels, and **Sounds**. With the 2D board, Environment has Scene with only
+Black and white on it, User Interface and Sounds; in the Sketch view and on the Floating board,
+only User Interface and Sounds. A note says why. The 2D board's **Background** is on Chess Set.
 
-![Settings, Environment with the 2D board: User Interface and Sounds, and the note](images/preferences-environment-2d.png)
+![Settings, Environment with the 2D board: Scene with Black and white, User Interface and Sounds, and the note](images/preferences-environment-2d.png)
 
 ### Scene {#scene}
 
@@ -175,14 +176,15 @@ With **Room paint**, the room is a wall of your own colour, and more controls ap
 - **Colour in the light**: from 0 to 100 % (25 % to start), how much of the wall's colour
   reaches the board and the pieces' lacquer.
 
-**Black and white** draws the 3D board in black and white, at either quality. **Off** (to
+**Black and white** draws the board in black and white: the 3D board at either quality, and the
+2D board with its background and pieces. **Off** (to
 start) keeps it in colour. **Mono** is plain black and white: the brightness your eye already
 sees in the colours. **Grit** is punchy, with deep blacks, bright whites and coarse grain, like
 high-contrast film. **Selenium** has cool purple-black shadows and neutral whites, like a toned
 fine-art print. **Film** has a gentle curve, fine grain and faintly warm paper. **Mono +
-sharpen** is Mono with its fine detail sharpened. Only the 3D board turns grey: the panels, the
-menus and the chat stay in colour, and so do the 2D board, the Sketch view and the Engine Mind
-view. The arrows and marks on the board turn grey with it; they still show by their brightness
+sharpen** is Mono with its fine detail sharpened (on the 2D board, whose drawings are already
+sharp, it is Mono). Only the board turns grey: the panels, the menus and the chat stay in
+colour, and so do the Sketch view and the Engine Mind view. The arrows and marks on the board turn grey with it; they still show by their brightness
 and shape. The grain of Grit and Film stands still: the same pattern on every frame, whether
 the board moves or not.
 
