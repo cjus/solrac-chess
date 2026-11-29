@@ -305,7 +305,9 @@ Captions.
 
 - **Avatar**: **Male**, **Female** or **Neutral** Solrac, shown at the top of the panel and on
   the title screen. A picture of it sits beside the choices.
-- **Animate Solrac**: on to start. Turn it off and the avatar shows only stills, awake or asleep.
+- **Animate Solrac**: on to start. Turn it off and the avatar shows only stills, awake or asleep,
+  and the panels, the menu bar and the chat strip appear and disappear at once instead of
+  sliding, as Engine Mind's view does.
 - **Show Solrac in the panel**: on to start. Turn it off and the panel starts with its row of
   buttons (on an iPad, with how strongly Solrac plays), leaving more room below; Solrac's face
   still shows in the chat bar.
