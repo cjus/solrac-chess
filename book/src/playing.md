@@ -284,7 +284,8 @@ board; choose Floating board in Settings to come back.
 
 On an iPad, put two fingers on the board and drag them to orbit, twist
 them to turn the board round, and pinch to zoom. Tap twice with two fingers to return to the
-usual view. With a trackpad, scroll with two fingers over the board to orbit. **Zoom to Fit** in **Actions** zooms in as far as the board allows.
+usual view. With a trackpad, scroll with two fingers over the board to orbit. **Zoom to Fit**
+in **Actions** zooms in as far as the board allows.
 
 On a computer, right-drag or scroll with two fingers to orbit, and use the wheel or pinch to
 zoom. You can zoom out to about one and a half times the
