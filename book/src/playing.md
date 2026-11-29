@@ -81,7 +81,7 @@ wooden column that lifts it halfway up the squares, so you can see it over them.
 On the 2D board there is no 3D clock; the panel's clocks are the clocks. In the Notebook, two
 sketched analog dials stand in for it (see [The Notebook](#the-notebook)).
 
-**The analog clock.** **Settings → Chess Set → Chess clock → Style** swaps the digital clock
+**The analog clock.** **Settings → Chess Set → Clock → Style** swaps the digital clock
 for a wooden one with two dials: choose **Analog**, or click the panel's analog clock button
 (lit while the analog clock stands there; click it again for the digital one). Each dial shows its side's time left the
 old way, as the hands' way to 12 o'clock: a 5-minute game starts at 11:55, and the time runs
