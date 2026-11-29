@@ -73,13 +73,17 @@ The panel shows both clocks, White's beside Black's, with who plays each side an
 control. The side whose time is running is lit, and a time below ten seconds turns red and shows
 tenths. The 3D clock on the table shows the same times, with a lamp on the running side and a
 flag that falls at 0:00. It takes no clicks. You can also move it with **Settings → Clock Position**.
+The panel's chess clock button hides it, and the board, the captured pieces and the camera take
+back its room; click it again to bring the clock back. The panel's clocks stay either way, and
+Solrac remembers your choice.
 Beside the Terraced and Wooden posts boards, whose squares stand tall, the clock stands on a
 wooden column that lifts it halfway up the squares, so you can see it over them.
 On the 2D board there is no 3D clock; the panel's clocks are the clocks. In the Sketch view, two
 sketched analog dials stand in for it (see [The Sketch view](#the-sketch-view)).
 
-**The analog clock.** **Settings → Chess Set → Chess clock → Style** swaps the digital clock
-for a wooden one with two dials: choose **Analog**. Each dial shows its side's time left the
+**The analog clock.** **Settings → Chess Set → Clock → Style** swaps the digital clock
+for a wooden one with two dials: choose **Analog**, or click the panel's analog clock button
+(lit while the analog clock stands there; click it again for the digital one). Each dial shows its side's time left the
 old way, as the hands' way to 12 o'clock: a 5-minute game starts at 11:55, and the time runs
 out at 12. The hands sweep while that side's time runs, its small second hand too, and an
 increment turns them back. A red flag by the 11 is lifted by the minute hand in the last
@@ -275,20 +279,18 @@ board; choose Floating board in Settings to come back.
 
 ## The camera
 
-On an iPad the camera has no lock: put two fingers on the board and drag them to orbit, twist
+On an iPad, put two fingers on the board and drag them to orbit, twist
 them to turn the board round, and pinch to zoom. Tap twice with two fingers to return to the
 usual view. **Zoom to Fit** in **Actions** zooms in as far as the board allows.
 
-On a computer, the camera is locked when Solrac starts, and stays locked each time: the panel's **Lock** button
-unlocks it (the button is lit while locked). Unlocked, right-drag or scroll with two fingers to
-orbit, and use the wheel or pinch to zoom. You can zoom out to about one and a half times the
+On a computer, right-drag or scroll with two fingers to orbit, and use the wheel or pinch to
+zoom. You can zoom out to about one and a half times the
 distance at which the board fits, no farther, so the board stays large enough to play on. The
 arrow keys steer it, one step a press and
 continuously while held. `F` flips the board, `Z` zooms to fit and `R` returns to the usual view.
-All of these keys work only while the camera is unlocked.
 
-Without unlocking, **Flip** (the panel's button, or **View → Flip Board**) always works, and so
-does `L`, which shows or hides the labels round the board. **Tab** hides the whole interface:
+**Flip** (the panel's button beside **2D**, or **View → Flip Board**) turns the camera slowly
+round to the other side, and `L` shows or hides the labels round the board. **Tab** hides the whole interface:
 the panel, the menu bar and the chat strip. Press it again to bring them back; what you were
 typing in the chat is still there.
 

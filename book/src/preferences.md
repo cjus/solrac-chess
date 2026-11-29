@@ -1,35 +1,43 @@
 # Settings, page by page
 
-Open Settings with ⌘, (**Solrac → Settings...**), or with **Settings → All Settings...**. On an
+Open Settings with ⌘, or **Settings → All Settings...**. On an
 iPad, choose **Settings…** in the menus on the left. Changes take hold at once and are
 remembered.
 
 Settings has a list of pages down its left side: Game, Chess Set, Environment, Avatar, AI,
 Account, Licence (Purchases in the App Store versions) and Network. Click or tap one to show it.
 Environment has five tabs across its top: **Scene**, **Table and floor**, **Lighting**, **User
-Interface** and **Sounds**. It opens on its first tab each time. A **?** at the top of each page
-opens the part of this page about it, or on Environment, about the tab showing. Solrac Help,
+Interface** and **Sounds**, and Chess Set four: **Pieces**, **Board**, **Table and floor** and
+**Clock**. Each opens on its first tab each time. A **?** at the top of each page opens the part
+of this page about it, or on Environment and Chess Set, about the tab showing.
+
+Some changes take a moment to arrive: a painted environment (the clouds take a few seconds),
+or another chess set, board, table or floor, and the analog clock the first time. The board
+keeps its old look meanwhile, and a small spinning pawn at the top of the board says what is
+coming, such as "Changing the environment", until it is there. Solrac Help,
 the keyboard shortcuts, Feedback and About are in the menus: the **Help** and **Solrac** menus
 on a computer, the menus on the left on an iPad.
 
 On a Mac, Windows or Linux, Settings is a window you can move and leave open while you play. On
 an iPad it is a small sheet, half the window's height, that opens in the middle of the window's
-height just right of the menus' words (at the left side when they are hidden), so most of the
-board stays in view; its page scrolls, and dragging the bar along its top moves it anywhere. It
-shows the list of pages first: tap one to open it, and **‹ Settings** to go back to the list.
-Environment's tabs are a row of buttons across the sheet; if a larger text size makes them too
-wide, the row scrolls sideways. **Done** (or Esc on a keyboard) puts it away. The sheet dims the
+height just right of the menus' words (at the left side when they are hidden). The board makes
+room for it, moving over and shrinking while Settings is open so the sheet never covers it, and
+takes its room back when you close Settings. The sheet's page scrolls, and dragging the bar
+along its top moves it anywhere. It shows the list of pages first: tap one to open it, and
+**‹ Settings** to go back to the list. Environment's and Chess Set's tabs are names across the
+sheet, the one shown underlined, as in the panel on the right; if a larger text size makes them
+too wide, the row scrolls sideways. **Done** (or Esc on a keyboard) puts it away. The sheet dims the
 board, but not on Chess Set or Environment, so you can see your changes as you make them.
 
 Settings shows only what works with the board you are using, and says so. With the 2D board,
 Environment has **Scene** (with only Black and white on it), **User Interface** and **Sounds**,
-and Chess Set has no 3D chess set or chess clock. In the Sketch view and on the Floating board,
-Environment has only User Interface and Sounds, and Chess Set has no chess clock. A note at the top of the page names the board you are using and
+and Chess Set only **Board**. In the Sketch view and on the Floating board, Environment has only
+User Interface and Sounds, and Chess Set has **Pieces** and **Board**. A note at the top of the page names the board you are using and
 what comes back when you switch to the 3D board. The View and Settings menus leave out the
 camera, Environment and Clock Position with the 2D board; the Sketch view and the Floating board
-keep the camera. If you are on a tab the board you switch to leaves out, Settings moves you to
-its first tab: Scene with the 2D board, User Interface in the Sketch view and on the Floating
-board.
+keep the camera. If you are on an Environment tab the board you switch to leaves out, Settings
+moves you to its first tab (Scene with the 2D board, User Interface in the Sketch view and on
+the Floating board); on Chess Set, from a tab that board doesn't have, to Board.
 
 Solrac also remembers the size of its window. If the screen is too small for it, Solrac
 shrinks the window to fit, keeping its shape, and remembers that size instead.
@@ -73,9 +81,30 @@ Under **Chess puzzles** (not on an iPad, which has the starter set):
 
 ![Settings, the Chess Set page with the 2D board](images/preferences-chess-set-2d.png)
 
-Two columns: **Board**, and **Chess clock** (3D board only). With the 2D board, or in the
-Sketch view, a note at the top of the page says what it leaves out and that it comes back on the
-3D board.
+Four tabs: **Pieces**, **Board**, **Table and floor** and **Clock**. Chess Set opens on its
+first tab each time. With the 2D board, in the Sketch view or on the Floating board, it shows only
+the tabs that board uses, and a note at the top of the page says what it leaves out and that it
+comes back on the 3D board.
+
+### Pieces {#pieces}
+
+- **Chess set**: **Classic wood** (to start), **Ebony + maple** or **Medieval pewter**, each
+  its pieces on its own board. **Medieval pewter** is a set of cast figures (a king with his
+  sword, a queen, a bishop with his crozier, an armoured warhorse and a brick tower) in
+  polished and blackened pewter on oak. Hover a set to read what it is made of.
+- **Pieces**: any set's pieces, on any board (choose the board on the **Board** tab), say the
+  Medieval pewter figures on the maple and ebony board. Besides the three sets' pieces there
+  are **Jade + black** and **Carrara + Nero**, the Classic pieces' shapes in stone, and **1852
+  Staunton**, the heavier Staunton of the first sets, with its carved knight, in boxwood and
+  ebony. Choosing a **Chess set** sets the pieces and the board; when they come from different
+  sets, **Chess set** says **Custom**. Some pieces are hard to tell from some squares (the
+  pewter figures on maple, say), and then an orange line under the menus says so: "These pieces
+  are hard to see on these squares." You can still play with them.
+
+The Sketch view draws the pieces in ink, and the Floating board hangs them from the board, so both
+have this tab; the 2D board draws its own pieces, coloured on its **Board** tab.
+
+### Board {#board}
 
 - **Main view**: **Automatic**, **3D board** (the photographic board and pieces, the choice to start), **2D board**
   (a large flat board, see [Playing a game](playing.md)), **Sketch** (the board and pieces
@@ -92,19 +121,8 @@ Sketch view, a note at the top of the page says what it leaves out and that it c
   shimmers as a hand-drawn film does. Off to start.
 - **Notes and sketches** (Sketch view): the inventor's written notes and drafted studies round the
   board. Turn them off for a clean sheet with only the board. On to start.
-- **Chess set** (3D board, Sketch view and Floating board): **Classic wood** (to start), **Ebony + maple** or **Medieval pewter**, each
-  its pieces on its own board. **Medieval pewter** is a set of cast figures (a king with his
-  sword, a queen, a bishop with his crozier, an armoured warhorse and a brick tower) in
-  polished and blackened pewter on oak. Hover a set to read what it is made of.
-- **Pieces** and **Board** (3D board, Floating board and Sketch view, which draws the pieces on a
-  board of its own): any pieces on any board, say the Medieval pewter figures on the maple and ebony board. **Pieces** has three more sets of pieces besides the
-  three sets': **Jade + black** and **Carrara + Nero**, the Classic pieces' shapes in stone,
-  and **1852 Staunton**, the heavier Staunton of the first sets, with its carved knight, in
-  boxwood and ebony. Choosing a **Chess set** sets both; when they come from different sets,
-  **Chess set** says **Custom**. Some pieces are hard to tell
-  from some squares (the pewter figures on maple, say), and then an orange line under the menus says
-  so: "These pieces are hard to see on these squares." You can still play with them.
-  Below the sets' boards, under a line, **Board** lists five boards with edges of their own,
+- **Board** (3D board, Floating board and Sketch view, which draws the pieces on a board of its
+  own): the sets' boards, then, under a line, five boards with edges of their own,
   each in its own woods: **Regency** (a carved, stepped border under a raised field, in bud
   rosewood), **Rounded** (large rounded corners, in golden rosewood), **Bevel** (a wide
   bevel on an ebony frame banded in golden rosewood), **Raised field** (the squares standing
@@ -122,7 +140,6 @@ Sketch view, a note at the top of the page says what it leaves out and that it c
   stepped board thin, its steps with it.
 
   ![The Terraced and Wooden posts boards](images/stepped-boards.png)
-- The table and the floor under the board are on the **Environment** page.
 - **Background** (2D board): **Midnight**, **Graphite**, **Slate**, **Forest**, **Wine** or
   **Sand**, each a swatch, or one of the same four wood floors as the 3D board's, which puts
   the flat board on the floor, the floor a little darker so the board stands out.
@@ -131,14 +148,28 @@ Sketch view, a note at the top of the page says what it leaves out and that it c
   dark squares' colour is also the colour of the border round the board.
 - **Show board coordinates**: the letters a–h and figures 1–8 round the board, on every board
   and in every main view (the Sketch view letters them in ink round its board), on to start. The **L** key and the panel's labels button switch them too.
-- **Style** (3D board): which chess clock stands beside the board in a game with a clock.
+
+### Table and floor
+
+The same **Table** and **Floor** as Environment's **Table and floor** tab (below): change them
+on either.
+
+### Clock {#clock}
+
+The 3D board's chess clock.
+
+- **Show the chess clock**: in a game with a clock, the clock stands beside the board, on to
+  start. Off, nothing stands there, and the board, the captured pieces and the camera take back
+  its room; the panel's clocks stay. The panel's chess clock button switches it too.
+- **Style**: which chess clock stands beside the board in a game with a clock.
   **Digital** is the usual one. **Analog** is a wooden clock with two dials, whose hands, flags
-  and buttons follow the game (see [Playing a game](playing.md)).
-- **Chess clock** (3D board, the digital clock): the colour of the clock's shell. Pick it from
+  and buttons follow the game (see [Playing a game](playing.md)). The panel's analog clock
+  button switches it too.
+- **Clock shell** (the digital clock): the colour of the clock's shell. Pick it from
   the colour picker, or click a swatch: **Original black** (the usual one), **Cognac** or
   **Burgundy**. **Reset** appears once you change it. The analog clock is its own wood, so the
   row isn't shown for it.
-- **Position** (3D board): which side of the board the clock stands on, as you see the board
+- **Position**: which side of the board the clock stands on, as you see the board
   from White's seat, **Left** or **Right**, Right to start. The menu bar has the same choice
   under **Settings → Clock Position**.
 
@@ -192,6 +223,8 @@ the board moves or not.
 
 ### Table and floor {#table-and-floor}
 
+These two are on Chess Set's **Table and floor** tab too.
+
 - **Table**: what the board stands on. **None** leaves it on its backdrop; or one of four
   tables, each with its own edge and wood: **Farmhouse oak** (a thick white-oak top glued from
   wide boards, square edged), **Mid-century walnut** (one walnut panel, its edge undercut so it
@@ -236,8 +269,8 @@ as it starts. You can also ask Solrac in the chat to change the lights.
 - **Board view**: **Auto-zoom** (on to start). When a panel opens, the board zooms to the
   largest view the open panels leave, and when it closes the board zooms back out to the whole
   window. It zooms again when the window changes size, or the iPad turns, and when Solrac starts,
-  so the board fills the room it has (the angle you left stays). It works with the camera
-  locked or unlocked. If you zoom yourself with the camera unlocked, the next panel to open or
+  so the board fills the room it has (the angle you left stays). If you zoom yourself, the next
+  panel to open or
   close, or the next change in the window's size, zooms it again; turn Auto-zoom off to keep a view
   you set. Off, a board you have moved or zoomed stays where you left it, and **Z** still zooms to fit.
   **Chat bar**, **Bottom** (to start) or **Top**, says which edge of the window the Rail is
