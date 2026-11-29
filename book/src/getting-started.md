@@ -33,10 +33,10 @@ you like, and choose **Activate**. **Lost your key?** is on the same screen.
 
 ![The menu bar, with the Game menu open](images/menu-game.png)
 - **The panel** is on the right: Solrac's face, a row of buttons under it (Engine Thinking, the
-  2D / 3D board, Help, hide the panel), whose move it is and how the position
+  2D / 3D board, flip, Help, hide the panel), whose move it is and how the position
   looks (the bar), one line saying how strongly Solrac plays and how long it thinks per move
   (click it for the sliders), two rows of icon buttons (take back, draw,
-  resign, move now, flip, labels, lock the camera; then copy, paste and save a game, the games
+  resign, move now, labels, show the chess clock, the analog clock; then copy, paste and save a game, the games
   library and analyse) and the list of moves. In a game with a clock, the clocks are here too. Hover a button to see its name.
 - **The chat** is the strip along the bottom of the board. Type in it, or press the
   microphone, to ask Solrac a question or to tell it a move. See [The chat and voice](chat-and-voice.md).
@@ -103,7 +103,7 @@ it starts. Nothing is taken away: the iPad layout has every feature of your comp
 and your keyboard shortcuts all work. It only moves the menu bar's commands:
 
 - **Actions**, at the top of the menus on the left, has the Game menu's commands and the View
-  menu's: Lock Camera, Reset Camera and Zoom to Fit, Show Labels, Show Panel, Larger Text and
+  menu's: Reset Camera and Zoom to Fit, Show Labels, Show Panel, Larger Text and
   Smaller Text, and the Environment list.
 - The menus have the Opening Explorer, **Documentation** (cb2026's book, in your browser) under
   Solrac Help, and **Quit Solrac** at the bottom.
