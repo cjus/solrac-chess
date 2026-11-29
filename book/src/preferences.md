@@ -20,10 +20,9 @@ on a computer, the menus on the left on an iPad.
 
 On a Mac, Windows or Linux, Settings is a window you can move and leave open while you play. On
 an iPad it is a small sheet, half the window's height, that opens in the middle of the window's
-height just right of the menus' words (at the left side when they are hidden). The board makes
-room for it, moving over and shrinking while Settings is open so the sheet never covers it, and
-takes its room back when you close Settings. The sheet's page scrolls, and dragging the bar
-along its top moves it anywhere. It shows the list of pages first: tap one to open it, and
+height just right of the menus' words (at the left side when they are hidden), over the board,
+and wide enough for every tab's name. Its page scrolls, and dragging the bar along its top moves
+it anywhere. It shows the list of pages first: tap one to open it, and
 **‹ Settings** to go back to the list. Environment's and Chess Set's tabs are names across the
 sheet, the one shown underlined, as in the panel on the right; if a larger text size makes them
 too wide, the row scrolls sideways. **Done** (or Esc on a keyboard) puts it away. The sheet dims the
