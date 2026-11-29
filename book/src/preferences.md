@@ -26,8 +26,8 @@ trackpad), and a small arrow in its lower right corner shows while there is more
 the bar along its top moves it anywhere. It shows the list of pages first: tap one to open it, and
 **‹ Settings** to go back to the list. Environment's and Chess Set's tabs are names across the
 sheet, the one shown underlined, as in the panel on the right; if a larger text size makes them
-too wide, the row scrolls sideways. **Done** (or Esc on a keyboard) puts it away. The sheet dims the
-board, but not on Chess Set or Environment, so you can see your changes as you make them.
+too wide, the row scrolls sideways. **Done** (or Esc on a keyboard) puts it away. The sheet never dims
+the board, so you can see your changes as you make them.
 
 Settings shows only what works with the board you are using, and says so. With the 2D board,
 Environment has **Scene** (with only Black and white on it), **User Interface** and **Sounds**,
@@ -121,8 +121,8 @@ have this tab; the 2D board draws its own pieces, coloured on its **Board** tab.
   shimmers as a hand-drawn film does. Off to start.
 - **Notes and sketches** (Sketch view): the inventor's written notes and drafted studies round the
   board. Turn them off for a clean sheet with only the board. On to start.
-- **Board** (3D board, Floating board and Sketch view, which draws the pieces on a board of its
-  own): the sets' boards, then, under a line, five boards with edges of their own,
+- **Board** (3D board and Floating board; greyed out in the Sketch view, which rules a board of
+  its own in ink, with a line under it saying so): the sets' boards, then, under a line, five boards with edges of their own,
   each in its own woods: **Regency** (a carved, stepped border under a raised field, in bud
   rosewood), **Rounded** (large rounded corners, in golden rosewood), **Bevel** (a wide
   bevel on an ebony frame banded in golden rosewood), **Raised field** (the squares standing
@@ -136,8 +136,7 @@ have this tab; the 2D board draws its own pieces, coloured on its **Board** tab.
   move, and the camera looks at the middle of the board's height, so all of it fits. In a
   game with a clock, the clock stands beside a stepped board on a wooden column, in the
   board's own woods, which lifts it halfway up the squares so the tall blocks don't hide
-  it. The Sketch view draws the pieces on its flat board as usual, and the Floating board draws a
-  stepped board thin, its steps with it.
+  it. The Floating board draws a stepped board thin, its steps with it.
 
   ![The Terraced and Wooden posts boards](images/stepped-boards.png)
 - **Background** (2D board): **Midnight**, **Graphite**, **Slate**, **Forest**, **Wine** or

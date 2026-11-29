@@ -291,10 +291,24 @@ On a computer, right-drag or scroll with two fingers to orbit, and use the wheel
 zoom. You can zoom out to about one and a half times the
 distance at which the board fits, no farther, so the board stays large enough to play on. The
 arrow keys steer it, one step a press and
-continuously while held. `F` flips the board, `Z` zooms to fit and `R` returns to the usual view.
+continuously while held. `F` flips the board, `S` shows it from the side, `Z` zooms to fit and
+`R` returns to the usual view.
+
+The usual view is from your side of the board, as close as the board allows, and tilted so that
+the top of your king lines up with the middle of the square in front of it, as you see a board
+leaning over it at a tournament. `R`, **View → Reset Camera**, a new game and a loaded game all
+come back to it.
 
 **Flip** (the panel's button beside **2D**, or **View → Flip Board**) turns the camera slowly
-round to the other side, and `L` shows or hides the labels round the board. **Tab** hides the whole interface:
+round to the other side, and `L` shows or hides the labels round the board.
+
+**Side View** (the button beside **Flip**, **View → Side View**, or `S`) shows the board from
+beside it, from the side away from the chess clock, so the clock is at the top of the picture.
+With the clock on your right (the start), White's pieces are on the right; with it on the left
+(**Settings → Chess Set → Clock → Position**), they are on the left. From there `F` turns to the
+other side and `R` comes back to your seat. It works on the 3D board, in the Sketch view and on
+the Floating board; the 2D board is always seen from White's or Black's side, so its button and
+menu item are greyed out. On an iPad, the button is beside **Flip** in the menus. **Tab** hides the whole interface:
 the panel, the menu bar and the chat strip. Press it again to bring them back; what you were
 typing in the chat is still there.
 
