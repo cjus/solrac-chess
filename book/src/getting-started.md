@@ -33,7 +33,7 @@ you like, and choose **Activate**. **Lost your key?** is on the same screen.
 
 ![The menu bar, with the Game menu open](images/menu-game.png)
 - **The panel** is on the right: Solrac's face, a row of buttons under it (Engine Thinking, the
-  2D / 3D board, flip, Help, hide the panel), whose move it is and how the position
+  2D / 3D board, flip, the side view, Help, hide the panel), whose move it is and how the position
   looks (the bar), one line saying how strongly Solrac plays and how long it thinks per move
   (click it for the sliders), two rows of icon buttons (take back, draw,
   resign, move now, labels, show the chess clock, the analog clock; then copy, paste and save a game, the games

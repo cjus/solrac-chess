@@ -29,6 +29,7 @@ These work on the 3D board, but not while the move list, Engine Thinking or a te
 
 - **← → ↑ ↓**: Turn and tilt the camera, a step a press, continuously while held
 - **F**: Flip the board
+- **S**: See the board from the side, the clock at the top
 - **Z**: Zoom to fit
 - **R**: Reset the camera view
 
