@@ -95,6 +95,13 @@ paint. Some of the deep study tools are only in Solrac for Mac, the full study w
 
 To see what Solrac for Mac adds, visit solrac-chess.com.
 
+The inspector on the right has the buttons of the Mac's panel, under the evaluation bar, so each
+is a tap away: take back, the draw, resign (which asks first) and Move Now; Engine Thinking
+(which shows the **Engine** tab), **2D** or **3D**, Flip and the side view; the board's labels,
+the chess clock's two buttons and Help; and Copy FEN, Copy PGN, Save PGN, Paste, your games and
+Analyse. They wrap to the inspector's width, four to a line, or more with larger text or in a
+tall window's sheet.
+
 ### The iPad layout on a computer {#ipad-layout}
 
 If you know Solrac for iPad, you can keep its design on a Mac, Windows or Linux computer:

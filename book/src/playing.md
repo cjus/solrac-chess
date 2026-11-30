@@ -166,9 +166,10 @@ is no game to pause: a game that is over, a game loaded to look at, or a puzzle.
 ![Solrac offers a draw](images/draw-offer.png)
 - **Resign** gives the game up. Use the buttons, or ask in the chat, which checks with you first.
 
-On an iPad, **Offer a Draw** (or **Agree a Draw** between two people) and **Resign…** are in
-**Actions**, at the top of the menus on the left, with **Move Now**. Resign… asks before it
-gives the game up.
+On an iPad, the draw, resign and Move Now buttons are in the inspector on the right, under the
+evaluation bar, and **Offer a Draw** (or **Agree a Draw** between two people), **Resign…** and
+**Move Now** are also in **Actions**, at the top of the menus on the left. Resign asks before it
+gives the game up, from either.
 
 A game ends by checkmate, stalemate, threefold repetition, the fifty-move rule, insufficient
 material, time, resignation or an agreed draw. A **Game over** window then says how it ended, with:
@@ -206,8 +207,9 @@ two are also in the **Game** menu:
 - **Paste** loads what is on the clipboard: a game (PGN) or a position (FEN). If it holds several
   games, they go to your library instead.
 
-On an iPad, **Copy PGN** and **Copy FEN** are in **Actions**, at the top of the menus on the
-left.
+On an iPad, the four are among the inspector's buttons, under the evaluation bar, and **Copy PGN**
+and **Copy FEN** are also in **Actions**, at the top of the menus on the left. The first time you
+tap **Paste**, iPadOS asks whether Solrac may paste from other apps.
 
 You can also drop a `.pgn` file on the window. See [Your games library](games.md).
 
@@ -215,9 +217,9 @@ You can also drop a `.pgn` file on the window. See [Your games library](games.md
 
 Prefer a flat board, or is your computer slow? The panel's **2D / 3D** button (the cube, in the
 row under Solrac's face) switches between the two boards: lit, the 3D board shows; click it for
-the 2D one, and again for the 3D one. On an iPad it is the last of the row of buttons at the top
-of the menus on the left, and it shows the board a tap takes you to: a grid on the 3D board, a
-cube on the 2D one. **Zoom to Fit** is in **Actions**, on the 3D board.
+the 2D one, and again for the 3D one. On an iPad it is among the inspector's buttons, under the
+evaluation bar, and it says which board a tap takes you to: **2D** on the 3D board, **3D** on
+the 2D one. **Zoom to Fit** is in **Actions**, on the 3D board.
 **Settings → Chess Set → Main view → 2D board** does the same, and Solrac remembers either. The 2D board fills the window with a large flat board instead
 of the 3D one, and nothing of the 3D scene is
 drawn, which is much lighter on the computer. Solrac starts on the 3D board; **Automatic**
@@ -308,7 +310,8 @@ With the clock on your right (the start), White's pieces are on the right; with 
 (**Settings → Chess Set → Clock → Position**), they are on the left. From there `F` turns to the
 other side and `R` comes back to your seat. It works on the 3D board, in the Sketch view and on
 the Floating board; the 2D board is always seen from White's or Black's side, so its button and
-menu item are greyed out. On an iPad, the button is beside **Flip** in the menus. **Tab** hides the whole interface:
+menu item are greyed out. On an iPad, the button is beside **Flip** among the inspector's
+buttons. **Tab** hides the whole interface:
 the panel, the menu bar and the chat strip. Press it again to bring them back; what you were
 typing in the chat is still there.
 
