@@ -32,12 +32,14 @@ you like, and choose **Activate**. **Lost your key?** is on the same screen.
   Games Library, Take Back, Chess Puzzles, Copy FEN, Copy PGN and more), **View**, **Settings** and **Help**.
 
 ![The menu bar, with the Game menu open](images/menu-game.png)
-- **The panel** is on the right: Solrac's face, a row of buttons under it (Engine Thinking, the
-  2D / 3D board, flip, the side view, Help, hide the panel), whose move it is and how the position
-  looks (the bar), one line saying how strongly Solrac plays and how long it thinks per move
-  (click it for the sliders), two rows of icon buttons (take back, draw,
-  resign, move now, labels, show the chess clock, the analog clock; then copy, paste and save a game, the games
-  library and analyse) and the list of moves. In a game with a clock, the clocks are here too. Hover a button to see its name.
+- **The panel** is on the right: Solrac's face, then three rows of buttons, the same as the
+  iPad's: **2D** or **3D** for the other board, Flip, the side view, Reset Camera and hide the
+  panel; the board's labels, show the chess clock, the analog clock and Analyse; take back, save
+  the game, paste and your games. Under them: whose move it is and how the position looks (the
+  bar; click it for Engine Thinking), one line saying how strongly Solrac plays and how long it
+  thinks per move (click it for the sliders) and the list of moves. In a game with a clock, the
+  clocks are here too. Hover a button to see its name. The draw, resign, Move Now and copying
+  are in the **Game** menu, Engine Thinking in **View** (⌘E) and Help in **Help**.
 - **The chat** is the strip along the bottom of the board. Type in it, or press the
   microphone, to ask Solrac a question or to tell it a move. See [The chat and voice](chat-and-voice.md).
 
@@ -94,6 +96,14 @@ paint. Some of the deep study tools are only in Solrac for Mac, the full study w
 - **Playing on another computer**, and the Backups window.
 
 To see what Solrac for Mac adds, visit solrac-chess.com.
+
+The inspector on the right has the same buttons as the panel on a Mac, in the same three rows,
+under the evaluation bar, so each is a tap away: **2D** or **3D**, Flip, the side view and Reset
+Camera (back to your seat); the board's labels, the chess clock's two buttons and Analyse; and
+take back, Save PGN, Paste and your games. The draw, resign, Move Now, Copy PGN and Copy FEN are
+in **Actions**, Help is **Solrac Help** in the menus, and Engine Thinking is the inspector's
+**Engine** tab. A greyed button can't be used just now: tap it and the line under the buttons
+says why, such as "Analyse a game once it is over".
 
 ### The iPad layout on a computer {#ipad-layout}
 

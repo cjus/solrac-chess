@@ -65,7 +65,9 @@ sudden death: no increment. A **Per move** control gives every move its own allo
 you don't use is lost. A line under the buttons says what you have chosen in words, for example
 "5 minutes each, plus 3 seconds after every move."
 
-**No clock**: choose **None**, and both sides take as long as they like.
+**No clock**: choose **None**, and both sides take as long as they like. The clock still stands
+beside the board, not set: the digital one shows `-:--`, and the analog one's hands rest at 12.
+Nothing runs, and its buttons still show or hide it and swap it.
 
 The clock you choose is the one each new game starts with. Each side's first move is free: no clock runs until both sides have moved once, so
 you are never losing time before you have sat down, whichever colour you play.
@@ -128,15 +130,15 @@ Solrac thinks." The same slider is in **Settings → Game**.
 
 ## Takebacks, Move now, pondering
 
-- **Take back** (the first button in the panel's game row) undoes your last move. Against Solrac
+- **Take back** (the first button in the panel's last row) undoes your last move. Against Solrac
   it undoes two moves, Solrac's reply and yours, so it is your turn again; between two people it
   undoes one. The pieces go back as a hand puts them back, the last move first: a captured piece
   returns from beside the board to its square, castling's rook and king go back, and a promoted
   piece is a pawn again. A clock goes back to the time it showed. It is greyed when there is no
   move of yours to take back, in a game loaded to look at, and in a Watch game. **Settings → Game
   → Allow takebacks against Solrac** switches it off against Solrac, "like a rated game".
-- **Move now** ends Solrac's search and plays its best move so far. It is lit only while Solrac is
-  thinking.
+- **Game → Move Now** (on an iPad, **Move Now** in **Actions**) ends Solrac's search and plays
+  its best move so far. It can be chosen only while Solrac is thinking.
 - **Let Solrac ponder on your time** (**Settings → Game**): Solrac thinks about the reply it
   expects while you think about yours, and keeps what it found if you play it. The status line
   says "Your move (Solrac is pondering)". At its lower levels, below about 1600, it doesn't ponder.
@@ -156,19 +158,20 @@ is no game to pause: a game that is over, a game loaded to look at, or a puzzle.
 
 ## Draws, resigning and the end
 
-- **Draw** between two people: either of you presses it and the game is drawn by agreement.
-- **Draw** against Solrac offers it a draw. Solrac answers with its next move: it accepts unless
+- **Game → Agree a Draw** between two people: either of you chooses it and the game is drawn by
+  agreement.
+- **Game → Offer a Draw** against Solrac offers it a draw. Solrac answers with its next move: it accepts unless
   it thinks it is clearly better, and playing a move declines. The status line says "You offered a
   draw." and, if it declined, "Solrac declined the draw."
 - Solrac may offer you one, late in a game that is going nowhere. A **Solrac offers a draw**
   window appears with **Accept** and **Decline**. Playing a move declines it.
 
 ![Solrac offers a draw](images/draw-offer.png)
-- **Resign** gives the game up. Use the buttons, or ask in the chat, which checks with you first.
+- **Game → Resign…** gives the game up, once you confirm. Or ask in the chat, which checks with
+  you first.
 
 On an iPad, **Offer a Draw** (or **Agree a Draw** between two people) and **Resign…** are in
-**Actions**, at the top of the menus on the left, with **Move Now**. Resign… asks before it
-gives the game up.
+**Actions**, at the top of the menus on the left, with **Move Now**.
 
 A game ends by checkmate, stalemate, threefold repetition, the fifty-move rule, insufficient
 material, time, resignation or an agreed draw. A **Game over** window then says how it ended, with:
@@ -206,8 +209,9 @@ two are also in the **Game** menu:
 - **Paste** loads what is on the clipboard: a game (PGN) or a position (FEN). If it holds several
   games, they go to your library instead.
 
-On an iPad, **Copy PGN** and **Copy FEN** are in **Actions**, at the top of the menus on the
-left.
+On an iPad, **Save PGN** and **Paste** are among the inspector's buttons, under the evaluation
+bar, and **Copy PGN** and **Copy FEN** are in **Actions**, at the top of the menus on the left.
+The first time you tap **Paste**, iPadOS asks whether Solrac may paste from other apps.
 
 You can also drop a `.pgn` file on the window. See [Your games library](games.md).
 
@@ -215,9 +219,9 @@ You can also drop a `.pgn` file on the window. See [Your games library](games.md
 
 Prefer a flat board, or is your computer slow? The panel's **2D / 3D** button (the cube, in the
 row under Solrac's face) switches between the two boards: lit, the 3D board shows; click it for
-the 2D one, and again for the 3D one. On an iPad it is the last of the row of buttons at the top
-of the menus on the left, and it shows the board a tap takes you to: a grid on the 3D board, a
-cube on the 2D one. **Zoom to Fit** is in **Actions**, on the 3D board.
+the 2D one, and again for the 3D one. On an iPad it is among the inspector's buttons, under the
+evaluation bar, and it says which board a tap takes you to: **2D** on the 3D board, **3D** on
+the 2D one. **Zoom to Fit** is in **Actions**, on the 3D board.
 **Settings → Chess Set → Main view → 2D board** does the same, and Solrac remembers either. The 2D board fills the window with a large flat board instead
 of the 3D one, and nothing of the 3D scene is
 drawn, which is much lighter on the computer. Solrac starts on the 3D board; **Automatic**
@@ -242,7 +246,7 @@ shadows washed in, and the board ruled on the page, its files and ranks lettered
 ink when **Show board coordinates** is on (or press `L`). Round it are the inventor's notes and studies:
 gears and pulleys, an aerial screw, birds in flight, chess pieces turned on a lathe, an armoured
 car and a wing, drafted with dimensions, lettered callouts and scales. Zoom out or turn the camera
-to see them all. The room and the table aren't drawn. In a game with a clock, the 3D clock is
+to see them all. The room and the table aren't drawn. The 3D clock is
 sketched instead as two old analog dials lying beside the board, White's nearer White, on the side
 the clock stands on, with 12 pointing away from the board. Each dial runs out at 12 o'clock: a
 5-minute game starts at 11:55. Its red flag by the 11 lifts as the minute hand comes up to 12 and
@@ -296,8 +300,10 @@ continuously while held. `F` flips the board, `S` shows it from the side, `Z` zo
 
 The usual view is from your side of the board, as close as the board allows, and tilted so that
 the top of your king lines up with the middle of the square in front of it, as you see a board
-leaning over it at a tournament. `R`, **View → Reset Camera**, a new game and a loaded game all
-come back to it.
+leaning over it at a tournament. `R`, **View → Reset Camera**, the panel's Reset Camera button
+(after **Flip** and the side view; on an iPad among the inspector's buttons), a new game and a
+loaded game all come back to it. On an iPad with a keyboard attached, the arrow keys, `F`, `S`,
+`Z` and `R` work as on a computer.
 
 **Flip** (the panel's button beside **2D**, or **View → Flip Board**) turns the camera slowly
 round to the other side, and `L` shows or hides the labels round the board.
@@ -305,10 +311,13 @@ round to the other side, and `L` shows or hides the labels round the board.
 **Side View** (the button beside **Flip**, **View → Side View**, or `S`) shows the board from
 beside it, from the side away from the chess clock, so the clock is at the top of the picture.
 With the clock on your right (the start), White's pieces are on the right; with it on the left
-(**Settings → Chess Set → Clock → Position**), they are on the left. From there `F` turns to the
-other side and `R` comes back to your seat. It works on the 3D board, in the Sketch view and on
+(**Settings → Chess Set → Clock → Position**), they are on the left. From there `S` or the
+button again turns to the other side, the clock nearest, then back to the clock at the top.
+**Flip** (or `F`) from a side view turns to a player's seat, White's pieces at the bottom or the
+top again: the other seat from where you asked for the side view. `R` comes back to your seat. It works on the 3D board, in the Sketch view and on
 the Floating board; the 2D board is always seen from White's or Black's side, so its button and
-menu item are greyed out. On an iPad, the button is beside **Flip** in the menus. **Tab** hides the whole interface:
+menu item are greyed out. On an iPad, the button is beside **Flip** among the inspector's
+buttons. **Tab** hides the whole interface:
 the panel, the menu bar and the chat strip. Press it again to bring them back; what you were
 typing in the chat is still there.
 
