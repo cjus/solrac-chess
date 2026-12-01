@@ -310,9 +310,10 @@ round to the other side, and `L` shows or hides the labels round the board.
 **Side View** (the button beside **Flip**, **View → Side View**, or `S`) shows the board from
 beside it, from the side away from the chess clock, so the clock is at the top of the picture.
 With the clock on your right (the start), White's pieces are on the right; with it on the left
-(**Settings → Chess Set → Clock → Position**), they are on the left. From there `F` turns to the
-other side, and so does `S` or the button again, as Flip does: the clock nearest, then at the top again.
-`R` comes back to your seat. It works on the 3D board, in the Sketch view and on
+(**Settings → Chess Set → Clock → Position**), they are on the left. From there `S` or the
+button again turns to the other side, the clock nearest, then back to the clock at the top.
+**Flip** (or `F`) from a side view turns to a player's seat, White's pieces at the bottom or the
+top again: the other seat from where you asked for the side view. `R` comes back to your seat. It works on the 3D board, in the Sketch view and on
 the Floating board; the 2D board is always seen from White's or Black's side, so its button and
 menu item are greyed out. On an iPad, the button is beside **Flip** among the inspector's
 buttons. **Tab** hides the whole interface:
