@@ -43,7 +43,8 @@ where the game is over: step back first.
 
 ## Engine Thinking
 
-Press ⌘E, click the evaluation bar or use the brain button to open the Engine Thinking window.
+Press ⌘E, click the evaluation bar or choose **View → Engine Thinking** to open the Engine
+Thinking window.
 It shows the evaluation bar, depth, nodes, speed, hash use, tablebase hits, time and the line
 the engine expects. While you play against Solrac it gives no hints on your turn.
 
@@ -59,8 +60,8 @@ analysis; Esc or a click elsewhere gives the keys back.
 **In a window of its own** (Mac, Windows and Linux): the icon at the top right of the panel opens
 Engine Thinking in a window you can drag to another monitor, move, resize or make full
 screen. The icon at the top right of that window, in the same place, puts it back in Solrac's window. Closing it closes
-Engine Thinking, which opens in its own window again the next time, with ⌘E or the brain
-button. ⌘E and F1 work in it as in Solrac's main window. Quitting Solrac, or closing its main
+Engine Thinking, which opens in its own window again the next time, with ⌘E or the evaluation
+bar. ⌘E and F1 work in it as in Solrac's main window. Quitting Solrac, or closing its main
 window, closes it too. Solrac Help has the same icon and works the same way.
 
 ## Engine Mind

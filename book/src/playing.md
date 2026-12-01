@@ -130,15 +130,15 @@ Solrac thinks." The same slider is in **Settings → Game**.
 
 ## Takebacks, Move now, pondering
 
-- **Take back** (the first button in the panel's game row) undoes your last move. Against Solrac
+- **Take back** (the first button in the panel's last row) undoes your last move. Against Solrac
   it undoes two moves, Solrac's reply and yours, so it is your turn again; between two people it
   undoes one. The pieces go back as a hand puts them back, the last move first: a captured piece
   returns from beside the board to its square, castling's rook and king go back, and a promoted
   piece is a pawn again. A clock goes back to the time it showed. It is greyed when there is no
   move of yours to take back, in a game loaded to look at, and in a Watch game. **Settings → Game
   → Allow takebacks against Solrac** switches it off against Solrac, "like a rated game".
-- **Move now** ends Solrac's search and plays its best move so far. It is lit only while Solrac is
-  thinking.
+- **Game → Move Now** (on an iPad, **Move Now** in **Actions**) ends Solrac's search and plays
+  its best move so far. It can be chosen only while Solrac is thinking.
 - **Let Solrac ponder on your time** (**Settings → Game**): Solrac thinks about the reply it
   expects while you think about yours, and keeps what it found if you play it. The status line
   says "Your move (Solrac is pondering)". At its lower levels, below about 1600, it doesn't ponder.
@@ -158,19 +158,20 @@ is no game to pause: a game that is over, a game loaded to look at, or a puzzle.
 
 ## Draws, resigning and the end
 
-- **Draw** between two people: either of you presses it and the game is drawn by agreement.
-- **Draw** against Solrac offers it a draw. Solrac answers with its next move: it accepts unless
+- **Game → Agree a Draw** between two people: either of you chooses it and the game is drawn by
+  agreement.
+- **Game → Offer a Draw** against Solrac offers it a draw. Solrac answers with its next move: it accepts unless
   it thinks it is clearly better, and playing a move declines. The status line says "You offered a
   draw." and, if it declined, "Solrac declined the draw."
 - Solrac may offer you one, late in a game that is going nowhere. A **Solrac offers a draw**
   window appears with **Accept** and **Decline**. Playing a move declines it.
 
 ![Solrac offers a draw](images/draw-offer.png)
-- **Resign** gives the game up. Use the buttons, or ask in the chat, which checks with you first.
+- **Game → Resign…** gives the game up, once you confirm. Or ask in the chat, which checks with
+  you first.
 
 On an iPad, **Offer a Draw** (or **Agree a Draw** between two people) and **Resign…** are in
-**Actions**, at the top of the menus on the left, with **Move Now**. Resign… asks before it
-gives the game up.
+**Actions**, at the top of the menus on the left, with **Move Now**.
 
 A game ends by checkmate, stalemate, threefold repetition, the fifty-move rule, insufficient
 material, time, resignation or an agreed draw. A **Game over** window then says how it ended, with:

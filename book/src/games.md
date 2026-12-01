@@ -32,23 +32,22 @@ puzzles stay where they are.
 
 ## The panel's file buttons {#files}
 
-The panel has a row of file buttons, in this order:
+The panel's last row of buttons has the files', after take back, in this order:
 
-1. **Copy the position (FEN)** puts the position on the clipboard.
-2. **Copy the game (PGN)** puts the whole game on the clipboard.
-3. **Save the game (PGN)** writes it to the **Solrac** folder in your Documents folder, in a file
+1. **Save the game (PGN)** writes it to the **Solrac** folder in your Documents folder, in a file
    named for the date, the time and the players, such as
    `2026-10-22 15.04 Player vs cb2026 0.1.0.pgn` (the engine's name and version). There is no
    dialog. A second game saved in the same minute with the same players gets "(2)" after its
    name. A line under the row says where it went ("Saved as ~/Documents/Solrac/...") or why it
    couldn't be saved.
-4. **Paste** loads what is on the clipboard: a game (PGN) or a position (FEN) to step through, or,
+2. **Paste** loads what is on the clipboard: a game (PGN) or a position (FEN) to step through, or,
    if it holds several games, imports them (see below).
-5. **Games** opens the Games window, and closes it again when it is lit. You can also use
+3. **Games** opens the Games window, and closes it again when it is lit. You can also use
    **Game → Games Library** or **⌘L** (**Ctrl+L**).
-6. **Analyse** reviews a game once it is over.
+**Analyse**, which reviews a game once it is over, ends the row above.
 
-**Game → Copy FEN** and **Game → Copy PGN** do the same as the first two buttons. Tags,
+**Game → Copy FEN** puts the position on the clipboard, and **Game → Copy PGN** the whole game
+(on an iPad, both are in **Actions**). Tags,
 comments, symbols and variations are kept as they were read.
 
 ## The Games window {#games}
