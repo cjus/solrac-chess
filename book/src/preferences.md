@@ -133,8 +133,8 @@ have this tab; the 2D board draws its own pieces, coloured on its **Board** tab.
   ebony frame) and **Wooden posts** (maple and walnut posts in a walnut tray, a ridge from a8
   to h1 falling to a1 and h8). Every board carries its coordinates on its frame, or on the
   tray's rim. The pieces stand on their squares' tops and are lifted over the steps as they
-  move, and the camera looks at the middle of the board's height, so all of it fits. In a
-  game with a clock, the clock stands beside a stepped board on a wooden column, in the
+  move, and the camera looks at the middle of the board's height, so all of it fits. The
+  clock stands beside a stepped board on a wooden column, in the
   board's own woods, which lifts it halfway up the squares so the tall blocks don't hide
   it. The Floating board draws a stepped board thin, its steps with it.
 
@@ -157,10 +157,10 @@ on either.
 
 The 3D board's chess clock.
 
-- **Show the chess clock**: in a game with a clock, the clock stands beside the board, on to
-  start. Off, nothing stands there, and the board, the captured pieces and the camera take back
+- **Show the chess clock**: the clock stands beside the board, on to start. In a game with no
+  time control it is there but not set (`-:--`, or the analog hands at 12). Off, nothing stands there, and the board, the captured pieces and the camera take back
   its room; the panel's clocks stay. The panel's chess clock button switches it too.
-- **Style**: which chess clock stands beside the board in a game with a clock.
+- **Style**: which chess clock stands beside the board.
   **Digital** is the usual one. **Analog** is a wooden clock with two dials, whose hands, flags
   and buttons follow the game (see [Playing a game](playing.md)). The panel's analog clock
   button switches it too.

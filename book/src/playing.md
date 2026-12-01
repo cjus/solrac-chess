@@ -65,7 +65,9 @@ sudden death: no increment. A **Per move** control gives every move its own allo
 you don't use is lost. A line under the buttons says what you have chosen in words, for example
 "5 minutes each, plus 3 seconds after every move."
 
-**No clock**: choose **None**, and both sides take as long as they like.
+**No clock**: choose **None**, and both sides take as long as they like. The clock still stands
+beside the board, not set: the digital one shows `-:--`, and the analog one's hands rest at 12.
+Nothing runs, and its buttons still show or hide it and swap it.
 
 The clock you choose is the one each new game starts with. Each side's first move is free: no clock runs until both sides have moved once, so
 you are never losing time before you have sat down, whichever colour you play.
@@ -244,7 +246,7 @@ shadows washed in, and the board ruled on the page, its files and ranks lettered
 ink when **Show board coordinates** is on (or press `L`). Round it are the inventor's notes and studies:
 gears and pulleys, an aerial screw, birds in flight, chess pieces turned on a lathe, an armoured
 car and a wing, drafted with dimensions, lettered callouts and scales. Zoom out or turn the camera
-to see them all. The room and the table aren't drawn. In a game with a clock, the 3D clock is
+to see them all. The room and the table aren't drawn. The 3D clock is
 sketched instead as two old analog dials lying beside the board, White's nearer White, on the side
 the clock stands on, with 12 pointing away from the board. Each dial runs out at 12 o'clock: a
 5-minute game starts at 11:55. Its red flag by the 11 lifts as the minute hand comes up to 12 and

@@ -100,7 +100,8 @@ is a tap away: take back, the draw, resign (which asks first) and Move Now; Engi
 (which shows the **Engine** tab), **2D** or **3D**, Flip and the side view; the board's labels,
 the chess clock's two buttons and Help; and Copy FEN, Copy PGN, Save PGN, Paste, your games and
 Analyse. They wrap to the inspector's width, four to a line, or more with larger text or in a
-tall window's sheet.
+tall window's sheet. A greyed button can't be used just now: tap it and the line under the
+buttons says why, such as "The game is over".
 
 ### The iPad layout on a computer {#ipad-layout}
 
