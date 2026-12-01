@@ -32,14 +32,21 @@ you like, and choose **Activate**. **Lost your key?** is on the same screen.
   Games Library, Take Back, Chess Puzzles, Copy FEN, Copy PGN and more), **View**, **Settings** and **Help**.
 
 ![The menu bar, with the Game menu open](images/menu-game.png)
-- **The panel** is on the right: Solrac's face, then three rows of buttons, the same as the
-  iPad's: **2D** or **3D** for the other board, Flip, the side view, Reset Camera and hide the
-  panel; the board's labels, show the chess clock, the analog clock and Analyse; take back, save
-  the game, paste and your games. Under them: whose move it is and how the position looks (the
-  bar; click it for Engine Thinking), one line saying how strongly Solrac plays and how long it
-  thinks per move (click it for the sliders) and the list of moves. In a game with a clock, the
-  clocks are here too. Hover a button to see its name. The draw, resign, Move Now and copying
-  are in the **Game** menu, Engine Thinking in **View** (⌘E) and Help in **Help**.
+- **The panel** is on the right: Solrac's face, then **Quick actions**, three rows of buttons,
+  the same as the iPad's: **2D** or **3D** for the other board, Flip, the side view, Reset
+  Camera and hide the panel; the board's labels, show the chess clock, the analog clock and
+  Analyse; take back, save the game, paste and your games. Under them: whose move it is, the
+  **Clock** in a game with a clock, how the position looks (the bar; click it for Engine
+  Thinking), one line saying how strongly Solrac plays and how long it thinks per move (click it
+  for the sliders), the **Opening**'s name and the list of moves. Hover a button to see its name.
+  The draw, resign, Move Now and copying are in the **Game** menu, Engine Thinking in **View**
+  (⌘E) and Help in **Help**.
+
+  Quick actions, the Clock and the Opening each open and close: click the name. Closed, the
+  Clock still shows both times, small, and the Opening its code and name on one line; while
+  Quick actions is closed, the button that hides the panel is at the right of its name.
+  Solrac remembers which are open. At first only the Clock is. When the panel is taller than
+  the window, it scrolls.
 - **The chat** is the strip along the bottom of the board. Type in it, or press the
   microphone, to ask Solrac a question or to tell it a move. See [The chat and voice](chat-and-voice.md).
 
@@ -87,8 +94,8 @@ there: all four kinds of game and every time control, the coaching chat with Tal
 Hands-free, the starter set of chess puzzles, Review, and every chess set, environment and room
 paint. Some of the deep study tools are only in Solrac for Mac, the full study workstation:
 
-- **Engine Mind** and the **Opening Explorer**'s games (the opening's name shows at the top of
-  the inspector's Moves tab).
+- **Engine Mind** and the **Opening Explorer**'s games (the opening's name shows in the
+  Opening, at the top of the inspector's Moves tab).
 - **Puzzle packs** beyond the starter set.
 - **Editing a game in Analyse**: comments, symbols and variations. On an iPad, **Replay** steps
   through a finished game and shows a review's marks and better lines.
@@ -98,12 +105,18 @@ paint. Some of the deep study tools are only in Solrac for Mac, the full study w
 To see what Solrac for Mac adds, visit solrac-chess.com.
 
 The inspector on the right has the same buttons as the panel on a Mac, in the same three rows,
-under the evaluation bar, so each is a tap away: **2D** or **3D**, Flip, the side view and Reset
+under the evaluation bar, in **Quick actions**: **2D** or **3D**, Flip, the side view and Reset
 Camera (back to your seat); the board's labels, the chess clock's two buttons and Analyse; and
 take back, Save PGN, Paste and your games. The draw, resign, Move Now, Copy PGN and Copy FEN are
 in **Actions**, Help is **Solrac Help** in the menus, and Engine Thinking is the inspector's
 **Engine** tab. A greyed button can't be used just now: tap it and the line under the buttons
 says why, such as "Analyse a game once it is over".
+
+Quick actions, the **Clock** and the **Opening** (at the top of the Moves tab) each open and
+close with a tap on the name, so the move list has room on a smaller iPad. Closed, the Clock
+still shows both times, small, and the Opening its code and name on one line. Solrac
+remembers which are open; at first only the Clock is. With them all open, drag the inspector
+to scroll it; the step buttons stay along its bottom.
 
 ### The iPad layout on a computer {#ipad-layout}
 
