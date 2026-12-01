@@ -74,8 +74,9 @@ you are never losing time before you have sat down, whichever colour you play.
 
 ![The 3D clock on the table, White on 4:32 and Black on 0:08 with the lamp on White](images/panel-clock.png)
 
-The panel shows both clocks, White's beside Black's, with who plays each side and the time
-control. The side whose time is running is lit, and a time below ten seconds turns red and shows
+The panel's **Clock** shows both clocks, White's beside Black's, with who plays each side and
+the time control. Click **Clock** to close it and give the moves its room: closed, it still shows
+both times, small, beside its name. The side whose time is running is lit, and a time below ten seconds turns red and shows
 tenths. The 3D clock on the table shows the same times, with a lamp on the running side and a
 flag that falls at 0:00. It takes no clicks. You can also move it with **Settings → Clock Position**.
 The panel's chess clock button hides it, and the board, the captured pieces and the camera take
@@ -185,7 +186,9 @@ material, time, resignation or an agreed draw. A **Game over** window then says 
 
 ## The move list
 
-Every move of the game is listed under the panel's buttons, with the last move lit. Click a move
+Every move of the game is listed in the panel, with the last move lit. Above the moves, the
+**Opening** names the opening the game is in, with its code, such as "C60 Ruy Lopez": click it
+to see the whole name when it is too long for the line. Click a move
 to see the position after it. In a game you are playing, this is only a look: the game, the
 clocks and Solrac carry on, and a click on the board brings the last move back.
 
