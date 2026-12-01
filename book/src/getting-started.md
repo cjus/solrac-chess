@@ -96,10 +96,10 @@ paint. Some of the deep study tools are only in Solrac for Mac, the full study w
 To see what Solrac for Mac adds, visit solrac-chess.com.
 
 The inspector on the right has the buttons of the Mac's panel, under the evaluation bar, so each
-is a tap away: take back, the draw, resign (which asks first) and Move Now; Engine Thinking
-(which shows the **Engine** tab), **2D** or **3D**, Flip and the side view; the board's labels,
-the chess clock's two buttons and Help; and Copy FEN, Copy PGN, Save PGN, Paste, your games and
-Analyse. They wrap to the inspector's width, four to a line, or more with larger text or in a
+is a tap away: take back; **2D** or **3D**, Flip, the side view and Reset Camera (back to your
+seat); the board's labels, the chess clock's two buttons and Help; and Save PGN, Paste, your
+games and Analyse. The draw, resign, Move Now, Copy PGN and Copy FEN are in **Actions**, and
+Engine Thinking is the inspector's **Engine** tab. They wrap to the inspector's width, four to a line, or more with larger text or in a
 tall window's sheet. A greyed button can't be used just now: tap it and the line under the
 buttons says why, such as "The game is over".
 

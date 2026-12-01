@@ -168,10 +168,9 @@ is no game to pause: a game that is over, a game loaded to look at, or a puzzle.
 ![Solrac offers a draw](images/draw-offer.png)
 - **Resign** gives the game up. Use the buttons, or ask in the chat, which checks with you first.
 
-On an iPad, the draw, resign and Move Now buttons are in the inspector on the right, under the
-evaluation bar, and **Offer a Draw** (or **Agree a Draw** between two people), **Resign…** and
-**Move Now** are also in **Actions**, at the top of the menus on the left. Resign asks before it
-gives the game up, from either.
+On an iPad, **Offer a Draw** (or **Agree a Draw** between two people) and **Resign…** are in
+**Actions**, at the top of the menus on the left, with **Move Now**. Resign… asks before it
+gives the game up.
 
 A game ends by checkmate, stalemate, threefold repetition, the fifty-move rule, insufficient
 material, time, resignation or an agreed draw. A **Game over** window then says how it ended, with:
@@ -209,9 +208,9 @@ two are also in the **Game** menu:
 - **Paste** loads what is on the clipboard: a game (PGN) or a position (FEN). If it holds several
   games, they go to your library instead.
 
-On an iPad, the four are among the inspector's buttons, under the evaluation bar, and **Copy PGN**
-and **Copy FEN** are also in **Actions**, at the top of the menus on the left. The first time you
-tap **Paste**, iPadOS asks whether Solrac may paste from other apps.
+On an iPad, **Save PGN** and **Paste** are among the inspector's buttons, under the evaluation
+bar, and **Copy PGN** and **Copy FEN** are in **Actions**, at the top of the menus on the left.
+The first time you tap **Paste**, iPadOS asks whether Solrac may paste from other apps.
 
 You can also drop a `.pgn` file on the window. See [Your games library](games.md).
 
@@ -300,8 +299,10 @@ continuously while held. `F` flips the board, `S` shows it from the side, `Z` zo
 
 The usual view is from your side of the board, as close as the board allows, and tilted so that
 the top of your king lines up with the middle of the square in front of it, as you see a board
-leaning over it at a tournament. `R`, **View → Reset Camera**, a new game and a loaded game all
-come back to it.
+leaning over it at a tournament. `R`, **View → Reset Camera**, the panel's Reset Camera button
+(after **Flip** and the side view; on an iPad among the inspector's buttons), a new game and a
+loaded game all come back to it. On an iPad with a keyboard attached, the arrow keys, `F`, `S`,
+`Z` and `R` work as on a computer.
 
 **Flip** (the panel's button beside **2D**, or **View → Flip Board**) turns the camera slowly
 round to the other side, and `L` shows or hides the labels round the board.
@@ -310,7 +311,8 @@ round to the other side, and `L` shows or hides the labels round the board.
 beside it, from the side away from the chess clock, so the clock is at the top of the picture.
 With the clock on your right (the start), White's pieces are on the right; with it on the left
 (**Settings → Chess Set → Clock → Position**), they are on the left. From there `F` turns to the
-other side and `R` comes back to your seat. It works on the 3D board, in the Sketch view and on
+other side, and so does `S` or the button again, as Flip does: the clock nearest, then at the top again.
+`R` comes back to your seat. It works on the 3D board, in the Sketch view and on
 the Floating board; the 2D board is always seen from White's or Black's side, so its button and
 menu item are greyed out. On an iPad, the button is beside **Flip** among the inspector's
 buttons. **Tab** hides the whole interface:
