@@ -96,7 +96,9 @@ comes back on the 3D board.
   white ceramic against gloss black, with lights of their own, on a board of brushed steel
   and gun metal: **Solrac Lightline** is drawn with thin lines of light, up each stem and
   round each base and head; **Solrac Mech** is cut away over its stem to show ribbed black
-  machinery, with a faint ring of light at its collar. Hover a set to read what it is made of.
+  machinery, with a faint ring of light at its collar. Choosing either of them also puts the
+  **Circuit** table and the **Edge-lit** clock on the table, made to go with them; change
+  either afterwards and Solrac keeps your choice. Hover a set to read what it is made of.
 
   ![Solrac Lightline and Solrac Mech](images/solrac-sets.png)
 
@@ -181,13 +183,16 @@ The 3D board's chess clock.
   time control it is there but not set (`-:--`, or the analog hands at 12). Off, nothing stands there, and the board, the captured pieces and the camera take back
   its room; the panel's clocks stay. The panel's chess clock button switches it too.
 - **Style**: which chess clock stands beside the board.
-  **Digital** is the usual one. **Analog** is a wooden clock with two dials, whose hands, flags
-  and buttons follow the game (see [Playing a game](playing.md)). The panel's analog clock
-  button switches it too.
+  **Digital** is the usual one. **Edge-lit** is the same clock in dark metal with lines of
+  light, made for the Solrac sets: its lights follow the board's, and turn red when the
+  running side's time is short. **Analog** is a wooden clock with two dials, whose hands,
+  flags and buttons follow the game (see [Playing a game](playing.md)). The panel's analog
+  clock button switches to the analog clock and back to the digital clock you chose,
+  Digital or Edge-lit; Solrac remembers both choices.
 - **Clock shell** (the digital clock): the colour of the clock's shell. Pick it from
   the colour picker, or click a swatch: **Original black** (the usual one), **Cognac** or
-  **Burgundy**. **Reset** appears once you change it. The analog clock is its own wood, so the
-  row isn't shown for it.
+  **Burgundy**. **Reset** appears once you change it. The analog clock is its own wood and the
+  Edge-lit its own metal, so the row isn't shown for them.
 - **Position**: which side of the board the clock stands on, as you see the board
   from White's seat, **Left** or **Right**, Right to start. The menu bar has the same choice
   under **Settings → Clock Position**.
@@ -244,11 +249,14 @@ the board moves or not.
 
 These two are on Chess Set's **Table and floor** tab too.
 
-- **Table**: what the board stands on. **None** leaves it on its backdrop; or one of four
-  tables, each with its own edge and wood: **Farmhouse oak** (a thick white-oak top glued from
+- **Table**: what the board stands on. **None** leaves it on its backdrop; or one of six
+  tables. Four are wood, each with its own edge: **Farmhouse oak** (a thick white-oak top glued from
   wide boards, square edged), **Mid-century walnut** (one walnut panel, its edge undercut so it
   looks thin, on splayed legs; the table to start), **Library mahogany** (a moulded ogee edge) and **Café
-  ash** (pale ash with a rounded bullnose edge and big rounded corners). The table sits under
+  ash** (pale ash with a rounded bullnose edge and big rounded corners). Two are metal, made for
+  the Solrac sets: **Hull** (gun-metal plating, with seams, vents and conduits round a calm
+  plate under the board) and **Circuit** (a dark metal top with traces of light running out
+  from the board, which pulse and turn red with the board's lights). The table sits under
   whichever board you choose.
 - **Floor**: the wood floor under the table: **None**, **Oak planks** (to start), **Smoked
   oak**, **Herringbone** or **Walnut planks**. It runs out to the horizon, a little darker far

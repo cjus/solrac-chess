@@ -89,7 +89,7 @@ sketched analog dials stand in for it (see [The Sketch view](#the-sketch-view)).
 
 **The analog clock.** **Settings → Chess Set → Clock → Style** swaps the digital clock
 for a wooden one with two dials: choose **Analog**, or click the panel's analog clock button
-(lit while the analog clock stands there; click it again for the digital one). Each dial shows its side's time left the
+(lit while the analog clock stands there; click it again for the digital clock you chose, Digital or Edge-lit). Each dial shows its side's time left the
 old way, as the hands' way to 12 o'clock: a 5-minute game starts at 11:55, and the time runs
 out at 12. The hands sweep while that side's time runs, its small second hand too, and an
 increment turns them back. A red flag by the 11 is lifted by the minute hand in the last
@@ -103,6 +103,17 @@ the board than the digital clock, so the board is drawn a little smaller beside 
 clocks show the exact figures, and Solrac remembers which clock you chose.
 
 ![The wooden analog clock beside the board, leaning back on its wedge: White's dial at 11:55 and Black's a few seconds from 12, its red flag lifted](images/analog-clock.png)
+
+**The Edge-lit clock.** Made for the Solrac Lightline and Mech sets: choose **Edge-lit** under
+**Settings → Chess Set → Clock → Style**. It is the digital clock in dark metal, with
+brushed-steel buttons and two lines of light, one along its front under the displays and one
+round its base, as the Solrac board has. Its displays are dark, with figures in light. Its
+lights are the board's cyan, they pulse with the board before the first move and turn red when
+the game is over. They also turn red when the time of the side to move runs short (the last
+tenth of the starting time, between 10 seconds and a minute), and that side's figures turn red
+with them, so you can see whose time it is.
+
+![The Edge-lit clock beside the Solrac board on the Circuit table: dark metal, cyan figures on its displays, a line of light under them and another round its base](images/edge-lit-clock.png)
 
 When a flag falls the player loses on time, unless the other side couldn't have mated, which is a
 draw.
