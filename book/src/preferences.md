@@ -99,6 +99,16 @@ comes back on the 3D board.
   machinery, with a faint ring of light at its collar. Hover a set to read what it is made of.
 
   ![Solrac Lightline and Solrac Mech](images/solrac-sets.png)
+
+  Their lights follow the game. Every light is cyan, but a piece turns red as it is
+  captured: from the moment you hold a piece over it that would take it, or Solrac's move
+  sets off, until it is set down beside the board. Their board's lights pulse slowly while
+  a game waits for its first move, are still once it is under way, and turn red when the
+  game is over. The pulse rests when you leave Solrac alone for twenty seconds, and comes
+  back when you move the pointer; with **Quality** at **Low** (**Environment**, **User
+  Interface**) it is off.
+
+  ![A pawn turning red as it is captured, and the board red when the game is over](images/solrac-lights.png)
 - **Pieces**: any set's pieces, on any board (choose the board on the **Board** tab), say the
   Medieval pewter figures on the maple and ebony board. Besides the five sets' pieces there
   are **Jade + black** and **Carrara + Nero**, the Classic pieces' shapes in stone, and **1852
