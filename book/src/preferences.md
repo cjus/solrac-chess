@@ -96,7 +96,9 @@ comes back on the 3D board.
   white ceramic against gloss black, with lights of their own, on a board of brushed steel
   and gun metal: **Solrac Lightline** is drawn with thin lines of light, up each stem and
   round each base and head; **Solrac Mech** is cut away over its stem to show ribbed black
-  machinery, with a faint ring of light at its collar. Hover a set to read what it is made of.
+  machinery, with a faint ring of light at its collar. Choosing either of them also puts the
+  **Circuit** table and the **Edge-lit** clock on the table, made to go with them; change
+  either afterwards and Solrac keeps your choice. Hover a set to read what it is made of.
 
   ![Solrac Lightline and Solrac Mech](images/solrac-sets.png)
 
