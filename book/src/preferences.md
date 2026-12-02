@@ -88,12 +88,19 @@ comes back on the 3D board.
 
 ### Pieces {#pieces}
 
-- **Chess set**: **Classic wood** (to start), **Ebony + maple** or **Medieval pewter**, each
-  its pieces on its own board. **Medieval pewter** is a set of cast figures (a king with his
-  sword, a queen, a bishop with his crozier, an armoured warhorse and a brick tower) in
-  polished and blackened pewter on oak. Hover a set to read what it is made of.
+- **Chess set**: **Classic wood** (to start), **Ebony + maple**, **Medieval pewter**,
+  **Solrac Lightline** or **Solrac Mech**, each its pieces on its own board. **Medieval
+  pewter** is a set of cast figures (a king with his sword, a queen, a bishop with his
+  crozier, an armoured warhorse and a brick tower) in polished and blackened pewter on oak.
+  The two **Solrac** sets are the Classic pieces' shapes in the casing of Solrac's robot,
+  white ceramic against gloss black, with lights of their own, on a board of brushed steel
+  and gun metal: **Solrac Lightline** is drawn with thin lines of light, up each stem and
+  round each base and head; **Solrac Mech** is cut away over its stem to show ribbed black
+  machinery, with a faint ring of light at its collar. Hover a set to read what it is made of.
+
+  ![Solrac Lightline and Solrac Mech](images/solrac-sets.png)
 - **Pieces**: any set's pieces, on any board (choose the board on the **Board** tab), say the
-  Medieval pewter figures on the maple and ebony board. Besides the three sets' pieces there
+  Medieval pewter figures on the maple and ebony board. Besides the five sets' pieces there
   are **Jade + black** and **Carrara + Nero**, the Classic pieces' shapes in stone, and **1852
   Staunton**, the heavier Staunton of the first sets, with its carved knight, in boxwood and
   ebony. Choosing a **Chess set** sets the pieces and the board; when they come from different
@@ -122,7 +129,10 @@ have this tab; the 2D board draws its own pieces, coloured on its **Board** tab.
 - **Notes and sketches** (Sketch view): the inventor's written notes and drafted studies round the
   board. Turn them off for a clean sheet with only the board. On to start.
 - **Board** (3D board and Floating board; greyed out in the Sketch view, which rules a board of
-  its own in ink, with a line under it saying so): the sets' boards, then, under a line, five boards with edges of their own,
+  its own in ink, with a line under it saying so): the sets' boards, the last of them **Steel +
+  gun metal**, the two Solrac sets' board (brushed metal squares in a dark metal frame, with a
+  thin line of light round the squares, another round its edge, lit coordinates and a faint
+  light between the squares); then, under a line, five boards with edges of their own,
   each in its own woods: **Regency** (a carved, stepped border under a raised field, in bud
   rosewood), **Rounded** (large rounded corners, in golden rosewood), **Bevel** (a wide
   bevel on an ebony frame banded in golden rosewood), **Raised field** (the squares standing
