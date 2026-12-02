@@ -185,7 +185,8 @@ The 3D board's chess clock.
   light, made for the Solrac sets: its lights follow the board's, and turn red when the
   running side's time is short. **Analog** is a wooden clock with two dials, whose hands,
   flags and buttons follow the game (see [Playing a game](playing.md)). The panel's analog
-  clock button switches to the analog clock and back to the digital one.
+  clock button switches to the analog clock and back to the digital clock you chose,
+  Digital or Edge-lit; Solrac remembers both choices.
 - **Clock shell** (the digital clock): the colour of the clock's shell. Pick it from
   the colour picker, or click a swatch: **Original black** (the usual one), **Cognac** or
   **Burgundy**. **Reset** appears once you change it. The analog clock is its own wood and the

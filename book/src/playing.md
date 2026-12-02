@@ -89,7 +89,7 @@ sketched analog dials stand in for it (see [The Sketch view](#the-sketch-view)).
 
 **The analog clock.** **Settings → Chess Set → Clock → Style** swaps the digital clock
 for a wooden one with two dials: choose **Analog**, or click the panel's analog clock button
-(lit while the analog clock stands there; click it again for the digital one). Each dial shows its side's time left the
+(lit while the analog clock stands there; click it again for the digital clock you chose, Digital or Edge-lit). Each dial shows its side's time left the
 old way, as the hands' way to 12 o'clock: a 5-minute game starts at 11:55, and the time runs
 out at 12. The hands sweep while that side's time runs, its small second hand too, and an
 increment turns them back. A red flag by the 11 is lifted by the minute hand in the last
