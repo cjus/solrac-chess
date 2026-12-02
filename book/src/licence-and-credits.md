@@ -17,7 +17,7 @@ Solrac talks to separate open-source programs through an open protocol:
 
 ## The Solrac collection
 
-The Solrac collection of games, which the Opening Explorer shows, and the Solrac collection of
+The Solrac collection of games, which the Opening Explorer and Game Search show, and the Solrac collection of
 puzzles, which the puzzle trainer uses, come from these sources:
 
 - **Ana Schaigorodsky (2016). Chess Database. figshare.**
