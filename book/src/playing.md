@@ -129,6 +129,9 @@ Next to it, **per move** sets how long Solrac thinks about each move, from 0.1 t
 It is greyed in a game with a clock, because the clock decides: "This game's clock sets how long
 Solrac thinks." The same slider is in **Settings → Game**.
 
+On an iPad, these sliders are in the inspector's **Engine** tab, each under what it is set to,
+such as "Full strength" or "1.00 s per move".
+
 ## Takebacks, Move now, pondering
 
 - **Take back** (the first button in the panel's last row) undoes your last move. Against Solrac
