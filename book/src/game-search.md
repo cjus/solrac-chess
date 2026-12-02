@@ -9,6 +9,14 @@ great tournaments and matches. Click a game to open it on the board.
 Game Search needs Solrac's licence and a connection. Whatever you have searched before is kept on
 your computer, so it can be found again without a connection.
 
+## On the iPad
+
+On the iPad, tap **Game Search** in the menus. It opens as a sheet beside them, with the same
+lists and filters, sized for your finger. Tap a game to open it on the board behind the sheet;
+the sheet stays open, so you can try the next one. Drag the bar along its top to move it, and tap
+**Done** to close it. A game takes two lines there: its date, result and opening, then the other
+player and the event.
+
 ## Finding a player
 
 Under **Players**, type a name, or part of one: "kasp" finds Kasparov, and "garry kasp" finds only
@@ -39,7 +47,8 @@ Above a player's or an event's games:
 - **Years**: from one year to another; leave either empty for no limit. Games whose year isn't
   known are left out once you set one.
 - **Opening**: an ECO code, or its start ("B90", "B9", "C"), or words of the opening's name
-  ("najdorf"). Point at a game's ECO code to see its opening's name, when the collection has one.
+  ("najdorf"). On a computer, point at a game's ECO code to see its opening's name, when the collection has
+  one.
 - **Opponent ≥** (or **Rating ≥** for an event): the lowest rating.
 
 The line above the games says how many the filters keep. Dates show as far as they are known:
