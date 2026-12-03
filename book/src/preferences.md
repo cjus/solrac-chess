@@ -82,7 +82,8 @@ Table, Background, Lights, Sounds) scroll a section to the top, and the chip of 
 is lit.
 
 **Scenes.** A scene is a look you keep, with a name and a picture: all eight sections at once,
-the view included, so a scene can be a drawing in the Sketch view as well as a 3D board.
+the board's whole look in one place, the view included, so a scene can be a 3D board, a 2D
+board in its own colours or a drawing in the Sketch view.
 Set them as you like, then **Save as scene…**, at the right of the row of pictures; type a name
 and press Return (or **Save**). Solrac takes the picture itself, from where you are looking at
 the board, without the panels. Your scenes are in a row of pictures at the top of the page, in
@@ -132,6 +133,16 @@ A scene saved before scenes kept the view opens on the 3D board.
     a hand-drawn film does. Off to start.
   - **Notes and sketches**: the inventor's written notes and drafted studies round the board.
     Turn them off for a clean sheet with only the board. On to start.
+- **2D board**:
+  - **Background**: **Midnight**, **Graphite**, **Slate**, **Forest**, **Wine** or **Sand**,
+    each a swatch, or one of the same four wood floors as the 3D board's, which puts the flat
+    board on the floor, the floor a little darker so the board stands out.
+  - **Light squares** and **Dark squares**: each from a colour picker with its own **Reset**.
+    **Reset board colours** appears once you change either, and puts both back. The dark
+    squares' colour is also the colour of the border round the board.
+- **Show board coordinates**: the letters a–h and figures 1–8 round the board, on every board
+  and in every main view (the Sketch view letters them in ink round its board), on to start.
+  The **L** key and the panel's labels button switch them too.
 
 ### Pieces {#pieces}
 
@@ -197,8 +208,12 @@ still play with them.
 
 ### Clock {#clock}
 
-The 3D board's chess clock. Whether it shows is under **Interface → Board view**.
+The 3D board's chess clock.
 
+- **Show the chess clock**: the clock stands beside the board, on to start. In a
+  game with no time control it is there but not set (`-:--`, or the analog hands at 12). Off,
+  nothing stands there, and the board, the captured pieces and the camera take back its room;
+  the panel's clocks stay. The panel's chess clock button switches it too.
 - **Style**: which chess clock stands beside the board.
   **Digital** is the usual one. **Edge-lit** is the same clock in dark metal with lines of
   light, made for the Solrac sets: its lights follow the board's, and turn red when the
@@ -298,7 +313,7 @@ at Lights.
 
 ![Settings, the Interface page](images/preferences-interface.png)
 
-Everything about how Solrac looks that isn't part of a scene.
+How Solrac itself works, which isn't part of a scene.
 
 - **Text**: **Text size** has five steps: 90, 100 (the usual), 115, 130 and 150 %. Choose
   one from its list. ⌘+ and ⌘− (the View menu's Larger Text and Smaller Text) change it too.
@@ -312,7 +327,8 @@ Everything about how Solrac looks that isn't part of a scene.
 - **Graphics**: **Quality**, **Automatic**, **High** or **Low**. A line under it says what
   Automatic is drawing. See [On a slower computer](slow-computers.md). Black and white is in
   the Scene page's **Background**.
-- **Board view** (the **Main view** is the Scene page's **View**):
+- **Board view** (the board's look is the Scene page's: **Main view**, the 2D board, the
+  coordinates and the chess clock):
   - **Auto-zoom** (on to start). When a panel opens, the board zooms to the largest view the
     open panels leave, and when it closes the board zooms back out to the whole window. It
     zooms again when the window changes size, or the iPad turns, and when Solrac starts, so the
@@ -324,21 +340,6 @@ Everything about how Solrac looks that isn't part of a scene.
     along: under the menu bar on a computer. On an iPad the Rail moves to the top while the
     on-screen keyboard is up, whichever you choose, so what you type stays in sight, and goes
     back when the keyboard goes away. The board shrinks to make room and is never covered.
-  - **Show the chess clock**: the 3D board's clock stands beside the board, on to start. In a
-    game with no time control it is there but not set (`-:--`, or the analog hands at 12). Off,
-    nothing stands there, and the board, the captured pieces and the camera take back its room;
-    the panel's clocks stay. The panel's chess clock button switches it too. Which clock, and
-    where, are the Scene page's **Clock**.
-  - **Show board coordinates**: the letters a–h and figures 1–8 round the board, on every board
-    and in every main view (the Sketch view letters them in ink round its board), on to start.
-    The **L** key and the panel's labels button switch them too.
-- **2D board**:
-  - **Background**: **Midnight**, **Graphite**, **Slate**, **Forest**, **Wine** or **Sand**,
-    each a swatch, or one of the same four wood floors as the 3D board's, which puts the flat
-    board on the floor, the floor a little darker so the board stands out.
-  - **Light squares** and **Dark squares**: each from a colour picker with its own **Reset**.
-    **Reset board colours** appears once you change either, and puts both back. The dark
-    squares' colour is also the colour of the border round the board.
 - **Move List**: **Figurines for the pieces** (♞f3 instead of Nf3), and **Layout**, **table**
   (a row a move) or **book** (the moves in flowing text, as a book prints them).
 - **Panels**: **Panel opacity** of the smoked glass, 50 to 100 % (98 % to start), **Panel

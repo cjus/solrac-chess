@@ -251,7 +251,7 @@ You move as on the 3D board: click a piece and then a square, or drag it. The sq
 to are marked, and the last move and a king in check are lit. Arrows and rings from the chat
 are drawn on it, and a border round it carries the files and ranks (**Show board
 coordinates**, or the labels button in the panel, or `L`). Choose its **Background** in
-Settings → Interface → 2D board. The pieces are drawn again for the size of the board whenever you
+Settings → Scene → View → 2D board. The pieces are drawn again for the size of the board whenever you
 resize the window. The **Flip** button, or **View → Flip Board**, turns the board over to the
 other side at once. The game's clocks are in the panel, and the camera keys below don't apply.
 
