@@ -47,8 +47,8 @@ Above a player's or an event's games:
 - **Years**: from one year to another; leave either empty for no limit. Games whose year isn't
   known are left out once you set one.
 - **Opening**: an ECO code, or its start ("B90", "B9", "C"), or words of the opening's name
-  ("najdorf"). On a computer, point at a game's ECO code to see its opening's name, when the collection has
-  one.
+  ("najdorf"). On a computer, point at a game's ECO code to see its opening's name, when the
+  collection has one.
 - **Opponent ≥** (or **Rating ≥** for an event): the lowest rating.
 
 The line above the games says how many the filters keep. Dates show as far as they are known:
