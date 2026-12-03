@@ -4,12 +4,10 @@ Open Settings with ⌘, or **Settings → All Settings...**. On an
 iPad, choose **Settings…** in the menus on the left. Changes take hold at once and are
 remembered.
 
-Settings has a list of pages down its left side: Game, Chess Set, Environment, Avatar, AI,
-Account, Licence (Purchases in the App Store versions) and Network. Click or tap one to show it.
-Environment has five tabs across its top: **Scene**, **Table and floor**, **Lighting**, **User
-Interface** and **Sounds**, and Chess Set four: **Pieces**, **Board**, **Table and floor** and
-**Clock**. Each opens on its first tab each time. A **?** at the top of each page opens the part
-of this page about it, or on Environment and Chess Set, about the tab showing.
+Settings has a list of pages down its left side: Game, Scene, Interface, Avatar, AI, Account,
+Licence (Purchases in the App Store versions) and Network. Click or tap one to show it. A **?**
+at the top of each page opens the part of this page about it; on Scene, scrolled down, about the
+section at the top.
 
 Some changes take a moment to arrive: a painted environment (the clouds take a few seconds),
 or another chess set, board, table or floor, and the analog clock the first time. The board
@@ -20,26 +18,21 @@ on a computer, the menus on the left on an iPad.
 
 On a Mac, Windows or Linux, Settings is a window you can move and leave open while you play. On
 an iPad it is a small sheet, half the window's height, that opens in the middle of the window's
-height just right of the menus' words (at the left side when they are hidden), over the board,
-and wide enough for every tab's name. Its page scrolls (with a finger, or two fingers on a
-trackpad), and a small arrow in its lower right corner shows while there is more below. Dragging
-the bar along its top moves it anywhere. It shows the list of pages first: tap one to open it, and
-**‹ Settings** to go back to the list. An open page's name is in the middle of the row along the
-sheet's top, between **‹ Settings** and **Done**, and its **?** is a round button at the page's
-upper right, beside the tabs on Environment and Chess Set. Environment's and Chess Set's tabs are names across the
-sheet, the one shown underlined, as in the panel on the right; if a larger text size makes them
-too wide, the row scrolls sideways. **Done** (or Esc on a keyboard) puts it away. The sheet never dims
-the board, so you can see your changes as you make them.
+height just right of the menus' words (at the left side when they are hidden), over the board.
+Its page scrolls (with a finger, or two fingers on a trackpad), and a small arrow in its lower
+right corner shows while there is more below. Dragging the bar along its top moves it anywhere.
+It shows the list of pages first: tap one to open it, and **‹ Settings** to go back to the list.
+An open page's name is in the middle of the row along the sheet's top, between **‹ Settings**
+and **Done**, and its **?** is a round button at the page's upper right. **Done** (or Esc on a
+keyboard) puts it away. The sheet never dims the board, so you can see your changes as you make
+them.
 
 Settings shows only what works with the board you are using, and says so. With the 2D board,
-Environment has **Scene** (with only Black and white on it), **User Interface** and **Sounds**,
-and Chess Set only **Board**. In the Sketch view and on the Floating board, Environment has only
-User Interface and Sounds, and Chess Set has **Pieces** and **Board**. A note at the top of the page names the board you are using and
-what comes back when you switch to the 3D board. The View and Settings menus leave out the
-camera, Environment and Clock Position with the 2D board; the Sketch view and the Floating board
-keep the camera. If you are on an Environment tab the board you switch to leaves out, Settings
-moves you to its first tab (Scene with the 2D board, User Interface in the Sketch view and on
-the Floating board); on Chess Set, from a tab that board doesn't have, to Board.
+the Scene page has **Background** (with only Black and white in it) and **Sounds**. In the Sketch
+view and on the Floating board, it has **Pieces**, **Board** and **Sounds**. A note at the top of
+the page names the board you are using and what comes back when you switch to the 3D board. The
+View menu leaves out the camera with the 2D board; the Sketch view and the Floating board keep
+it.
 
 Solrac also remembers the size of its window. If the screen is too small for it, Solrac
 shrinks the window to fit, keeping its shape, and remembers that size instead.
@@ -77,16 +70,49 @@ Under **Chess puzzles** (not on an iPad, which has the starter set):
   says how much they use now. Lowering the limit stops new downloads but deletes nothing, even
   when the puzzles already use more than the new limit.
 
-## Chess Set {#chess-set}
+## Scene {#scene}
 
-![Settings, the Chess Set page](images/preferences-chess-set.png)
+![Settings, the Scene page, with saved scenes](images/preferences-scene.png)
 
-![Settings, the Chess Set page with the 2D board](images/preferences-chess-set-2d.png)
+How the 3D board looks and sounds, on one page: **Pieces**, **Board**, **Clock**, **Table and
+floor**, **Background**, **Lights** and **Sounds**. Each is a section of its own, with its name
+at the top. In the window at its usual size the sections are in one column; widen the window
+past about 900 points and they are in two. The chips above them (Pieces, Board, Clock, Table,
+Background, Lights, Sounds) scroll a section to the top, and the chip of the section at the top
+is lit.
 
-Four tabs: **Pieces**, **Board**, **Table and floor** and **Clock**. Chess Set opens on its
-first tab each time. With the 2D board, in the Sketch view or on the Floating board, it shows only
-the tabs that board uses, and a note at the top of the page says what it leaves out and that it
-comes back on the 3D board.
+**Scenes.** A scene is a look you keep, with a name and a picture: all seven sections at once.
+Set them as you like, then **Save as scene…**, at the right of the row of pictures; type a name
+and press Return (or **Save**). Solrac takes the picture itself, from where you are looking at
+the board, without the panels. Your scenes are in a row of pictures at the top of the page, in
+the order you made them, the one in use outlined; click one and every section changes to it.
+When there are more than fit, the row scrolls sideways (the arrows at its ends, or a trackpad or
+a finger), and it opens with the scene in use in view. Solrac has no scenes of its own: the row
+starts empty, with a line saying what a scene keeps.
+
+Above the row is the scene in use. Change anything in it afterwards, here, from the menus or by
+asking Solrac in the chat, and it says **edited**, with a dot before its name and a dot on each
+section you changed. Edits stay with the board but are kept in the scene only when you save:
+
+- **Save** keeps your changes in the scene, with a new picture.
+- **Revert** puts the scene back as it was saved.
+- **⋯** has **Save as new…** (your changes as a new scene, leaving the first as it was),
+  **Rename…** and **Delete…**, which asks first. Deleting a scene leaves the board as it is.
+
+To rename or delete another scene, right-click its picture (on an iPad, touch and hold it, as
+the line under the row says). On an iPad the whole page scrolls together under your finger,
+with **Save as scene…** at the start of the row, and has no chips.
+
+The View menu has your scenes too, under **View → Scene**: each scene, the one in use ticked and
+marked edited, then **Save Scene**, **Save as New Scene…**, **Revert Scene** and **Scene
+Settings…**, which opens this page. With no scenes yet it has **Save as Scene…**. Scenes are kept
+on this computer with your games, and in its backups.
+
+![Settings, the Scene page with the 2D board](images/preferences-scene-2d.png)
+
+With the 2D board, in the Sketch view or on the Floating board, the page shows only the
+sections that board uses, and a note at the top says what it leaves out and that it comes back
+on the 3D board. Picking a scene still sets every part, ready for the 3D board.
 
 ### Pieces {#pieces}
 
@@ -98,9 +124,9 @@ comes back on the 3D board.
   white ceramic against gloss black, with lights of their own, on a board of brushed steel
   and gun metal: **Solrac Lightline** is drawn with thin lines of light, up each stem and
   round each base and head; **Solrac Mech** is cut away over its stem to show ribbed black
-  machinery, with a faint ring of light at its collar. Choosing either of them also puts the
-  **Circuit** table and the **Edge-lit** clock on the table, made to go with them; change
-  either afterwards and Solrac keeps your choice. Hover a set to read what it is made of.
+  machinery, with a faint ring of light at its collar. The **Circuit** table and the
+  **Edge-lit** clock are made to go with them; choose them under **Table and floor** and
+  **Clock**. Hover a set to read what it is made of.
 
   ![Solrac Lightline and Solrac Mech](images/solrac-sets.png)
 
@@ -109,81 +135,51 @@ comes back on the 3D board.
   sets off, until it is set down beside the board. Their board's lights pulse slowly while
   a game waits for its first move, are still once it is under way, and turn red when the
   game is over. The pulse rests when you leave Solrac alone for twenty seconds, and comes
-  back when you move the pointer; with **Quality** at **Low** (**Environment**, **User
-  Interface**) it is off.
+  back when you move the pointer; with **Quality** at **Low** (**Interface**) it is off.
 
   ![A pawn turning red as it is captured, and the board red when the game is over](images/solrac-lights.png)
-- **Pieces**: any set's pieces, on any board (choose the board on the **Board** tab), say the
+- **Pieces**: any set's pieces, on any board (choose the board under **Board**), say the
   Medieval pewter figures on the maple and ebony board. Besides the five sets' pieces there
   are **Jade + black** and **Carrara + Nero**, the Classic pieces' shapes in stone, and **1852
   Staunton**, the heavier Staunton of the first sets, with its carved knight, in boxwood and
   ebony. Choosing a **Chess set** sets the pieces and the board; when they come from different
-  sets, **Chess set** says **Custom**. Some pieces are hard to tell from some squares (the
-  pewter figures on maple, say), and then an orange line under the menus says so: "These pieces
-  are hard to see on these squares." You can still play with them.
+  sets, **Chess set** says **Custom**.
 
 The Sketch view draws the pieces in ink, and the Floating board hangs them from the board, so both
-have this tab; the 2D board draws its own pieces, coloured on its **Board** tab.
+have this section; the 2D board draws its own pieces, coloured under **Interface → 2D board**.
 
 ### Board {#board}
 
-- **Main view**: **Automatic**, **3D board** (the photographic board and pieces, the choice to start), **2D board**
-  (a large flat board, see [Playing a game](playing.md)), **Sketch** (the board and pieces
-  drawn in ink on parchment, as a page of an inventor's notebook) or **Floating board** (the
-  board afloat in a daytime sky, as an optical illusion: Solrac's pieces hang beneath it and
-  yours stand on it). A line under
-  it says what Automatic chose. Automatic picks the 2D board on a computer with a weak graphics
-  card, and never the Sketch view or the Floating board; see
-  [On a slower computer](slow-computers.md).
-- **Paper and ink** (Sketch view): **Sepia ink** (brown iron-gall ink on parchment, to start),
-  **Red chalk** (on cream paper) or **Blue paper** (grey metalpoint on blue paper, washed in
-  brown).
-- **Boiling lines** (Sketch view): each line is drawn afresh ten times a second, so the drawing
-  shimmers as a hand-drawn film does. Off to start.
-- **Notes and sketches** (Sketch view): the inventor's written notes and drafted studies round the
-  board. Turn them off for a clean sheet with only the board. On to start.
-- **Board** (3D board and Floating board; greyed out in the Sketch view, which rules a board of
-  its own in ink, with a line under it saying so): the sets' boards, the last of them **Steel +
-  gun metal**, the two Solrac sets' board (brushed metal squares in a dark metal frame, with a
-  thin line of light round the squares, another round its edge, lit coordinates and a faint
-  light between the squares); then, under a line, five boards with edges of their own,
-  each in its own woods: **Regency** (a carved, stepped border under a raised field, in bud
-  rosewood), **Rounded** (large rounded corners, in golden rosewood), **Bevel** (a wide
-  bevel on an ebony frame banded in golden rosewood), **Raised field** (the squares standing
-  above a matt walnut frame) and **End grain** (a thick end-grain block standing on a thin
-  rosewood base frame). The chess clock and the captured pieces move to suit each board's size.
-  Under another line come two **stepped** boards, each square the top of a block of its own
-  height: **Terraced** (maple and ebony blocks falling in steps from a8 down to h1, in a thin
-  ebony frame) and **Wooden posts** (maple and walnut posts in a walnut tray, a ridge from a8
-  to h1 falling to a1 and h8). Every board carries its coordinates on its frame, or on the
-  tray's rim. The pieces stand on their squares' tops and are lifted over the steps as they
-  move, and the camera looks at the middle of the board's height, so all of it fits. The
-  clock stands beside a stepped board on a wooden column, in the
-  board's own woods, which lifts it halfway up the squares so the tall blocks don't hide
-  it. The Floating board draws a stepped board thin, its steps with it.
+**Board** (3D board and Floating board; greyed out in the Sketch view, which rules a board of
+its own in ink, with a line under it saying so): the sets' boards, the last of them **Steel +
+gun metal**, the two Solrac sets' board (brushed metal squares in a dark metal frame, with a
+thin line of light round the squares, another round its edge, lit coordinates and a faint
+light between the squares); then, under a line, five boards with edges of their own,
+each in its own woods: **Regency** (a carved, stepped border under a raised field, in bud
+rosewood), **Rounded** (large rounded corners, in golden rosewood), **Bevel** (a wide
+bevel on an ebony frame banded in golden rosewood), **Raised field** (the squares standing
+above a matt walnut frame) and **End grain** (a thick end-grain block standing on a thin
+rosewood base frame). The chess clock and the captured pieces move to suit each board's size.
+Under another line come two **stepped** boards, each square the top of a block of its own
+height: **Terraced** (maple and ebony blocks falling in steps from a8 down to h1, in a thin
+ebony frame) and **Wooden posts** (maple and walnut posts in a walnut tray, a ridge from a8
+to h1 falling to a1 and h8). Every board carries its coordinates on its frame, or on the
+tray's rim. The pieces stand on their squares' tops and are lifted over the steps as they
+move, and the camera looks at the middle of the board's height, so all of it fits. The
+clock stands beside a stepped board on a wooden column, in the
+board's own woods, which lifts it halfway up the squares so the tall blocks don't hide
+it. The Floating board draws a stepped board thin, its steps with it.
 
-  ![The Terraced and Wooden posts boards](images/stepped-boards.png)
-- **Background** (2D board): **Midnight**, **Graphite**, **Slate**, **Forest**, **Wine** or
-  **Sand**, each a swatch, or one of the same four wood floors as the 3D board's, which puts
-  the flat board on the floor, the floor a little darker so the board stands out.
-- **Light squares** and **Dark squares** (2D board): each from a colour picker with its own
-  **Reset**. **Reset board colours** appears once you change either, and puts both back. The
-  dark squares' colour is also the colour of the border round the board.
-- **Show board coordinates**: the letters a–h and figures 1–8 round the board, on every board
-  and in every main view (the Sketch view letters them in ink round its board), on to start. The **L** key and the panel's labels button switch them too.
+![The Terraced and Wooden posts boards](images/stepped-boards.png)
 
-### Table and floor
-
-The same **Table** and **Floor** as Environment's **Table and floor** tab (below): change them
-on either.
+Some pieces are hard to tell from some squares (the pewter figures on maple, say), and then an
+orange line under **Board** says so: "These pieces are hard to see on these squares." You can
+still play with them.
 
 ### Clock {#clock}
 
-The 3D board's chess clock.
+The 3D board's chess clock. Whether it shows is under **Interface → Board view**.
 
-- **Show the chess clock**: the clock stands beside the board, on to start. In a game with no
-  time control it is there but not set (`-:--`, or the analog hands at 12). Off, nothing stands there, and the board, the captured pieces and the camera take back
-  its room; the panel's clocks stay. The panel's chess clock button switches it too.
 - **Style**: which chess clock stands beside the board.
   **Digital** is the usual one. **Edge-lit** is the same clock in dark metal with lines of
   light, made for the Solrac sets: its lights follow the board's, and turn red when the
@@ -196,33 +192,38 @@ The 3D board's chess clock.
   **Burgundy**. **Reset** appears once you change it. The analog clock is its own wood and the
   Edge-lit its own metal, so the row isn't shown for them.
 - **Position**: which side of the board the clock stands on, as you see the board
-  from White's seat, **Left** or **Right**, Right to start. The menu bar has the same choice
-  under **Settings → Clock Position**.
+  from White's seat, **Left** or **Right**, Right to start.
 
 ![The chess clock with a cognac shell beside the board](images/clock-colour.png)
 
-## Environment {#environment}
+### Table and floor {#table-and-floor}
 
-How Solrac looks and sounds around the game, in five tabs: **Scene** (with black and white),
-**Table and floor** and **Lighting** for the 3D board's look, **User Interface** for the text,
-the graphics and the panels, and **Sounds**. With the 2D board, Environment has Scene with only
-Black and white on it, User Interface and Sounds; in the Sketch view and on the Floating board,
-only User Interface and Sounds. A note says why. The 2D board's **Background** is on Chess Set.
+- **Table**: what the board stands on. **None** leaves it on its backdrop; or one of six
+  tables. Four are wood, each with its own edge: **Farmhouse oak** (a thick white-oak top glued from
+  wide boards, square edged), **Mid-century walnut** (one walnut panel, its edge undercut so it
+  looks thin, on splayed legs; the table to start), **Library mahogany** (a moulded ogee edge) and **Café
+  ash** (pale ash with a rounded bullnose edge and big rounded corners). Two are metal, made for
+  the Solrac sets: **Hull** (gun-metal plating, with seams, vents and conduits round a calm
+  plate under the board) and **Circuit** (a dark metal top with traces of light running out
+  from the board, which pulse and turn red with the board's lights). The table sits under
+  whichever board you choose.
+- **Floor**: the wood floor under the table: **None**, **Oak planks** (to start), **Smoked
+  oak**, **Herringbone** or **Walnut planks**. It runs out to the horizon, a little darker far
+  away, as a room's floor does. The tables are large and square, so from a player's seat the
+  board is surrounded by table: the floor shows past the table's edge when you turn the camera
+  low, or in a tall window.
 
-![Settings, Environment with the 2D board: Scene with Black and white, User Interface and Sounds, and the note](images/preferences-environment-2d.png)
+![The board on the Farmhouse oak table, smoked oak floor beyond](images/table-farmhouse.png)
 
-### Scene {#scene}
-
-![Settings, Environment's Scene tab](images/preferences-environment.png)
+### Background {#background}
 
 **Environment**: what surrounds the board. The list holds **None** (the choice to start: plain
 grey, with the floor running out to it), **Room paint**, **Slate**, **Gray slate**, **Violet nebula**, **Blue nebula**, **Clouds at sunset**
-and **Clouds at night**. A spinner shows while a sky is being painted. The View menu has the
-same list under **Environment**.
-
-With **Room paint**, the room is a wall of your own colour, and more controls appear:
+and **Clouds at night**. A spinner shows while a sky is being painted.
 
 ![The board in front of a plastered wall painted plaster grey](images/room-paint.png)
+
+With **Room paint**, the room is a wall of your own colour, and more controls appear:
 
 - **Wall paint**: a colour picker, and swatches for **Plaster grey** (the usual), **Gallery
   white**, **Warm greige**, **Sage**, **Dusty blue**, **Terracotta**, **Deep navy** and
@@ -247,28 +248,7 @@ the board moves or not.
 
 ![The board in each look: Off, Mono and Grit above; Selenium, Film and Mono + sharpen below](images/monochrome-looks.png)
 
-### Table and floor {#table-and-floor}
-
-These two are on Chess Set's **Table and floor** tab too.
-
-- **Table**: what the board stands on. **None** leaves it on its backdrop; or one of six
-  tables. Four are wood, each with its own edge: **Farmhouse oak** (a thick white-oak top glued from
-  wide boards, square edged), **Mid-century walnut** (one walnut panel, its edge undercut so it
-  looks thin, on splayed legs; the table to start), **Library mahogany** (a moulded ogee edge) and **Café
-  ash** (pale ash with a rounded bullnose edge and big rounded corners). Two are metal, made for
-  the Solrac sets: **Hull** (gun-metal plating, with seams, vents and conduits round a calm
-  plate under the board) and **Circuit** (a dark metal top with traces of light running out
-  from the board, which pulse and turn red with the board's lights). The table sits under
-  whichever board you choose.
-- **Floor**: the wood floor under the table: **None**, **Oak planks** (to start), **Smoked
-  oak**, **Herringbone** or **Walnut planks**. It runs out to the horizon, a little darker far
-  away, as a room's floor does. The tables are large and square, so from a player's seat the
-  board is surrounded by table: the floor shows past the table's edge when you turn the camera
-  low, or in a tall window.
-
-![The board on the Farmhouse oak table, smoked oak floor beyond](images/table-farmhouse.png)
-
-### Lighting {#lighting}
+### Lights {#lights}
 
 **Sun** (about 81 to 5200 lux, 650 to start) and **Fill** (12.5 to 800 %,
 100 % to start). Both reach three stops (a doubling each) either side of where they start.
@@ -278,9 +258,28 @@ mirrors the pieces, where 100 % is what real lacquer reflects. Under **Pieces**,
 (0 to 100 %, 100 % to start) is the glossy shine on the pieces. **Reset** puts the light back
 as it starts. You can also ask Solrac in the chat to change the lights.
 
-### User Interface {#user-interface}
+**Adjust on the board…** puts Settings away and shows the five sliders in a small panel over
+the board, so you can judge the light on the board itself: at the board's left on a computer
+(drag it anywhere), and in a bar along the bottom of the board on an iPad. Turn and zoom the
+board as usual while it is there. It names the scene in use, with a dot when its lights are
+edited. **Reset** puts the light back as it starts, and **Done** (or Esc) brings Settings back
+at Lights.
 
-![Settings, Environment's User Interface tab](images/preferences-user-interface.png)
+### Sounds {#sounds}
+
+- **Pieces landing**: **Wood** (to start), wood on wood as each piece reaches its square, or
+  **Off**.
+- **Clock button**: **On** (to start), a press of the chess clock after each move in a game with
+  a clock, or **Off**.
+- **Music**: **None**. There is no music yet; it comes in a later version.
+- **Volume**: one for the pieces and the clock, 0 to 100 % (70 % to start); greyed out when
+  both are off. The chat's voice has its own volume.
+
+## Interface {#interface}
+
+![Settings, the Interface page](images/preferences-interface.png)
+
+Everything about how Solrac looks that isn't part of a scene.
 
 - **Text**: **Text size** has five steps: 90, 100 (the usual), 115, 130 and 150 %. Choose
   one from its list. ⌘+ and ⌘− (the View menu's Larger Text and Smaller Text) change it too.
@@ -289,39 +288,57 @@ as it starts. You can also ask Solrac in the chat to change the lights.
   inspector on the right, a handle on each side, and Settings as a sheet. Solrac uses the layout
   you choose the next time it starts. The iPad layout keeps every feature of your computer's
   Solrac (see [The iPad layout on a computer](getting-started.md)), and
-  Layout stays on this tab in either one, so you can switch back. An iPad always shows its own
+  Layout stays on this page in either one, so you can switch back. An iPad always shows its own
   layout, and has no Layout choice.
 - **Graphics**: **Quality**, **Automatic**, **High** or **Low**. A line under it says what
-  Automatic is drawing. See [On a slower computer](slow-computers.md). Black and white is on
-  the **Scene** tab.
-
-- **Board view**: **Auto-zoom** (on to start). When a panel opens, the board zooms to the
-  largest view the open panels leave, and when it closes the board zooms back out to the whole
-  window. It zooms again when the window changes size, or the iPad turns, and when Solrac starts,
-  so the board fills the room it has (the angle you left stays). If you zoom yourself, the next
-  panel to open or
-  close, or the next change in the window's size, zooms it again; turn Auto-zoom off to keep a view
-  you set. Off, a board you have moved or zoomed stays where you left it, and **Z** still zooms to fit.
-  **Chat bar**, **Bottom** (to start) or **Top**, says which edge of the window the Rail is
-  along: under the menu bar on a computer. On an iPad the Rail moves to the top while the
-  on-screen keyboard is up, whichever you choose, so what you type stays in sight, and goes back
-  when the keyboard goes away. The board shrinks to make room and is never covered.
+  Automatic is drawing. See [On a slower computer](slow-computers.md). Black and white is in
+  the Scene page's **Background**.
+- **Board view**:
+  - **Main view**: **Automatic**, **3D board** (the photographic board and pieces, the choice
+    to start), **2D board** (a large flat board, see [Playing a game](playing.md)), **Sketch**
+    (the board and pieces drawn in ink on parchment, as a page of an inventor's notebook) or
+    **Floating board** (the board afloat in a daytime sky, as an optical illusion: Solrac's
+    pieces hang beneath it and yours stand on it). A line under it says what Automatic chose.
+    Automatic picks the 2D board on a computer with a weak graphics card, and never the Sketch
+    view or the Floating board; see [On a slower computer](slow-computers.md).
+  - **Auto-zoom** (on to start). When a panel opens, the board zooms to the largest view the
+    open panels leave, and when it closes the board zooms back out to the whole window. It
+    zooms again when the window changes size, or the iPad turns, and when Solrac starts, so the
+    board fills the room it has (the angle you left stays). If you zoom yourself, the next
+    panel to open or close, or the next change in the window's size, zooms it again; turn
+    Auto-zoom off to keep a view you set. Off, a board you have moved or zoomed stays where you
+    left it, and **Z** still zooms to fit.
+  - **Chat bar**, **Bottom** (to start) or **Top**, says which edge of the window the Rail is
+    along: under the menu bar on a computer. On an iPad the Rail moves to the top while the
+    on-screen keyboard is up, whichever you choose, so what you type stays in sight, and goes
+    back when the keyboard goes away. The board shrinks to make room and is never covered.
+  - **Show the chess clock**: the 3D board's clock stands beside the board, on to start. In a
+    game with no time control it is there but not set (`-:--`, or the analog hands at 12). Off,
+    nothing stands there, and the board, the captured pieces and the camera take back its room;
+    the panel's clocks stay. The panel's chess clock button switches it too. Which clock, and
+    where, are the Scene page's **Clock**.
+  - **Show board coordinates**: the letters a–h and figures 1–8 round the board, on every board
+    and in every main view (the Sketch view letters them in ink round its board), on to start.
+    The **L** key and the panel's labels button switch them too.
+- **Sketch view**:
+  - **Paper and ink**: **Sepia ink** (brown iron-gall ink on parchment, to start), **Red chalk**
+    (on cream paper) or **Blue paper** (grey metalpoint on blue paper, washed in brown).
+  - **Boiling lines**: each line is drawn afresh ten times a second, so the drawing shimmers as
+    a hand-drawn film does. Off to start.
+  - **Notes and sketches**: the inventor's written notes and drafted studies round the board.
+    Turn them off for a clean sheet with only the board. On to start.
+- **2D board**:
+  - **Background**: **Midnight**, **Graphite**, **Slate**, **Forest**, **Wine** or **Sand**,
+    each a swatch, or one of the same four wood floors as the 3D board's, which puts the flat
+    board on the floor, the floor a little darker so the board stands out.
+  - **Light squares** and **Dark squares**: each from a colour picker with its own **Reset**.
+    **Reset board colours** appears once you change either, and puts both back. The dark
+    squares' colour is also the colour of the border round the board.
 - **Move List**: **Figurines for the pieces** (♞f3 instead of Nf3), and **Layout**, **table**
   (a row a move) or **book** (the moves in flowing text, as a book prints them).
 - **Panels**: **Panel opacity** of the smoked glass, 50 to 100 % (98 % to start), **Panel
   colour**, and **Engine Mind colour** for the Engine Mind view's panels. Each colour has a
   **Reset**. A colour too bright for the text is dimmed to the same hue.
-
-### Sounds {#sounds}
-
-![Settings, Environment's Sounds tab](images/preferences-sounds.png)
-
-Under **Sound Effects**, **Pieces landing** (wood on wood as each piece reaches its square) and
-**Clock button** (a press of the chess clock after each move, in a game with a clock) can each
-be switched off, and both are on to start. **Volume** is one for both, 0 to 100 % (70 % to
-start); it is greyed out when both are off. The chat's voice has its own volume.
-
-The same two switches are in the menu bar, under **Settings → Sound**.
 
 ## Avatar {#avatar}
 
