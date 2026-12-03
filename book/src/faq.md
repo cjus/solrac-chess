@@ -25,7 +25,7 @@ folder in your Documents folder.
 
 **The board looks too busy or slow.** Lower the sliders in Settings → Scene →
 Lights, or choose a plain environment under its Background. On a computer with a weak graphics
-card, choose the 2D board (Settings → Interface), or Quality Low (Settings → Interface); see
+card, choose the 2D board (Settings → Scene → View), or Quality Low (Settings → Interface); see
 [On a slower computer](slow-computers.md).
 
 **Solrac doesn't read the replies aloud.** On a computer with a weak graphics card, Automatic

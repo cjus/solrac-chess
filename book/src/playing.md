@@ -239,7 +239,7 @@ row under Solrac's face) switches between the two boards: lit, the 3D board show
 the 2D one, and again for the 3D one. On an iPad it is among the inspector's buttons, under the
 evaluation bar, and it says which board a tap takes you to: **2D** on the 3D board, **3D** on
 the 2D one. **Zoom to Fit** is in **Actions**, on the 3D board.
-**Settings → Interface → Main view → 2D board** does the same, and Solrac remembers either. The 2D board fills the window with a large flat board instead
+**Settings → Scene → View → Main view → 2D board** does the same, and Solrac remembers either. The 2D board fills the window with a large flat board instead
 of the 3D one, and nothing of the 3D scene is
 drawn, which is much lighter on the computer. Solrac starts on the 3D board; **Automatic**
 chooses the 2D board for you on a computer with a weak graphics card (see
@@ -257,7 +257,7 @@ other side at once. The game's clocks are in the panel, and the camera keys belo
 
 ## The Sketch view
 
-**Settings → Interface → Main view → Sketch** draws the board and pieces as a page of an
+**Settings → Scene → View → Main view → Sketch** draws the board and pieces as a page of an
 inventor's notebook: in ink on parchment, the pieces hatched by the light falling on them, their
 shadows washed in, and the board ruled on the page, its files and ranks lettered round it in
 ink when **Show board coordinates** is on (or press `L`). Round it are the inventor's notes and studies:
@@ -281,7 +281,7 @@ board, and its **3D** button there the 3D board; choose Sketch in Settings to co
 
 ## The Floating board
 
-**Settings → Interface → Main view → Floating board** shows your board afloat in a daytime sky,
+**Settings → Scene → View → Main view → Floating board** shows your board afloat in a daytime sky,
 drawn as an optical illusion: Solrac's pieces hang beneath the board and yours stand on top of
 it, on the same face, every piece with its base on its square. When two people play, or Solrac
 plays both sides, Black's pieces hang. The board is turned to a diamond, and from your seat the

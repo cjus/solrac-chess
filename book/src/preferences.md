@@ -28,8 +28,8 @@ keyboard) puts it away. The sheet never dims the board, so you can see your chan
 them.
 
 Settings shows only what works with the board you are using, and says so. With the 2D board,
-the Scene page has **Background** (with only Black and white in it) and **Sounds**. In the Sketch
-view and on the Floating board, it has **Pieces**, **Board** and **Sounds**. A note at the top of
+the Scene page has **View**, **Background** (with only Black and white in it) and **Sounds**. In
+the Sketch view and on the Floating board, it has **View**, **Pieces**, **Board** and **Sounds**. A note at the top of
 the page names the board you are using and what comes back when you switch to the 3D board. The
 View menu leaves out the camera with the 2D board; the Sketch view and the Floating board keep
 it.
@@ -74,14 +74,15 @@ Under **Chess puzzles** (not on an iPad, which has the starter set):
 
 ![Settings, the Scene page, with saved scenes](images/preferences-scene.png)
 
-How the 3D board looks and sounds, on one page: **Pieces**, **Board**, **Clock**, **Table and
-floor**, **Background**, **Lights** and **Sounds**. Each is a section of its own, with its name
+How the board looks and sounds, on one page: **View**, **Pieces**, **Board**, **Clock**, **Table
+and floor**, **Background**, **Lights** and **Sounds**. Each is a section of its own, with its name
 at the top. In the window at its usual size the sections are in one column; widen the window
-past about 900 points and they are in two. The chips above them (Pieces, Board, Clock, Table,
-Background, Lights, Sounds) scroll a section to the top, and the chip of the section at the top
+past about 900 points and they are in two. The chips above them (View, Pieces, Board, Clock,
+Table, Background, Lights, Sounds) scroll a section to the top, and the chip of the section at the top
 is lit.
 
-**Scenes.** A scene is a look you keep, with a name and a picture: all seven sections at once.
+**Scenes.** A scene is a look you keep, with a name and a picture: all eight sections at once,
+the view included, so a scene can be a drawing in the Sketch view as well as a 3D board.
 Set them as you like, then **Save as scene…**, at the right of the row of pictures; type a name
 and press Return (or **Save**). Solrac takes the picture itself, from where you are looking at
 the board, without the panels. Your scenes are in a row of pictures at the top of the page, in
@@ -112,7 +113,25 @@ on this computer with your games, and in its backups.
 
 With the 2D board, in the Sketch view or on the Floating board, the page shows only the
 sections that board uses, and a note at the top says what it leaves out and that it comes back
-on the 3D board. Picking a scene still sets every part, ready for the 3D board.
+on the 3D board. Picking a scene switches to its view, so a 3D scene brings the 3D board back.
+A scene saved before scenes kept the view opens on the 3D board.
+
+### View {#view}
+
+- **Main view**: **Automatic**, **3D board** (the photographic board and pieces, the choice
+  to start), **2D board** (a large flat board, see [Playing a game](playing.md)), **Sketch**
+  (the board and pieces drawn in ink on parchment, as a page of an inventor's notebook) or
+  **Floating board** (the board afloat in a daytime sky, as an optical illusion: Solrac's
+  pieces hang beneath it and yours stand on it). A line under it says what Automatic chose.
+  Automatic picks the 2D board on a computer with a weak graphics card, and never the Sketch
+  view or the Floating board; see [On a slower computer](slow-computers.md).
+- **Sketch view**:
+  - **Paper and ink**: **Sepia ink** (brown iron-gall ink on parchment, to start), **Red chalk**
+    (on cream paper) or **Blue paper** (grey metalpoint on blue paper, washed in brown).
+  - **Boiling lines**: each line is drawn afresh ten times a second, so the drawing shimmers as
+    a hand-drawn film does. Off to start.
+  - **Notes and sketches**: the inventor's written notes and drafted studies round the board.
+    Turn them off for a clean sheet with only the board. On to start.
 
 ### Pieces {#pieces}
 
@@ -293,14 +312,7 @@ Everything about how Solrac looks that isn't part of a scene.
 - **Graphics**: **Quality**, **Automatic**, **High** or **Low**. A line under it says what
   Automatic is drawing. See [On a slower computer](slow-computers.md). Black and white is in
   the Scene page's **Background**.
-- **Board view**:
-  - **Main view**: **Automatic**, **3D board** (the photographic board and pieces, the choice
-    to start), **2D board** (a large flat board, see [Playing a game](playing.md)), **Sketch**
-    (the board and pieces drawn in ink on parchment, as a page of an inventor's notebook) or
-    **Floating board** (the board afloat in a daytime sky, as an optical illusion: Solrac's
-    pieces hang beneath it and yours stand on it). A line under it says what Automatic chose.
-    Automatic picks the 2D board on a computer with a weak graphics card, and never the Sketch
-    view or the Floating board; see [On a slower computer](slow-computers.md).
+- **Board view** (the **Main view** is the Scene page's **View**):
   - **Auto-zoom** (on to start). When a panel opens, the board zooms to the largest view the
     open panels leave, and when it closes the board zooms back out to the whole window. It
     zooms again when the window changes size, or the iPad turns, and when Solrac starts, so the
@@ -320,13 +332,6 @@ Everything about how Solrac looks that isn't part of a scene.
   - **Show board coordinates**: the letters a–h and figures 1–8 round the board, on every board
     and in every main view (the Sketch view letters them in ink round its board), on to start.
     The **L** key and the panel's labels button switch them too.
-- **Sketch view**:
-  - **Paper and ink**: **Sepia ink** (brown iron-gall ink on parchment, to start), **Red chalk**
-    (on cream paper) or **Blue paper** (grey metalpoint on blue paper, washed in brown).
-  - **Boiling lines**: each line is drawn afresh ten times a second, so the drawing shimmers as
-    a hand-drawn film does. Off to start.
-  - **Notes and sketches**: the inventor's written notes and drafted studies round the board.
-    Turn them off for a clean sheet with only the board. On to start.
 - **2D board**:
   - **Background**: **Midnight**, **Graphite**, **Slate**, **Forest**, **Wine** or **Sand**,
     each a swatch, or one of the same four wood floors as the 3D board's, which puts the flat
