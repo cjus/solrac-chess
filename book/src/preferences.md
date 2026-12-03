@@ -313,12 +313,13 @@ the board moves or not.
 ![The board in each look: Off, Mono and Grit above; Selenium, Film and Mono + sharpen below](images/monochrome-looks.png)
 
 **Lens**: **Wide · 28 mm**, **Standard · 45 mm** (to start), **Portrait · 85 mm** or
-**Telephoto · 135 mm**, the focal lengths of a full-frame camera. The board is framed the same
-through each: a longer lens stands farther back, so only the perspective changes. Wide makes
-the near pieces large and the far ones small; Telephoto draws the board nearly flat, as from
-across a room. Zooming, turning and the keys work the same through any lens.
+**Telephoto · 135 mm**, the focal lengths of a full-frame camera. The lens changes how much the
+camera takes in, from where it is: Wide shows more of the table and the room round the board,
+Portrait and Telephoto come in closer on it. Zoom in or out to your liking; through Telephoto
+you can zoom out until the whole board is in the picture. **R** and **Z** put the camera where
+they always do, whatever the lens, and changing the lens doesn't move it.
 
-![The same board through the Wide, Standard and Telephoto lenses](images/camera-lenses.png)
+![The board from the same place through the Wide, Standard and Telephoto lenses](images/camera-lenses.png)
 
 **Background blur**: how much the lens blurs what lies beyond the board, the table's far end and
 the room. **None** keeps everything sharp, close-ups too; **Light**, **Natural** (to start) and
