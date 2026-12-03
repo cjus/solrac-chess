@@ -24,7 +24,9 @@ height just right of the menus' words (at the left side when they are hidden), o
 and wide enough for every tab's name. Its page scrolls (with a finger, or two fingers on a
 trackpad), and a small arrow in its lower right corner shows while there is more below. Dragging
 the bar along its top moves it anywhere. It shows the list of pages first: tap one to open it, and
-**‹ Settings** to go back to the list. Environment's and Chess Set's tabs are names across the
+**‹ Settings** to go back to the list. An open page's name is in the middle of the row along the
+sheet's top, between **‹ Settings** and **Done**, and its **?** is a round button at the page's
+upper right, beside the tabs on Environment and Chess Set. Environment's and Chess Set's tabs are names across the
 sheet, the one shown underlined, as in the panel on the right; if a larger text size makes them
 too wide, the row scrolls sideways. **Done** (or Esc on a keyboard) puts it away. The sheet never dims
 the board, so you can see your changes as you make them.
