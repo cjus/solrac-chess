@@ -30,8 +30,8 @@ them.
 Settings shows only what works with the board you are using, and says so, section by section
 and, inside a section, row by row. With the 2D board,
 the Scene page has **View**, **Camera** (with only Black and white in it) and **Sounds**. On the
-Floating board it has **View**, **Pieces**, **Board**, **Camera** (Black and white only, again)
-and **Sounds**, and in the Sketch view **View**, **Pieces**, **Board** and **Sounds**. A note at the top of
+Floating board and in the Sketch view it has **View**, **Pieces**, **Board**, **Camera** and
+**Sounds**, with what that view's camera can't use greyed out and a line saying why. A note at the top of
 the page names the board you are using and what comes back when you switch to the 3D board. The
 View menu leaves out the camera with the 2D board; the Sketch view and the Floating board keep
 it.
@@ -294,9 +294,16 @@ at Lights.
 
 ### Camera {#camera}
 
-How the camera draws the board: black and white, then, on the 3D board, the lens and what it
-does to the picture. With the 2D board and on the Floating board this section has Black and
-white only, and a line saying the rest comes back on the 3D board.
+How the camera draws the board: black and white, then the lens and what it does to the picture.
+The 3D board uses all of them. The Floating board and the Sketch view are 3D views too, and use
+what fits them; the rest is greyed out, with a line saying why:
+
+- **Floating board**: Exposure, Glow and Vignette. Its illusion needs its own long lens, sharp
+  at every depth, so Lens and Background blur are greyed.
+- **Sketch view**: Lens and Vignette. Its ink has no blur or glow and keeps its own tones, so
+  Background blur, Exposure and Glow are greyed, and so is Black and white: the Sketch view
+  keeps its own ink and paper.
+- **2D board**: Black and white only, with a line saying where the rest are.
 
 **Black and white** draws the board in black and white: the 3D board at either quality, and the
 2D board with its background and pieces. **Off** (to
