@@ -27,7 +27,8 @@ and **Done**, and its **?** is a round button at the page's upper right. **Done*
 keyboard) puts it away. The sheet never dims the board, so you can see your changes as you make
 them.
 
-Settings shows only what works with the board you are using, and says so. With the 2D board,
+Settings shows only what works with the board you are using, and says so, section by section
+and, inside a section, row by row. With the 2D board,
 the Scene page has **View**, **Camera** (with only Black and white in it) and **Sounds**. On the
 Floating board it has **View**, **Pieces**, **Board**, **Camera** (Black and white only, again)
 and **Sounds**, and in the Sketch view **View**, **Pieces**, **Board** and **Sounds**. A note at the top of
@@ -127,14 +128,19 @@ A scene saved before scenes kept the view opens on the 3D board.
   pieces hang beneath it and yours stand on it). A line under it says what Automatic chose.
   Automatic picks the 2D board on a computer with a weak graphics card, and never the Sketch
   view or the Floating board; see [On a slower computer](slow-computers.md).
-- **Sketch view**:
+
+Under it are only the looks of the view you are using: the Sketch view's in the Sketch view,
+the 2D board's on the 2D board, and neither on the 3D or Floating board. A line says where each
+one you aren't using shows.
+
+- **Sketch view** (in the Sketch view):
   - **Paper and ink**: **Sepia ink** (brown iron-gall ink on parchment, to start), **Red chalk**
     (on cream paper) or **Blue paper** (grey metalpoint on blue paper, washed in brown).
   - **Boiling lines**: each line is drawn afresh ten times a second, so the drawing shimmers as
     a hand-drawn film does. Off to start.
   - **Notes and sketches**: the inventor's written notes and drafted studies round the board.
     Turn them off for a clean sheet with only the board. On to start.
-- **2D board**:
+- **2D board** (on the 2D board):
   - **Background**: **Midnight**, **Graphite**, **Slate**, **Forest**, **Wine** or **Sand**,
     each a swatch, or one of the same four wood floors as the 3D board's, which puts the flat
     board on the floor, the floor a little darker so the board stands out.
