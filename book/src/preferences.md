@@ -19,7 +19,7 @@ the keyboard shortcuts, Feedback and About are in the menus: the **Help** and **
 on a computer, the menus on the left on an iPad.
 
 On a Mac, Windows or Linux, Settings is a window you can move and leave open while you play. On
-an iPad it is a small sheet, half the window's height, that opens in the middle of the window's
+an iPad it is a small sheet, about two thirds of the window's height, that opens in the middle of the window's
 height just right of the menus' words (at the left side when they are hidden), over the board.
 Its page scrolls (with a finger, or two fingers on a trackpad), and a small arrow in its lower
 right corner shows while there is more below. Dragging the bar along its top moves it anywhere.
@@ -107,7 +107,8 @@ section you changed. Edits stay with the board but are kept in the scene only wh
 
 To rename or delete another scene, right-click its picture (on an iPad, touch and hold it, as
 the line under the row says). On an iPad the whole page scrolls together under your finger,
-with **Save as scene…** at the start of the row, and has no chips.
+with **Save as scene…** at the start of the row. The chips stay above it in one row:
+swipe the row sideways for the rest, and tap one to jump to its section.
 
 The View menu has your scenes too, under **View → Scene**: each scene, the one in use ticked and
 marked edited, then **Save Scene**, **Save as New Scene…**, **Revert Scene** and **Scene
