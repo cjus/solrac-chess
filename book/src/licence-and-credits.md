@@ -40,10 +40,16 @@ eSpeak NG's pronunciation data (GPL-3.0-or-later), and NVIDIA's
 [Parakeet TDT 0.6B v2](https://huggingface.co/nvidia/parakeet-tdt-0.6b-v2) (CC-BY-4.0), as
 converted for use on a device by [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx):
 Parakeet's weights converted to ONNX and stored as 8-bit integers. The piece and clock sounds are recordings by JJTaynos given to the public domain
-(CC0). The sounds for the room and outside it (fireplace, café, library, rain, thunderstorm,
-wind, ocean, forest, stream and summer night) are recordings given to the public domain (CC0) on Freesound by
-visionear, bassimat, BonnyOrbit, DBlover, Fenodyrie, keng-wai-chane-chick-te, savvah,
-bittermelonheart and morosopher. The position previews use chess pieces by Colin M. L. Burnett.
+(CC0). The sounds for the room and outside it (fireplace, café, library, living room, cat
+purring, air conditioner, rain, thunderstorm, wind, ocean, forest, stream and summer night) are
+recordings given to the public domain (CC0) on Freesound by visionear, bassimat, BonnyOrbit,
+DBlover, Fenodyrie, keng-wai-chane-chick-te, savvah, bittermelonheart, morosopher, crosstevsky,
+eqavox and tijaylfs. Three are used under the Creative Commons Attribution 4.0 licence
+([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)), each cut to a loop and levelled
+as it plays: "Ticking Grandfather Clock" by nightcustard
+([freesound.org/s/620573](https://freesound.org/s/620573/)), "ceiling fan.wav" by
+sunsharon0709 ([freesound.org/s/442662](https://freesound.org/s/442662/)) and "Fan Heater ,
+Room Noise" by acertingart ([freesound.org/s/266532](https://freesound.org/s/266532/)). The position previews use chess pieces by Colin M. L. Burnett.
 
 ## Third-party notices
 

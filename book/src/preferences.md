@@ -377,8 +377,9 @@ The picture is the board from above, with you at the bottom:
     only None); **Random** (to start; never the same track twice running) or **In sequence**;
     its volume (50 % to start). While a track plays, its name shows with **Pause** and
     **Next**. Each track fades into the next.
-  - **Sound**: **None** (to start), **Fireplace**, **Café** or **Library**, and its volume
-    (50 % to start).
+  - **Sound**: **None** (to start), **Fireplace**, **Café**, **Library**, **Living room**
+    (a fridge's hum and a faint wall clock), **Grandfather clock**, **Cat purring**, **Ceiling
+    fan**, **Air conditioner** or **Fan heater**, and its volume (50 % to start).
 - **Outside**: beyond the walls, heard through them: quieter and softer.
   - **Sound**: **None** (to start), **Rain**, **Thunderstorm**, **Wind**, **Ocean**,
     **Forest**, **Stream** or **Summer night**, and its volume (50 % to start).
