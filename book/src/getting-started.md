@@ -33,8 +33,7 @@ you like, and choose **Activate**. **Lost your key?** is on the same screen.
 
 ![The menu bar, with the Game menu open](images/menu-game.png)
 - **The panel** is on the right: Solrac's face, then **Quick actions**, three rows of buttons,
-  the same as the iPad's: **2D** or **3D** for the other board, Flip, the side view, Reset
-  Camera and hide the panel; the board's labels, show the chess clock, the analog clock and
+  the same as the iPad's: Flip, the side view, Reset Camera and hide the panel; the board's labels, show the chess clock, the analog clock and
   Analyse; take back, save the game, paste and your games. Under them: whose move it is, the
   **Clock** in a game with a clock, how the position looks (the bar; click it for Engine
   Thinking), one line saying how strongly Solrac plays and how long it thinks per move (click it
@@ -105,8 +104,8 @@ paint. Some of the deep study tools are only in Solrac for Mac, the full study w
 To see what Solrac for Mac adds, visit solrac-chess.com.
 
 The inspector on the right has the same buttons as the panel on a Mac, in the same three rows,
-under the evaluation bar, in **Quick actions**: **2D** or **3D**, Flip, the side view and Reset
-Camera (back to your seat); the board's labels, the chess clock's two buttons and Analyse; and
+under the evaluation bar, in **Quick actions**: Flip, the side view and Reset Camera (back to
+your seat); the board's labels, the chess clock's two buttons and Analyse; and
 take back, Save PGN, Paste and your games. The draw, resign, Move Now, Copy PGN and Copy FEN are
 in **Actions**, Help is **Solrac Help** in the menus, and Engine Thinking is the inspector's
 **Engine** tab. A greyed button can't be used just now: tap it and the line under the buttons
