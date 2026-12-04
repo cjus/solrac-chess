@@ -394,7 +394,8 @@ Everything the scene plays: the pieces and the clock at the top, then two tabs, 
 While Solrac speaks, and while you hold Talk, the music and the environment sound go down, and
 come back after (Settings → Avatar → Voice and music turns it off). With **Hands-free** on and music or an
 environment sound playing, the section suggests headphones, so the microphone hears you and not
-the sound.
+the sound. On an iPad the sound pauses while Solrac is in the background, and comes back where it
+left off.
 
 ## Interface {#interface}
 
