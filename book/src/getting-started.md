@@ -29,7 +29,8 @@ you like, and choose **Activate**. **Lost your key?** is on the same screen.
 
 - **The board** fills the middle. Click a piece and then a square, or drag it.
 - **The menu bar** is along the top of the window (the next picture shows it): **Solrac** (About, Settings, Quit), **Game** (New Game,
-  Games Library, Take Back, Chess Puzzles, Copy FEN, Copy PGN and more), **View**, **Settings** and **Help**.
+  Games Library, Take Back, Chess Puzzles, Copy FEN, Copy PGN and more), **View**, **Audio** (the track
+  playing, Pause, Next Track, Mute Solrac and Audio Settings…) and **Help**.
 
 ![The menu bar, with the Game menu open](images/menu-game.png)
 - **The panel** is on the right: Solrac's face, then **Quick actions**, three rows of buttons,
