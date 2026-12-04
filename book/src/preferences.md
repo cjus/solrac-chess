@@ -365,8 +365,13 @@ The picture is the board from above, with you at the bottom:
   button**: **On** (to start), a press of the chess clock after each move in a game with a
   clock, or **Off**; heard in the **Middle** (to start) or **Placed** round the board.
   **Solrac** is heard across the board. **Effects**: one volume for the pieces and the clock,
-  0 to 100 % (70 % to start).
+  0 to 100 % (70 % to start). Switching the pieces or the clock on, placing the clock, or
+  letting go of Effects plays it once, so you hear it without waiting for a move.
 - **Room**: inside the room's walls, a little way off.
+  - **Acoustics**: **None** (to start), **Small study room**, **Club room** or **Tournament
+    hall**: the room's echo, from short and soft to long and dark. It is heard on the pieces
+    and the clock, the music and the room's sound; the outside's sound, beyond the walls, has
+    none. Choosing one plays a piece landing in it.
   - **Music**: **None** (to start), or one of Solrac's genres of calm, instrumental music made
     for thinking (until the first genres come with a later version of Solrac, the list has
     only None); **Random** (to start; never the same track twice running) or **In sequence**;
