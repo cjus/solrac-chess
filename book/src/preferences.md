@@ -1,6 +1,6 @@
 # Settings, page by page
 
-Open Settings with ⌘, or **Settings → All Settings...**. On an
+Open Settings with ⌘, (Ctrl+, on Windows and Linux) or **Solrac → Settings...**. On an
 iPad, choose **Settings…** in the menus on the left. Changes take hold at once and are
 remembered.
 
@@ -12,7 +12,9 @@ section at the top.
 Some changes take a moment to arrive: a painted environment (the clouds take a few seconds),
 or another chess set, board, table or floor, and the analog clock the first time. The board
 keeps its old look meanwhile, and a small spinning pawn at the top of the board says what is
-coming, such as "Changing the environment", until it is there. Solrac Help,
+coming, such as "Changing the environment", until it is there. Picking a scene that changes
+any of them shows the pawn at once, with "Changing the scene", until the whole scene has
+arrived. Solrac Help,
 the keyboard shortcuts, Feedback and About are in the menus: the **Help** and **Solrac** menus
 on a computer, the menus on the left on an iPad.
 
@@ -225,9 +227,8 @@ The 3D board's chess clock.
   **Digital** is the usual one. **Edge-lit** is the same clock in dark metal with lines of
   light, made for the Solrac sets: its lights follow the board's, and turn red when the
   running side's time is short. **Analog** is a wooden clock with two dials, whose hands,
-  flags and buttons follow the game (see [Playing a game](playing.md)). The panel's analog
-  clock button switches to the analog clock and back to the digital clock you chose,
-  Digital or Edge-lit; Solrac remembers both choices.
+  flags and buttons follow the game (see [Playing a game](playing.md)). Solrac remembers
+  your choice, and a scene you save keeps it.
 - **Clock shell** (the digital clock): the colour of the clock's shell. Pick it from
   the colour picker, or click a swatch: **Original black** (the usual one), **Cognac** or
   **Burgundy**. **Reset** appears once you change it. The analog clock is its own wood and the

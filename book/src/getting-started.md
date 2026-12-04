@@ -130,8 +130,8 @@ and your keyboard shortcuts all work. It only moves the menu bar's commands:
   Smaller Text, and the Scene list.
 - The menus have the Opening Explorer, **Documentation** (cb2026's book, in your browser) under
   Solrac Help, and **Quit Solrac** at the bottom.
-- Engine Thinking and Engine Mind are on the inspector's **Engine** tab, and the Settings menu's
-  toggles are on Settings' pages.
+- Engine Thinking and Engine Mind are on the inspector's **Engine** tab, and **Settings…** is
+  in the menus, as on an iPad.
 
 It is the iPad's design only: a computer has no on-screen keyboard, and you use the mouse and
 keyboard as before. To go back, choose **Computer** under **Layout**.
