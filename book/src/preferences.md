@@ -380,7 +380,8 @@ Everything the scene plays: the pieces and the clock at the top, then two tabs, 
   as long as it is chosen, looping without a break. A sound that isn't on your computer yet
   shows its size in the list, and downloads the first time you choose it (about 5 to 13 MB),
   with its progress under the list and **Cancel**. The sound before it keeps playing until it
-  is ready. After that it plays without downloading again.
+  is ready. If the download fails, a line says why, with **Try again**, which picks up where it
+  stopped. After that it plays without downloading again.
 - **Volume**: 50 % to start.
 
 **Where it plays**, for the music and for the environment sound, each its own:
