@@ -24,23 +24,22 @@ Every other computer gets High quality and everything read aloud. Every computer
 
 The biggest saving is the 2D board. It is drawn by the panel's own code, with no 3D scene:
 on a small Intel chip it drew about 60 frames a second where the 3D board managed about 12.
-Choose **2D board** under **Main view** (Settings → Scene → View), or **Automatic**, which picks
-the 2D board on a weak graphics card and the 3D board on any other. Settings says when
-Automatic has chosen for you ("Automatic is showing the 2D board: this graphics card is a weak
-one").
+Choose **2D board** under **Main view** (Settings → Scene → View), or a scene that has it.
+Solrac doesn't switch to it for you: a scene looks the same on every computer.
 
 ## Choosing for yourself
 
 ![Settings, the Interface page: Quality](images/preferences-interface.png)
 
-- **Main view** (Settings → Scene → View): **Automatic**, **3D board** or **2D board**. See [the 2D board](playing.md#the-2d-board).
+- **Main view** (Settings → Scene → View): **3D board**, **2D board**, **Sketch** or
+  **Floating board**. It starts at **3D board**. See [the 2D board](playing.md#the-2d-board).
 - **Quality** (Settings → Interface → Graphics): **Automatic**, **High** or **Low**.
 - **Read replies aloud** (Settings → Avatar → Voice, and the speaker button in the Rail):
   **Automatic**, **Always**, **In voice mode** or **Never**. Choosing **Always** reads
   everything, as on a stronger computer; the speaker button turns reading on or off for now.
 
 Your choice is kept, and beats Automatic from then on, even if you later change computers.
-Choosing **Automatic** again hands the decision back. **Main view** starts at **3D board**.
+Choosing **Automatic** again hands the decision back.
 
 ## If it is still slow
 

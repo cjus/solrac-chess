@@ -123,13 +123,12 @@ A scene saved before scenes kept the view opens on the 3D board.
 
 ### View {#view}
 
-- **Main view**: **Automatic**, **3D board** (the photographic board and pieces, the choice
-  to start), **2D board** (a large flat board, see [Playing a game](playing.md)), **Sketch**
-  (the board and pieces drawn in ink on parchment, as a page of an inventor's notebook) or
-  **Floating board** (the board afloat in a daytime sky, as an optical illusion: Solrac's
-  pieces hang beneath it and yours stand on it). A line under it says what Automatic chose.
-  Automatic picks the 2D board on a computer with a weak graphics card, and never the Sketch
-  view or the Floating board; see [On a slower computer](slow-computers.md).
+- **Main view**: **3D board** (the photographic board and pieces, the choice to start),
+  **2D board** (a large flat board, see [Playing a game](playing.md); the lightest on a slow
+  computer, see [On a slower computer](slow-computers.md)), **Sketch** (the board and pieces
+  drawn in ink on parchment, as a page of an inventor's notebook) or **Floating board** (the
+  board afloat in a daytime sky, as an optical illusion: Solrac's pieces hang beneath it and
+  yours stand on it).
 
 Under it are only the looks of the view you are using: the Sketch view's in the Sketch view,
 the 2D board's on the 2D board, and neither on the 3D or Floating board. A line says where each
@@ -185,7 +184,9 @@ one you aren't using shows.
   sets, **Chess set** says **Custom**.
 
 The Sketch view draws the pieces in ink, and the Floating board hangs them from the board, so both
-have this section; the 2D board draws its own pieces, coloured under **Interface → 2D board**.
+have this section. The Sketch view has **Pieces** but no **Chess set**: it uses only a set's
+pieces, and rules its own board in ink. The 2D board draws its own pieces, coloured under
+**Interface → 2D board**.
 
 ### Board {#board}
 
