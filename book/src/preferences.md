@@ -29,9 +29,11 @@ and **Done**, and its **?** is a round button at the page's upper right. **Done*
 keyboard) puts it away. The sheet never dims the board, so you can see your changes as you make
 them.
 
-Settings shows only what works with the board you are using, and says so. With the 2D board,
-the Scene page has **View**, **Background** (with only Black and white in it) and **Sounds**. In
-the Sketch view and on the Floating board, it has **View**, **Pieces**, **Board** and **Sounds**. A note at the top of
+Settings shows only what works with the board you are using, and says so, section by section
+and, inside a section, row by row. With the 2D board,
+the Scene page has **View**, **Camera** (with only Black and white in it) and **Sounds**. On the
+Floating board and in the Sketch view it has **View**, **Pieces**, **Board**, **Camera** and
+**Sounds**, with what that view's camera can't use greyed out and a line saying why. A note at the top of
 the page names the board you are using and what comes back when you switch to the 3D board. The
 View menu leaves out the camera with the 2D board; the Sketch view and the Floating board keep
 it.
@@ -77,13 +79,13 @@ Under **Chess puzzles** (not on an iPad, which has the starter set):
 ![Settings, the Scene page, with saved scenes](images/preferences-scene.png)
 
 How the board looks and sounds, on one page: **View**, **Pieces**, **Board**, **Clock**, **Table
-and floor**, **Background**, **Lights** and **Sounds**. Each is a section of its own, with its name
-at the top. In the window at its usual size the sections are in one column; widen the window
-past about 900 points and they are in two. The chips above them (View, Pieces, Board, Clock,
-Table, Background, Lights, Sounds) scroll a section to the top, and the chip of the section at the top
-is lit.
+and floor**, **Background**, **Lights**, **Camera** and **Sounds**. Each is a section of its own,
+with its name at the top. In the window at its usual size the sections are in one column; widen
+the window past about 900 points and they are in two. The chips above them (View, Pieces, Board,
+Clock, Table, Background, Lights, Camera, Sounds) scroll a section to the top, and the chip of
+the section at the top is lit.
 
-**Scenes.** A scene is a look you keep, with a name and a picture: all eight sections at once,
+**Scenes.** A scene is a look you keep, with a name and a picture: all nine sections at once,
 the board's whole look in one place, the view included, so a scene can be a 3D board, a 2D
 board in its own colours or a drawing in the Sketch view.
 Set them as you like, then **Save as scene…**, at the right of the row of pictures; type a name
@@ -128,14 +130,19 @@ A scene saved before scenes kept the view opens on the 3D board.
   pieces hang beneath it and yours stand on it). A line under it says what Automatic chose.
   Automatic picks the 2D board on a computer with a weak graphics card, and never the Sketch
   view or the Floating board; see [On a slower computer](slow-computers.md).
-- **Sketch view**:
+
+Under it are only the looks of the view you are using: the Sketch view's in the Sketch view,
+the 2D board's on the 2D board, and neither on the 3D or Floating board. A line says where each
+one you aren't using shows.
+
+- **Sketch view** (in the Sketch view):
   - **Paper and ink**: **Sepia ink** (brown iron-gall ink on parchment, to start), **Red chalk**
     (on cream paper) or **Blue paper** (grey metalpoint on blue paper, washed in brown).
   - **Boiling lines**: each line is drawn afresh ten times a second, so the drawing shimmers as
     a hand-drawn film does. Off to start.
   - **Notes and sketches**: the inventor's written notes and drafted studies round the board.
     Turn them off for a clean sheet with only the board. On to start.
-- **2D board**:
+- **2D board** (on the 2D board):
   - **Background**: **Midnight**, **Graphite**, **Slate**, **Forest**, **Wine** or **Sand**,
     each a swatch, or one of the same four wood floors as the 3D board's, which puts the flat
     board on the floor, the floor a little darker so the board stands out.
@@ -269,20 +276,6 @@ With **Room paint**, the room is a wall of your own colour, and more controls ap
 - **Colour in the light**: from 0 to 100 % (25 % to start), how much of the wall's colour
   reaches the board and the pieces' lacquer.
 
-**Black and white** draws the board in black and white: the 3D board at either quality, and the
-2D board with its background and pieces. **Off** (to
-start) keeps it in colour. **Mono** is plain black and white: the brightness your eye already
-sees in the colours. **Grit** is punchy, with deep blacks, bright whites and coarse grain, like
-high-contrast film. **Selenium** has cool purple-black shadows and neutral whites, like a toned
-fine-art print. **Film** has a gentle curve, fine grain and faintly warm paper. **Mono +
-sharpen** is Mono with its fine detail sharpened (on the 2D board, whose drawings are already
-sharp, it is Mono). Only the board turns grey: the panels, the menus and the chat stay in
-colour, and so do the Sketch view and the Engine Mind view. The arrows and marks on the board turn grey with it; they still show by their brightness
-and shape. The grain of Grit and Film stands still: the same pattern on every frame, whether
-the board moves or not.
-
-![The board in each look: Off, Mono and Grit above; Selenium, Film and Mono + sharpen below](images/monochrome-looks.png)
-
 ### Lights {#lights}
 
 **Sun** (about 81 to 5200 lux, 650 to start) and **Fill** (12.5 to 800 %,
@@ -299,6 +292,59 @@ the board, so you can judge the light on the board itself: at the board's left o
 board as usual while it is there. It names the scene in use, with a dot when its lights are
 edited. **Reset** puts the light back as it starts, and **Done** (or Esc) brings Settings back
 at Lights.
+
+### Camera {#camera}
+
+How the camera draws the board: black and white, then the lens and what it does to the picture.
+The 3D board uses all of them. The Floating board and the Sketch view are 3D views too, and use
+what fits them; the rest is greyed out, with a line saying why:
+
+- **Floating board**: Exposure, Glow and Vignette. Its illusion needs its own long lens, sharp
+  at every depth, so Lens and Background blur are greyed.
+- **Sketch view**: Lens and Vignette. Its ink has no blur or glow and keeps its own tones, so
+  Background blur, Exposure and Glow are greyed, and so is Black and white: the Sketch view
+  keeps its own ink and paper.
+- **2D board**: Black and white only, with a line saying where the rest are.
+
+**Black and white** draws the board in black and white: the 3D board at either quality, and the
+2D board with its background and pieces. **Off** (to
+start) keeps it in colour. **Mono** is plain black and white: the brightness your eye already
+sees in the colours. **Grit** is punchy, with deep blacks, bright whites and coarse grain, like
+high-contrast film. **Selenium** has cool purple-black shadows and neutral whites, like a toned
+fine-art print. **Film** has a gentle curve, fine grain and faintly warm paper. **Mono +
+sharpen** is Mono with its fine detail sharpened (on the 2D board, whose drawings are already
+sharp, it is Mono). Only the board turns grey: the panels, the menus and the chat stay in
+colour, and so do the Sketch view and the Engine Mind view. The arrows and marks on the board turn grey with it; they still show by their brightness
+and shape. The grain of Grit and Film stands still: the same pattern on every frame, whether
+the board moves or not.
+
+![The board in each look: Off, Mono and Grit above; Selenium, Film and Mono + sharpen below](images/monochrome-looks.png)
+
+**Lens**: **Wide · 28 mm**, **Standard · 45 mm** (to start), **Portrait · 85 mm** or
+**Telephoto · 135 mm**, the focal lengths of a full-frame camera. The lens changes how much the
+camera takes in, from where it is: Wide shows more of the table and the room round the board,
+Portrait and Telephoto come in closer on it. Zoom in or out to your liking; through Telephoto
+you can zoom out until the whole board is in the picture. **R** and **Z** put the camera where
+they always do, whatever the lens, and changing the lens doesn't move it.
+
+![The board from the same place through the Wide, Standard and Telephoto lenses](images/camera-lenses.png)
+
+**Background blur**: how much the lens blurs what lies beyond the board, the table's far end and
+the room. **None** keeps everything sharp, close-ups too; **Light**, **Natural** (to start) and
+**Strong** blur more. The board itself stays sharp whichever you choose. With a set or a board
+that has lights on the table, Strong blurs no more than Natural, so the lights don't haze.
+
+**Exposure**: brighter or darker, from −2 to +2 stops (0 to start), as a camera's exposure dial.
+The pieces' reflection in the board keeps step.
+
+**Glow**: the soft glow round the brightest highlights and lights, from 0 to 300 % (100 % to
+start).
+
+**Vignette**: the picture's corners darkened, from 0 (to start) to 100 %.
+
+Background blur and Glow are greyed at Low quality, which leaves them out, with a line saying
+so (Interface → Graphics). **Reset camera** puts the lens, blur, exposure, glow and vignette
+back as they start; it leaves Black and white as it is.
 
 ### Sounds {#sounds}
 
@@ -326,8 +372,8 @@ How Solrac itself works, which isn't part of a scene.
   Layout stays on this page in either one, so you can switch back. An iPad always shows its own
   layout, and has no Layout choice.
 - **Graphics**: **Quality**, **Automatic**, **High** or **Low**. A line under it says what
-  Automatic is drawing. See [On a slower computer](slow-computers.md). Black and white is in
-  the Scene page's **Background**.
+  Automatic is drawing. See [On a slower computer](slow-computers.md). Black and white, the
+  lens and its effects are in the Scene page's **Camera**.
 - **Board view** (the board's look is the Scene page's: **Main view**, the 2D board, the
   coordinates and the chess clock):
   - **Auto-zoom** (on to start). When a panel opens, the board zooms to the largest view the
