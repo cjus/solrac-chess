@@ -369,7 +369,9 @@ The picture is the board from above, with you at the bottom:
   letting go of Effects plays it once, so you hear it without waiting for a move.
 - **Room**: inside the room's walls, a little way off.
   - **Acoustics**: **None** (to start), **Small study room**, **Club room** or **Tournament
-    hall**: the room's echo, from short and soft to long and dark. It is heard on every sound
+    hall**: the room's echo. A study's books and curtains soak most of it up; a club room
+    less; a tournament hall's bare floor and high ceiling hardly at all, so it rings long and
+    clear. It is heard on every sound
     on the board and in the room: the pieces, the clock, Solrac's voice, the music and the
     room's sound. The outside's sound, beyond the walls, has none.
   - **Music**: **None** (to start), or one of Solrac's genres of calm, instrumental music made
