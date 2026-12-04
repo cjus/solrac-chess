@@ -350,54 +350,53 @@ back as they start; it leaves Black and white as it is.
 
 ### Audio {#audio}
 
-![Settings, the Scene page's Audio section, with rain placed to the left](images/preferences-audio.png)
+![Settings, the Scene page's Audio section: the soundscape's picture and a line for each ring](images/preferences-audio.png)
 
-Everything the scene plays: the pieces and the clock at the top, then two tabs, **Music** and
-**Environment**. A scene keeps all of it, so a rainy-night scene can bring its rain back.
+Everything the scene plays, as a **soundscape**: three rings of sound round the board. The
+section shows its picture and a line for each ring; **Edit soundscape…** (or a click on the
+picture) opens it. A scene keeps all of it, so a rainy-night scene can bring its rain back.
 
-**Effects**: the pieces and the clock.
+![The soundscape: the rings round the board, and the choices for each](images/soundscape.png)
 
-- **Pieces landing**: **Wood** (to start), wood on wood as each piece reaches its square, or
-  **Off**.
-- **Clock button**: **On** (to start), a press of the chess clock after each move in a game with
-  a clock, or **Off**.
-- **Volume**: one for the pieces and the clock, 0 to 100 % (70 % to start); greyed out when
-  both are off.
+The picture is the board from above, with you at the bottom:
 
-**Music**
+- **Board**: what is on the table, close and clear. **Pieces landing**: **Wood** (to start),
+  wood on wood as each piece reaches its square, heard in the middle, or **Off**. **Clock
+  button**: **On** (to start), a press of the chess clock after each move in a game with a
+  clock, or **Off**; heard in the **Middle** (to start) or **Placed** round the board.
+  **Solrac** is heard across the board. **Effects**: one volume for the pieces and the clock,
+  0 to 100 % (70 % to start).
+- **Room**: inside the room's walls, a little way off.
+  - **Music**: **None** (to start), or one of Solrac's genres of calm, instrumental music made
+    for thinking (until the first genres come with a later version of Solrac, the list has
+    only None); **Random** (to start; never the same track twice running) or **In sequence**;
+    its volume (50 % to start). While a track plays, its name shows with **Pause** and
+    **Next**. Each track fades into the next.
+  - **Sound**: **None** (to start), **Fireplace**, **Café** or **Library**, and its volume
+    (50 % to start).
+- **Outside**: beyond the walls, heard through them: quieter and softer.
+  - **Sound**: **None** (to start), **Rain**, **Thunderstorm**, **Wind**, **Ocean**,
+    **Forest**, **Stream** or **Summer night**, and its volume (50 % to start).
+  - **Window**: **Closed** (to start) or **Open**, which lets more of the outside in.
 
-- **Genre**: **None** (to start), or one of Solrac's genres of calm, instrumental music made
-  for thinking. Until the first genres come with a later version of Solrac, the list has only
-  None.
-- **Order**: **Random** (to start; never the same track twice running) or **In sequence**.
-- **Volume**: 50 % to start.
-- While a track plays, its name shows here with **Pause** and **Next**. Each track fades into
-  the next.
+The room's sound and the outside's play together, with the music: a fireplace on your left and
+rain outside, say. Each sound plays for as long as it is chosen, looping without a break. A sound
+that isn't on your computer yet shows its size in the list, and downloads the first time you
+choose it (about 5 to 13 MB), with its progress under the list and **Cancel**. The sound before
+it keeps playing until it is ready. If the download fails, a line says why, with **Try again**,
+which picks up where it stopped. After that it plays without downloading again.
 
-**Environment**
+**Where each sound plays**: **Around** (to start) fills its ring, as recorded, all around you.
+**Placed** puts it at one place on its ring, shown as a marker. A sound stays on its own ring:
+drag its marker round it, or click its name, then click where on the picture it should go or
+use the left and right arrow keys. Positions are your seat's: turning the camera, or playing
+Black, doesn't move a sound. Two speakers can tell left from right, but not in front from
+behind, so a sound behind you is only a little softer and quieter.
 
-- **Sound**: **None** (to start), **Fireplace**, **Rain**, **Thunderstorm**, **Wind**,
-  **Ocean**, **Forest**, **Stream**, **Summer night**, **Café** or **Library**. Each plays for
-  as long as it is chosen, looping without a break. A sound that isn't on your computer yet
-  shows its size in the list, and downloads the first time you choose it (about 5 to 13 MB),
-  with its progress under the list and **Cancel**. The sound before it keeps playing until it
-  is ready. If the download fails, a line says why, with **Try again**, which picks up where it
-  stopped. After that it plays without downloading again.
-- **Volume**: 50 % to start.
-
-**Where it plays**, for the music and for the environment sound, each its own:
-
-- **Around** (to start): as recorded, all around you.
-- **Placed**: a picture of the board from above, with you at the bottom. Click or drag in it
-  to put the sound to your left or right, and near or far: far is quieter and softer. Drop it
-  on the board to put it back to Around. Positions are your seat's: turning the camera, or
-  playing Black, doesn't move a sound. Two speakers can tell left from right and near from far,
-  but not in front from behind or above, so the picture has only the front and sides.
-
-While Solrac speaks, and while you hold Talk, the music and the environment sound go down, and
-come back after (Settings → Avatar → Voice and music turns it off). With **Hands-free** on and music or an
-environment sound playing, the section suggests headphones, so the microphone hears you and not
-the sound. On an iPad the sound pauses while Solrac is in the background, and comes back where it
+While Solrac speaks, and while you hold Talk, the music and the sounds go down, and come back
+after (Settings → Avatar → Voice and music turns it off). With **Hands-free** on and music or a
+sound playing, the soundscape suggests headphones, so the microphone hears you and not the
+sound. On an iPad the sound pauses while Solrac is in the background, and comes back where it
 left off.
 
 ## Interface {#interface}
@@ -492,7 +491,7 @@ asks you to choose again.
 These aren't part of a scene: they stay the same in every scene.
 
 - **Voice volume**: how loud Solrac reads aloud, 0 to 100 % (100 % to start).
-- **Lower music and environment while Solrac speaks**: on to start. They go down while Solrac
+- **Lower music and sounds while Solrac speaks**: on to start. They go down while Solrac
   speaks or you hold Talk, quickly, and come back slowly a moment after it stops, so they don't
   rise and fall between sentences.
 - **Show the track's name when it starts**: off to start. When on, a short note at the bottom
