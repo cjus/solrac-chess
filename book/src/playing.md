@@ -233,16 +233,11 @@ You can also drop a `.pgn` file on the window. See [Your games library](games.md
 
 ## The 2D board
 
-Prefer a flat board, or is your computer slow? The panel's **2D / 3D** button (the cube, in the
-row under Solrac's face) switches between the two boards: lit, the 3D board shows; click it for
-the 2D one, and again for the 3D one. On an iPad it is among the inspector's buttons, under the
-evaluation bar, and it says which board a tap takes you to: **2D** on the 3D board, **3D** on
-the 2D one. **Zoom to Fit** is in **Actions**, on the 3D board.
-**Settings → Scene → View → Main view → 2D board** does the same, and Solrac remembers either. The 2D board fills the window with a large flat board instead
-of the 3D one, and nothing of the 3D scene is
-drawn, which is much lighter on the computer. Solrac starts on the 3D board; **Automatic**
-chooses the 2D board for you on a computer with a weak graphics card (see
-[On a slower computer](slow-computers.md)).
+Prefer a flat board, or is your computer slow? Choose **Settings → Scene → View → Main view →
+2D board**, or a scene that has it, and Solrac remembers it; choose **3D board** there, or
+another scene, to go back. The 2D board fills the window with a large flat board instead of the
+3D one, and nothing of the 3D scene is drawn, which is much lighter on the computer (see
+[On a slower computer](slow-computers.md)). Solrac starts on the 3D board.
 
 ![The 2D board](images/board-2d.png)
 
@@ -273,8 +268,7 @@ from the chat are drawn in the page's second ink. On the same page, choose its *
 (**Sepia ink**, **Red chalk** or **Blue paper**), whether its lines **boil**, drawn afresh ten
 times a second like a hand-drawn film, and whether it shows its **Notes and sketches**: turn them
 off for a clean sheet with only the board. **Black and white** (Settings → Scene → Camera) doesn't apply to
-it, and Automatic never picks it. From the Sketch view, the panel's **2D** button shows the 2D
-board, and its **3D** button there the 3D board; choose Sketch in Settings to come back.
+it.
 
 ![The Sketch view in a game with a clock: two sketched analog dials beside the board, each with its red flag lifted as its minute hand nears 12](images/notebook-clock.png)
 
@@ -296,9 +290,7 @@ to a view from overhead, and down only as far as the illusion holds. The **Flip*
 
 It uses your chess set, pieces and board, and **Show board coordinates**. The room, the table,
 the chess clock and the captured pieces aren't drawn, and the sky is the view's own, whatever
-your scene's Environment; the game's clocks are in the panel. Automatic never picks it. From the
-Floating board, the panel's **2D** button shows the 2D board, and its **3D** button there the 3D
-board; choose Floating board in Settings to come back.
+your scene's Environment; the game's clocks are in the panel.
 
 ## The camera
 
@@ -321,7 +313,7 @@ leaning over it at a tournament. `R`, **View → Reset Camera**, the panel's Res
 loaded game all come back to it. On an iPad with a keyboard attached, the arrow keys, `F`, `S`,
 `Z` and `R` work as on a computer.
 
-**Flip** (the panel's button beside **2D**, or **View → Flip Board**) turns the camera slowly
+**Flip** (the first of the panel's buttons, or **View → Flip Board**) turns the camera slowly
 round to the other side, and `L` shows or hides the labels round the board.
 
 **Side View** (the button beside **Flip**, **View → Side View**, or `S`) shows the board from
