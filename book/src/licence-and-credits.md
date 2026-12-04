@@ -40,7 +40,10 @@ eSpeak NG's pronunciation data (GPL-3.0-or-later), and NVIDIA's
 [Parakeet TDT 0.6B v2](https://huggingface.co/nvidia/parakeet-tdt-0.6b-v2) (CC-BY-4.0), as
 converted for use on a device by [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx):
 Parakeet's weights converted to ONNX and stored as 8-bit integers. The piece and clock sounds are recordings by JJTaynos given to the public domain
-(CC0). The position previews use chess pieces by Colin M. L. Burnett.
+(CC0). The environment sounds (fireplace, rain, thunderstorm, wind, ocean, forest, stream,
+summer night, café and library) are recordings given to the public domain (CC0) on Freesound by
+visionear, bassimat, BonnyOrbit, DBlover, Fenodyrie, keng-wai-chane-chick-te, savvah,
+bittermelonheart and morosopher. The position previews use chess pieces by Colin M. L. Burnett.
 
 ## Third-party notices
 

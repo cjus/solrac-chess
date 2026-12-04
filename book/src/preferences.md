@@ -19,7 +19,7 @@ the keyboard shortcuts, Feedback and About are in the menus: the **Help** and **
 on a computer, the menus on the left on an iPad.
 
 On a Mac, Windows or Linux, Settings is a window you can move and leave open while you play. On
-an iPad it is a small sheet, half the window's height, that opens in the middle of the window's
+an iPad it is a small sheet, about two thirds of the window's height, that opens in the middle of the window's
 height just right of the menus' words (at the left side when they are hidden), over the board.
 Its page scrolls (with a finger, or two fingers on a trackpad), and a small arrow in its lower
 right corner shows while there is more below. Dragging the bar along its top moves it anywhere.
@@ -31,9 +31,9 @@ them.
 
 Settings shows only what works with the board you are using, and says so, section by section
 and, inside a section, row by row. With the 2D board,
-the Scene page has **View**, **Camera** (with only Black and white in it) and **Sounds**. On the
+the Scene page has **View**, **Camera** (with only Black and white in it) and **Audio**. On the
 Floating board and in the Sketch view it has **View**, **Pieces**, **Board**, **Camera** and
-**Sounds**, with what that view's camera can't use greyed out and a line saying why. A note at the top of
+**Audio**, with what that view's camera can't use greyed out and a line saying why. A note at the top of
 the page names the board you are using and what comes back when you switch to the 3D board. The
 View menu leaves out the camera with the 2D board; the Sketch view and the Floating board keep
 it.
@@ -79,10 +79,10 @@ Under **Chess puzzles** (not on an iPad, which has the starter set):
 ![Settings, the Scene page, with saved scenes](images/preferences-scene.png)
 
 How the board looks and sounds, on one page: **View**, **Pieces**, **Board**, **Clock**, **Table
-and floor**, **Background**, **Lights**, **Camera** and **Sounds**. Each is a section of its own,
+and floor**, **Background**, **Lights**, **Camera** and **Audio**. Each is a section of its own,
 with its name at the top. In the window at its usual size the sections are in one column; widen
 the window past about 900 points and they are in two. The chips above them (View, Pieces, Board,
-Clock, Table, Background, Lights, Camera, Sounds) scroll a section to the top, and the chip of
+Clock, Table, Background, Lights, Camera, Audio) scroll a section to the top, and the chip of
 the section at the top is lit.
 
 **Scenes.** A scene is a look you keep, with a name and a picture: all nine sections at once,
@@ -107,7 +107,8 @@ section you changed. Edits stay with the board but are kept in the scene only wh
 
 To rename or delete another scene, right-click its picture (on an iPad, touch and hold it, as
 the line under the row says). On an iPad the whole page scrolls together under your finger,
-with **Save as scene…** at the start of the row, and has no chips.
+with **Save as scene…** at the start of the row. The chips stay above it in one row:
+swipe the row sideways for the rest, and tap one to jump to its section.
 
 The View menu has your scenes too, under **View → Scene**: each scene, the one in use ticked and
 marked edited, then **Save Scene**, **Save as New Scene…**, **Revert Scene** and **Scene
@@ -347,15 +348,57 @@ Background blur and Glow are greyed at Low quality, which leaves them out, with 
 so (Interface → Graphics). **Reset camera** puts the lens, blur, exposure, glow and vignette
 back as they start; it leaves Black and white as it is.
 
-### Sounds {#sounds}
+### Audio {#audio}
+
+![Settings, the Scene page's Audio section, with rain placed to the left](images/preferences-audio.png)
+
+Everything the scene plays: the pieces and the clock at the top, then two tabs, **Music** and
+**Environment**. A scene keeps all of it, so a rainy-night scene can bring its rain back.
+
+**Effects**: the pieces and the clock.
 
 - **Pieces landing**: **Wood** (to start), wood on wood as each piece reaches its square, or
   **Off**.
 - **Clock button**: **On** (to start), a press of the chess clock after each move in a game with
   a clock, or **Off**.
-- **Music**: **None**. There is no music yet; it comes in a later version.
 - **Volume**: one for the pieces and the clock, 0 to 100 % (70 % to start); greyed out when
-  both are off. The chat's voice has its own volume.
+  both are off.
+
+**Music**
+
+- **Genre**: **None** (to start), or one of Solrac's genres of calm, instrumental music made
+  for thinking. Until the first genres come with a later version of Solrac, the list has only
+  None.
+- **Order**: **Random** (to start; never the same track twice running) or **In sequence**.
+- **Volume**: 50 % to start.
+- While a track plays, its name shows here with **Pause** and **Next**. Each track fades into
+  the next.
+
+**Environment**
+
+- **Sound**: **None** (to start), **Fireplace**, **Rain**, **Thunderstorm**, **Wind**,
+  **Ocean**, **Forest**, **Stream**, **Summer night**, **Café** or **Library**. Each plays for
+  as long as it is chosen, looping without a break. A sound that isn't on your computer yet
+  shows its size in the list, and downloads the first time you choose it (about 5 to 13 MB),
+  with its progress under the list and **Cancel**. The sound before it keeps playing until it
+  is ready. If the download fails, a line says why, with **Try again**, which picks up where it
+  stopped. After that it plays without downloading again.
+- **Volume**: 50 % to start.
+
+**Where it plays**, for the music and for the environment sound, each its own:
+
+- **Around** (to start): as recorded, all around you.
+- **Placed**: a picture of the board from above, with you at the bottom. Click or drag in it
+  to put the sound to your left or right, and near or far: far is quieter and softer. Drop it
+  on the board to put it back to Around. Positions are your seat's: turning the camera, or
+  playing Black, doesn't move a sound. Two speakers can tell left from right and near from far,
+  but not in front from behind or above, so the picture has only the front and sides.
+
+While Solrac speaks, and while you hold Talk, the music and the environment sound go down, and
+come back after (Settings → Avatar → Voice and music turns it off). With **Hands-free** on and music or an
+environment sound playing, the section suggests headphones, so the microphone hears you and not
+the sound. On an iPad the sound pauses while Solrac is in the background, and comes back where it
+left off.
 
 ## Interface {#interface}
 
@@ -443,6 +486,17 @@ asks you to choose again.
 
 - **Show captions**: on to start. What Solrac says appears as closed captions above the Rail, a
   sentence at a time, whether or not it is read aloud.
+
+**Voice and music**
+
+These aren't part of a scene: they stay the same in every scene.
+
+- **Voice volume**: how loud Solrac reads aloud, 0 to 100 % (100 % to start).
+- **Lower music and environment while Solrac speaks**: on to start. They go down while Solrac
+  speaks or you hold Talk, quickly, and come back slowly a moment after it stops, so they don't
+  rise and fall between sentences.
+- **Show the track's name when it starts**: off to start. When on, a short note at the bottom
+  left of the board names each track as it begins.
 
 ## AI {#ai}
 
