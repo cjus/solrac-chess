@@ -114,8 +114,8 @@ can change your answer under **Settings → AI**.
   If the two are too close (loud speakers, a quiet voice), the chat says so: turn Solrac down
   or speak closer to the microphone. Stop always interrupts it. Nothing is sent to the chat
   from the sound check, and no sound check happens if replies aren't read aloud. If music or
-  an environment sound plays (Settings → Scene → Audio), use headphones: the microphone then
-  hears you and not the sound.
+  a sound plays (Settings → Scene → Audio), use headphones: the microphone then hears you and
+  not the sound.
 - **Read aloud** switches replies on (Always) or off (Never). **Settings → Avatar**
   chooses Automatic, Always, In voice mode (when Hands-free is on) or Never, and the voice.
   Automatic reads everything, except on a computer with a weak graphics card, where it reads
