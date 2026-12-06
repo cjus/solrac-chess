@@ -198,7 +198,9 @@ one you aren't using shows.
   same disc, and what it is is carved into its top inside a ring and painted in the cut. The
   drawings are the 2D board's. White's are bold outlines in red and Black's solid figures in
   black, so the two sides differ by shape as well as by colour. Every disc is set down the
-  same way round: both sides' drawings read upright from White's side of the board.
+  same way round, upright for the seat you see the board from: **Flip** turns them all to
+  read from the other player's seat. Turning the camera yourself, or the side view, leaves
+  them as they are.
 
   ![The carved discs on the Classic board](images/carved-discs.png)
 
