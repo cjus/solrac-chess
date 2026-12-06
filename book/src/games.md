@@ -41,13 +41,13 @@ The panel's last row of buttons has the files', after take back, in this order:
    name. A line under the row says where it went ("Saved as ~/Documents/Solrac/...") or why it
    couldn't be saved.
 2. **Paste** loads what is on the clipboard: a game (PGN) or a position (FEN) to step through, or,
-   if it holds several games, imports them (see below).
+   if it holds several games, imports them (see below). **Game → Paste Game** does the same.
 3. **Games** opens the Games window, and closes it again when it is lit. You can also use
    **Game → Games Library** or **⌘L** (**Ctrl+L**).
 **Analyse**, which reviews a game once it is over, ends the row above.
 
-**Game → Copy FEN** puts the position on the clipboard, and **Game → Copy PGN** the whole game
-(on an iPad, both are in **Actions**). Tags,
+**Game → Copy FEN** puts the position on the clipboard, and **Game → Copy PGN** the whole game;
+**Game → Paste Game** loads them back (on an iPad, all three are in **Actions**). Tags,
 comments, symbols and variations are kept as they were read.
 
 ## The Games window {#games}
@@ -103,7 +103,7 @@ The same rule decides what happens to the text or file you give Solrac:
 How to give it:
 
 - **Drop** a `.pgn` or `.fen` file on the window.
-- **Paste** with the panel's paste button.
+- **Paste** with **Game → Paste Game** or the panel's paste button.
 - **Import**, in the Games window, opens a file dialog for a PGN file, up to 256 MB. It always
   imports, however many games the file holds.
 
