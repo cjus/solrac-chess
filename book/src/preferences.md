@@ -156,9 +156,18 @@ one you aren't using shows.
 ### Pieces {#pieces}
 
 - **Chess set**: **Classic wood** (to start), **Ebony + maple**, **Medieval pewter**,
-  **Solrac Lightline** or **Solrac Mech**, each its pieces on its own board. **Medieval
-  pewter** is a set of cast figures (a king with his sword, a queen, a bishop with his
-  crozier, an armoured warhorse and a brick tower) in polished and blackened pewter on oak.
+  **Lewis chessmen**, **Solrac Lightline** or **Solrac Mech**, each its pieces on its own
+  board. **Medieval pewter** is a set of cast figures (a king with his sword, a queen, a
+  bishop with his crozier, an armoured warhorse and a brick tower) in polished and blackened
+  pewter on oak. **Lewis chessmen** is a set of squat carved figures after the 12th-century
+  chessmen found on the Isle of Lewis: a king with his sword across his knees and a queen
+  with her hand to her cheek, both on thrones, a bishop with his crozier, a knight on a
+  pony, a warder with sword and shield for the rook, and small slabs for pawns, in ivory and
+  red-stained ivory. Their board is old ivory too, its dark squares carved with knotwork;
+  under **Board** it is **Carved ivory**.
+
+  ![The Lewis chessmen on their carved board](images/lewis-set.png)
+
   The two **Solrac** sets are the Classic pieces' shapes in the casing of Solrac's robot,
   white ceramic against gloss black, with lights of their own, on a board of brushed steel
   and gun metal: **Solrac Lightline** is drawn with thin lines of light, up each stem and
@@ -178,7 +187,7 @@ one you aren't using shows.
 
   ![A pawn turning red as it is captured, and the board red when the game is over](images/solrac-lights.png)
 - **Pieces**: any set's pieces, on any board (choose the board under **Board**), say the
-  Medieval pewter figures on the maple and ebony board. Besides the five sets' pieces there
+  Medieval pewter figures on the maple and ebony board. Besides the six sets' pieces there
   are **Jade + black** and **Carrara + Nero**, the Classic pieces' shapes in stone, and **1852
   Staunton**, the heavier Staunton of the first sets, with its carved knight, in boxwood and
   ebony. Choosing a **Chess set** sets the pieces and the board; when they come from different
