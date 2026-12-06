@@ -83,7 +83,9 @@ The panel's chess clock button hides it, and the board, the captured pieces and 
 back its room; click it again to bring the clock back. The panel's clocks stay either way, and
 Solrac remembers your choice.
 Beside the Terraced and Wooden posts boards, whose squares stand tall, the clock stands on a
-wooden column that lifts it halfway up the squares, so you can see it over them.
+wooden column that lifts it halfway up the squares, so you can see it over them. Beside the
+Carved oak board it stands on a small carved oak table made to match the board, just under
+the squares.
 On the 2D board there is no 3D clock; the panel's clocks are the clocks. In the Sketch view, two
 sketched analog dials stand in for it (see [The Sketch view](#the-sketch-view)).
 

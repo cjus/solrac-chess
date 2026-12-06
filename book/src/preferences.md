@@ -214,7 +214,9 @@ rosewood base frame) and **Carved oak** (a deep oak box standing on four corner 
 carved mouldings round it: leaf tips, egg and dart, and a band of small fans; its squares are
 tiles of the same oak, the dark ones dyed a darker brown). The chess clock and the captured
 pieces move to suit each board's size; beside Carved oak, whose squares stand 13 cm above the
-table, they stand on the table, below the squares, as beside a real box.
+table, the captured pieces stand on the table, below the squares, as beside a real box, and
+the clock stands on a small carved oak table made to match the board, which lifts it to just
+under the squares.
 
 ![The Carved oak board, with the Lewis chessmen on it](images/carved-oak-board.png)
 
