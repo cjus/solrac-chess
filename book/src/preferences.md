@@ -150,8 +150,9 @@ one you aren't using shows.
     **Reset board colours** appears once you change either, and puts both back. The dark
     squares' colour is also the colour of the border round the board.
 - **Show board coordinates**: the letters a–h and figures 1–8 round the board, on every board
-  and in every main view (the Sketch view letters them in ink round its board), on to start.
-  The **L** key and the panel's labels button switch them too.
+  but **Carved oak**, which has none, and in every main view (the Sketch view letters them in
+  ink round its board), on to start. The **L** key and the panel's labels button switch them
+  too.
 
 ### Pieces {#pieces}
 
@@ -204,17 +205,24 @@ pieces, and rules its own board in ink. The 2D board draws its own pieces, colou
 its own in ink, with a line under it saying so): the sets' boards, the last of them **Steel +
 gun metal**, the two Solrac sets' board (brushed metal squares in a dark metal frame, with a
 thin line of light round the squares, another round its edge, lit coordinates and a faint
-light between the squares); then, under a line, five boards with edges of their own,
+light between the squares); then, under a line, six boards with edges of their own,
 each in its own woods: **Regency** (a carved, stepped border under a raised field, in bud
 rosewood), **Rounded** (large rounded corners, in golden rosewood), **Bevel** (a wide
 bevel on an ebony frame banded in golden rosewood), **Raised field** (the squares standing
-above a matt walnut frame) and **End grain** (a thick end-grain block standing on a thin
-rosewood base frame). The chess clock and the captured pieces move to suit each board's size.
+above a matt walnut frame), **End grain** (a thick end-grain block standing on a thin
+rosewood base frame) and **Carved oak** (a deep oak box standing on four corner posts, with
+carved mouldings round it: leaf tips, egg and dart, and a band of small fans; its squares are
+tiles of the same oak, the dark ones dyed a darker brown). The chess clock and the captured
+pieces move to suit each board's size; beside Carved oak, whose squares stand 13 cm above the
+table, they stand on the table, below the squares, as beside a real box.
+
+![The Carved oak board, with the Lewis chessmen on it](images/carved-oak-board.png)
+
 Under another line come two **stepped** boards, each square the top of a block of its own
 height: **Terraced** (maple and ebony blocks falling in steps from a8 down to h1, in a thin
 ebony frame) and **Wooden posts** (maple and walnut posts in a walnut tray, a ridge from a8
-to h1 falling to a1 and h8). Every board carries its coordinates on its frame, or on the
-tray's rim. The pieces stand on their squares' tops and are lifted over the steps as they
+to h1 falling to a1 and h8). Every board but Carved oak carries its coordinates on its frame,
+or on the tray's rim. The pieces stand on their squares' tops and are lifted over the steps as they
 move, and the camera looks at the middle of the board's height, so all of it fits. The
 clock stands beside a stepped board on a wooden column, in the
 board's own woods, which lifts it halfway up the squares so the tall blocks don't hide
