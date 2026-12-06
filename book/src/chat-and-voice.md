@@ -85,7 +85,7 @@ The chat is answered by a language model reached through PNXStudios' service, pa
 signed-in account. If you run out, the chat tells you so. What is sent to get a reply is what
 you type or say (as text) and the position and analysis the question needs, through PNX Studios'
 server to OpenRouter and the company whose language model answers. Your voice itself, your games
-library and your settings stay on your Mac.
+library and your settings stay on your computer.
 
 To use your own account with an AI company, or a model on your own computer, instead, see
 [Using your own AI](own-ai.md).

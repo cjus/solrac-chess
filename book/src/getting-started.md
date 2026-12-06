@@ -52,7 +52,7 @@ you like, and choose **Activate**. **Lost your key?** is on the same screen.
 
 **Tab** hides the whole interface, the menu bar and the chat too, and brings it back.
 
-Solrac spells the way your Mac's language does: the British way when it is set to English
+Solrac spells the way your computer's language does: the British way when it is set to English
 (UK), Irish, Australian or another English spelt like them, and the American way otherwise.
 
 ## Your first game
@@ -92,7 +92,8 @@ renewal. Download opens the download page; Solrac never replaces itself.
 Solrac for iPad is for playing and learning with Solrac. Everything you do while playing a game is
 there: all four kinds of game and every time control, the coaching chat with Talk and
 Hands-free, the starter set of chess puzzles, Review, and every chess set, environment and room
-paint. Some of the deep study tools are only in Solrac for Mac, the full study workstation:
+paint. Some of the deep study tools are only in Solrac for Mac, Windows and Linux, the full study
+workstation:
 
 - **Engine Mind** and the **Opening Explorer**'s games (the opening's name shows in the
   Opening, at the top of the inspector's Moves tab).
@@ -102,9 +103,9 @@ paint. Some of the deep study tools are only in Solrac for Mac, the full study w
 - **Importing PGN files.** Copying and sharing a game's PGN or FEN works on both.
 - **Playing on another computer**, and the Backups window.
 
-To see what Solrac for Mac adds, visit solrac-chess.com.
+To see what Solrac for Mac, Windows and Linux adds, visit solrac-chess.com.
 
-The inspector on the right has the same buttons as the panel on a Mac, in the same three rows,
+The inspector on the right has the same buttons as the panel on a computer, in the same three rows,
 under the evaluation bar, in **Quick actions**: Flip, the side view and Reset Camera (back to
 your seat); the board's labels, the chess clock's two buttons and Analyse; and
 take back, Save PGN, Paste and your games. The draw, resign, Move Now, Copy PGN, Copy FEN and
