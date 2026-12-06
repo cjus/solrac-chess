@@ -44,7 +44,8 @@ The panel's last row of buttons has the files', after take back, in this order:
    if it holds several games, imports them (see below). **Game → Paste Game** does the same.
 3. **Games** opens the Games window, and closes it again when it is lit. You can also use
    **Game → Games Library** or **⌘L** (**Ctrl+L**).
-**Analyse**, which reviews a game once it is over, ends the row above.
+**Analyse**, which steps through a game once it is over and lets you add variations, comments
+and symbols (**Review** is separate: it judges the moves), ends the row above.
 
 **Game → Copy FEN** puts the position on the clipboard, and **Game → Copy PGN** the whole game;
 **Game → Paste Game** loads them back (on an iPad, all three are in **Actions**). Tags,

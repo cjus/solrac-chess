@@ -18,7 +18,7 @@ allowed Solrac to use the microphone (System Settings → Privacy & Security →
 The voice models download once on first use: until then Talk is greyed out, and its tooltip
 says why.
 
-**Solrac stopped moving.** If the status line says there is an engine error, choose **Restart Solrac**, the button under it in the panel: it starts the engine again and the game carries on. If you are playing on another computer's engine, see [that chapter's troubleshooting](network-play.md#when-something-goes-wrong).
+**Solrac stopped moving.** If the status line says there is an engine error, choose **Restart Engine**, the button under it in the panel: it starts the engine again and the game carries on. If you are playing on another computer's engine, see [that chapter's troubleshooting](network-play.md#when-something-goes-wrong).
 
 **Where are my games?** In **Game → Games Library** (⌘L). Saved PGNs are in the **Solrac**
 folder in your Documents folder.
