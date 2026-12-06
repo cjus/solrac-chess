@@ -33,7 +33,7 @@ Solrac once it isn't playing, and the button is greyed with the reason while it 
 Switch on **Analyse** to step to any position and play a move to follow or add a variation.
 Right-click a move to edit its comment and symbols, promote or delete a variation, or delete
 the moves from there. Edits are saved in your library as a new version. Editing is in Solrac
-for Mac only (see [Solrac for iPad](getting-started.md#ipad)).
+for Mac, Windows and Linux, not on the iPad (see [Solrac for iPad](getting-started.md#ipad)).
 
 ## Replay
 
@@ -68,13 +68,13 @@ window, closes it too. Solrac Help has the same icon and works the same way.
 
 ![Engine Mind: the best lines as a tree of small boards](images/engine-mind.png)
 
-Engine Mind is in Solrac for Mac only.
+Engine Mind is in Solrac for Mac, Windows and Linux, not on the iPad.
 
-Press ⌘↑ or choose **View → Engine Mind** to see a full-window 3D view of Solrac's best lines,
-drawn as a tree of small boards with the main line (PV1) in front and the next two lines
-behind. The toolbar has:
+Press ⌘↑ (Ctrl+↑ on Windows and Linux) or choose **View → Engine Mind** to see a full-window 3D
+view of Solrac's best lines, drawn as a tree of small boards with the main line (PV1) in front
+and the next two lines behind. The toolbar has:
 
-- **Back to the board** (⌘↓, or Esc) to leave the view.
+- **Back to the board** (⌘↓ or Ctrl+↓, or Esc) to leave the view.
 - **Return to PV1** to frame the first moves of the best line again.
 - **Freeze view** to keep the picture while you look: Solrac goes on searching and the clocks
   go on. **Unfreeze view** shows its lines as they come.
