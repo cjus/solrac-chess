@@ -215,19 +215,21 @@ typing in the chat takes the keys back. See [Keyboard shortcuts](shortcuts.md).
 
 ## Copying, saving and pasting
 
-Four buttons in the panel's second row work with the clipboard and your documents, and the first
-two are also in the **Game** menu:
+The **Game** menu copies and pastes, and two buttons in the panel's third row, as icons, save
+and paste:
 
-- **Copy FEN** copies the position on the board.
-- **Copy PGN** copies the game.
+- **Game ▸ Copy FEN** copies the position on the board.
+- **Game ▸ Copy PGN** copies the game.
+- **Game ▸ Paste Game**, or the panel's **Paste** button, loads what is on the clipboard: a game
+  (PGN) or a position (FEN). If it holds several games, they go to your library instead. A line
+  under the panel's buttons says what was loaded, or why nothing was, such as an empty clipboard.
 - **Save PGN** saves the game as a file in the Solrac folder of your Documents folder. A line
   under the buttons says where it went.
-- **Paste** loads what is on the clipboard: a game (PGN) or a position (FEN). If it holds several
-  games, they go to your library instead.
 
 On an iPad, **Save PGN** and **Paste** are among the inspector's buttons, under the evaluation
-bar, and **Copy PGN** and **Copy FEN** are in **Actions**, at the top of the menus on the left.
-The first time you tap **Paste**, iPadOS asks whether Solrac may paste from other apps.
+bar, and **Copy PGN**, **Copy FEN** and **Paste Game** are in **Actions**, at the top of the
+menus on the left. The first time you paste, iPadOS asks whether Solrac may paste from other
+apps.
 
 You can also drop a `.pgn` file on the window. See [Your games library](games.md).
 

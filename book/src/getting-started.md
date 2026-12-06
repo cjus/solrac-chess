@@ -29,7 +29,7 @@ you like, and choose **Activate**. **Lost your key?** is on the same screen.
 
 - **The board** fills the middle. Click a piece and then a square, or drag it.
 - **The menu bar** is along the top of the window (the next picture shows it): **Solrac** (About, Settings, Quit), **Game** (New Game,
-  Games Library, Take Back, Chess Puzzles, Copy FEN, Copy PGN and more), **View**, **Audio** (the track
+  Games Library, Take Back, Chess Puzzles, Copy FEN, Copy PGN, Paste Game and more), **View**, **Audio** (the track
   playing, Pause, Next Track, Mute Solrac and Audio Settings…) and **Help**.
 
 ![The menu bar, with the Game menu open](images/menu-game.png)
@@ -107,8 +107,8 @@ To see what Solrac for Mac adds, visit solrac-chess.com.
 The inspector on the right has the same buttons as the panel on a Mac, in the same three rows,
 under the evaluation bar, in **Quick actions**: Flip, the side view and Reset Camera (back to
 your seat); the board's labels, the chess clock's two buttons and Analyse; and
-take back, Save PGN, Paste and your games. The draw, resign, Move Now, Copy PGN and Copy FEN are
-in **Actions**, Help is **Solrac Help** in the menus, and Engine Thinking is the inspector's
+take back, Save PGN, Paste and your games. The draw, resign, Move Now, Copy PGN, Copy FEN and
+Paste Game are in **Actions**, Help is **Solrac Help** in the menus, and Engine Thinking is the inspector's
 **Engine** tab. A greyed button can't be used just now: tap it and the line under the buttons
 says why, such as "Analyse a game once it is over".
 
