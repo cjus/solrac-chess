@@ -269,8 +269,8 @@ The 3D board's chess clock.
   **Digital** is the usual one. **Edge-lit** is the same clock in dark metal with lines of
   light, made for the Solrac sets: its lights follow the board's, and turn red when the
   running side's time is short. **Analog** is a wooden clock with two dials, whose hands,
-  flags and buttons follow the game (see [Playing a game](playing.md)). **Analog, pale oak**
-  is that clock in a paler oak, a lighter shade of the Carved oak board's light squares.
+  flags and buttons follow the game (see [Playing a game](playing.md)). **Analog, carved oak**
+  is that clock in the oak of the Carved oak board's light squares, a shade lighter.
   Solrac remembers your choice, and a scene you save keeps it.
 - **Clock shell** (the digital clock): the colour of the clock's shell. Pick it from
   the colour picker, or click a swatch: **Original black** (the usual one), **Cognac** or

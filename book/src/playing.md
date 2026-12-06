@@ -90,8 +90,8 @@ On the 2D board there is no 3D clock; the panel's clocks are the clocks. In the 
 sketched analog dials stand in for it (see [The Sketch view](#the-sketch-view)).
 
 **The analog clock.** **Settings → Scene → Clock → Style** swaps the digital clock
-for a wooden one with two dials: choose **Analog**, in a honey oak, or **Analog, pale oak**,
-the same clock in a paler oak (below); a scene you save keeps it. Each dial shows its side's time left the
+for a wooden one with two dials: choose **Analog**, in a honey oak, or **Analog, carved oak**,
+the same clock in the Carved oak board's oak (below); a scene you save keeps it. Each dial shows its side's time left the
 old way, as the hands' way to 12 o'clock: a 5-minute game starts at 11:55, and the time runs
 out at 12. The hands sweep while that side's time runs, its small second hand too, and an
 increment turns them back. A red flag by the 11 is lifted by the minute hand in the last
@@ -106,13 +106,13 @@ clocks show the exact figures, and Solrac remembers which clock you chose.
 
 ![The wooden analog clock beside the board, leaning back on its wedge: White's dial at 11:55 and Black's a few seconds from 12, its red flag lifted](images/analog-clock.png)
 
-**In pale oak.** **Analog, pale oak** is the same clock in another wood: a lighter shade of
+**In carved oak.** **Analog, carved oak** is the same clock in another wood: a slightly lighter shade of
 the oak of the Carved oak board's light squares, with that oak's wider grain. It was made to
 go with that board, and stands beside any. Everything else about it is the first clock's:
 its dials, its flags, its buttons and where it stands. Going from one wood to the other
 takes a moment the first time; the clock you had stands until the other is there.
 
-![The analog clock in pale oak on its carved table beside the Carved oak board, whose light squares its wood is a lighter shade of](images/analog-clock-pale-oak.png)
+![The analog clock in carved oak on its carved table beside the Carved oak board, whose light squares its wood is a slightly lighter shade of](images/analog-clock-carved-oak.png)
 
 **The Edge-lit clock.** Made for the Solrac Lightline and Mech sets: choose **Edge-lit** under
 **Settings → Scene → Clock → Style**. It is the digital clock in dark metal, with
