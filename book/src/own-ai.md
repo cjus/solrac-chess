@@ -73,6 +73,10 @@ computer on your network, give its address in **Address**: it must start with `h
 `https://`, with no user, password or `?` in it. Traffic to another computer on a network
 isn't encrypted unless the address is `https://`.
 
+An **OpenAI-compatible server** is sent your key with every message, so its address must be
+`https://`, or a server on this computer or your own network: Solrac won't send a key over
+`http://` to an address on the internet, and says so beside the address.
+
 Reasoning models (Qwen 3, DeepSeek R1, gpt-oss and others) think before they answer. Solrac
 shows and reads only the answer: their thinking never appears in the chat. A model that runs
 out of room while thinking gives no answer; ask again, or load a model with a larger context.
