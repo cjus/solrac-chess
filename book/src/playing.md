@@ -167,8 +167,16 @@ such as "Full strength" or "1.00 s per move".
 - **Let Solrac ponder on your time** (**Settings → Game**): Solrac thinks about the reply it
   expects while you think about yours, and keeps what it found if you play it. The status line
   says "Your move (Solrac is pondering)". At its lower levels, below about 1600, it doesn't ponder.
-- If Solrac stops with an engine error, the status line says so and a **Restart Solrac** button
-  appears under it. Press it: the game carries on.
+- If Solrac stops with an engine error, the status line says so, in plain words, and a button to
+  restart it appears under it. Press it: the game carries on. If Solrac's engine ends by itself,
+  Solrac starts it again, once in each game, and you may see nothing but a pause. If it goes
+  quiet in the middle of a search (it has said nothing for its thinking time and five seconds
+  more, or for half a minute when it was given no time), the status line says it stopped
+  answering and offers the same restart; Solrac never restarts it by itself then, since it
+  may only be slow, and if it answers after all the message goes away.
+- **A game with a clock waits for it.** While Solrac's engine has stopped, or is being started
+  again, Solrac's clock stays stopped, so it can neither lose nor win on time because it wasn't
+  working. Your own clock keeps running on your turn.
 
 ## Pausing a game
 

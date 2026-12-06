@@ -103,6 +103,9 @@ can change your answer under **Settings → AI**.
   counts the seconds ("Listening: let go to send"). What you say is turned into text **on your
   Mac**, never sent and never saved. Until the voice has downloaded (once), Talk is greyed out,
   and its tooltip says why; if the voice couldn't load, Talk waits until Solrac starts again.
+- **If the voice stops** in the middle of a session, Solrac starts it again, once, and the chat
+  says so ("The voice stopped. Starting it again."). Reading aloud and Talk come back when it
+  is ready. If that fails too, the chat says so, and they stay off until Solrac starts again.
 - **Hands-free** keeps the microphone open without a wake word. It waits for you to pause,
   ignores Solrac's own speech, lets you speak over it, and hears an unclear move twice and
   checks it against the legal moves. Half a move, such as "Bishop", waits a moment for the
