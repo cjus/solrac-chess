@@ -197,9 +197,8 @@ one you aren't using shows.
   **Carved discs** are flat cream discs, as Chinese chess is played with: every piece is the
   same disc, and what it is is carved into its top inside a ring and painted in the cut. The
   drawings are the 2D board's. White's are bold outlines in red and Black's solid figures in
-  black, so the two sides differ by shape as well as by colour. A disc is read from above,
-  so each one turns to stay upright for you as you go round the board, whichever side you
-  sit on.
+  black, so the two sides differ by shape as well as by colour. Every disc is set down the
+  same way round: both sides' drawings read upright from White's side of the board.
 
   ![The carved discs on the Classic board](images/carved-discs.png)
 
