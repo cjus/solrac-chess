@@ -189,10 +189,20 @@ one you aren't using shows.
   ![A pawn turning red as it is captured, and the board red when the game is over](images/solrac-lights.png)
 - **Pieces**: any set's pieces, on any board (choose the board under **Board**), say the
   Medieval pewter figures on the maple and ebony board. Besides the six sets' pieces there
-  are **Jade + black** and **Carrara + Nero**, the Classic pieces' shapes in stone, and **1852
+  are **Jade + black** and **Carrara + Nero**, the Classic pieces' shapes in stone, **1852
   Staunton**, the heavier Staunton of the first sets, with its carved knight, in boxwood and
-  ebony. Choosing a **Chess set** sets the pieces and the board; when they come from different
-  sets, **Chess set** says **Custom**.
+  ebony, and **Carved discs**. Choosing a **Chess set** sets the pieces and the board; when
+  they come from different sets, **Chess set** says **Custom**.
+
+  **Carved discs** are flat cream discs, as Chinese chess is played with: every piece is the
+  same disc, and what it is is carved into its top inside a ring and painted in the cut. The
+  drawings are the 2D board's. White's are bold outlines in red and Black's solid figures in
+  black, so the two sides differ by shape as well as by colour. Every disc is set down the
+  same way round, upright for the seat you see the board from: **Flip** turns them all to
+  read from the other player's seat. Turning the camera yourself, or the side view, leaves
+  them as they are.
+
+  ![The carved discs on the Classic board](images/carved-discs.png)
 
 The Sketch view draws the pieces in ink, and the Floating board hangs them from the board, so both
 have this section. The Sketch view has **Pieces** but no **Chess set**: it uses only a set's
