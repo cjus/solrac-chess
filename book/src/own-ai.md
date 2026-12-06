@@ -54,6 +54,29 @@ offers. The key field empties, and the page says a key is kept.
 with and remembers your choice **for each provider**. **Refresh** asks the provider again. A
 larger model answers better and costs more.
 
+## Testing a model
+
+**Test this model**, at the bottom of **Settings → AI**, shows how well the model you chose
+works as your coach, before you rely on it. It uses a practice board of its own, never your
+game or your settings, and gives one score, the **Solrac Performance Index**, from 0 to 100:
+
+- **Works with Solrac** (60% of the index): it sends the messages a player sends ("play e4",
+  "what is White threatening?", "play at about 1400") and checks what the model did with
+  Solrac's tools: the right move or setting, Solrac's analysis asked before a judgement, no move
+  played unasked or made up, and a plain-text reply.
+- **Chess knowledge** (40%): it shows the model 50 positions from real games, with no tools, and
+  asks who is better and for the best move, which Solrac's engine grades.
+
+It takes a few minutes with a provider on the internet, and longer with a model on this
+computer. While it runs, the page says how far it has got, and **Stop** ends it (a stopped test
+gives the two parts it measured, but no index). At the end it shows what it used, when the
+provider says (the time, the tokens, and the cost with OpenRouter), and the messages the model
+missed. **Copy report** puts the whole report on the clipboard.
+
+Testing **Solrac Coach** spends about 1,000 of your Solrac tokens, and Solrac asks before it
+starts. Testing your own provider bills your account, as the chat does; a model on this
+computer costs nothing. Nothing is kept: the score shows until you leave the page or test again.
+
 ## What a message costs
 
 Each message sends the coach's instructions and the position, about 10,000 to 20,000 tokens,

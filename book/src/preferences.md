@@ -540,6 +540,12 @@ Where the chat gets its answers.
 When your provider refuses, the chat says what to do (check the key, add credit, pick another
 model) with the provider's own words beside it, and you can switch back to Solrac Coach here.
 
+**Test this model** scores the AI chosen above as your coach: the **Solrac Performance Index**,
+from 0 to 100, with its two parts, **Works with Solrac** and **Chess knowledge**. It sends the
+chat's test messages and 50 chess positions, and takes a few minutes, longer with a model on
+this computer; **Stop** ends it. Solrac Coach's test spends about 1,000 of your Solrac tokens,
+and Solrac asks before it starts. See "Testing a model" in [Using your own AI](own-ai.md).
+
 ## Licence and Purchases {#licence}
 
 ![Settings, the Licence page](images/preferences-licence.png)
