@@ -4,7 +4,7 @@ Solrac normally thinks with the engine inside it, on this computer. Chess engine
 use the engine of a faster computer instead: a desktop in the study, say. If you have the engine
 running on a more powerful computer, you can pair with it and play, on its cores, from Solrac. It
 is set up in **Settings → Network**. This chapter shows how to set that up and use it. It is in
-Solrac for Mac only.
+Solrac for Mac, Windows and Linux, not on the iPad.
 
 ## What you need
 

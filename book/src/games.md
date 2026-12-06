@@ -88,7 +88,8 @@ time; if you move it, it stays where you put it until you close it. It closes wi
 
 ## Putting games in {#importing}
 
-Importing is in Solrac for Mac only. On an iPad, your games are the ones you play there.
+Importing is in Solrac for Mac, Windows and Linux, not on the iPad. On an iPad, your games are
+the ones you play there.
 
 The same rule decides what happens to the text or file you give Solrac:
 
