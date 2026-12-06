@@ -10,7 +10,7 @@ at the top of each page opens the part of this page about it; on Scene, scrolled
 section at the top.
 
 Some changes take a moment to arrive: a painted environment (the clouds take a few seconds),
-or another chess set, board, table or floor, and the analog clock the first time. The board
+or another chess set, board, table or floor, and an analog clock the first time. The board
 keeps its old look meanwhile, and a small spinning pawn at the top of the board says what is
 coming, such as "Changing the environment", until it is there. Picking a scene that changes
 any of them shows the pawn at once, with "Changing the scene", until the whole scene has
@@ -269,11 +269,12 @@ The 3D board's chess clock.
   **Digital** is the usual one. **Edge-lit** is the same clock in dark metal with lines of
   light, made for the Solrac sets: its lights follow the board's, and turn red when the
   running side's time is short. **Analog** is a wooden clock with two dials, whose hands,
-  flags and buttons follow the game (see [Playing a game](playing.md)). Solrac remembers
-  your choice, and a scene you save keeps it.
+  flags and buttons follow the game (see [Playing a game](playing.md)). **Analog, pale oak**
+  is that clock in a paler oak, a lighter shade of the Carved oak board's light squares.
+  Solrac remembers your choice, and a scene you save keeps it.
 - **Clock shell** (the digital clock): the colour of the clock's shell. Pick it from
   the colour picker, or click a swatch: **Original black** (the usual one), **Cognac** or
-  **Burgundy**. **Reset** appears once you change it. The analog clock is its own wood and the
+  **Burgundy**. **Reset** appears once you change it. An analog clock is its own wood and the
   Edge-lit its own metal, so the row isn't shown for them.
 - **Position**: which side of the board the clock stands on, as you see the board
   from White's seat, **Left** or **Right**, Right to start.
