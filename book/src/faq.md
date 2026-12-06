@@ -7,8 +7,9 @@ machine** in **Settings → Licence**. **Lost your key?** on the same screen has
 email it again.
 
 **It says it can't reach the licence service.** Solrac keeps working on its saved
-certificate for 30 days; connect to the internet once and it renews. If it can't confirm the
-licence at all, choose **Try again**.
+certificate for 30 days; connect to the internet once and it renews, or choose **Check now** in
+**Settings → Licence**, which also says until when the licence is confirmed. If it can't confirm
+the licence at all, choose **Try again**, or **Enter your key again**.
 
 **The chat doesn't answer.** It needs a licence seat on this machine or a signed-in account, and
 tokens to pay with. Check Settings → Account.
