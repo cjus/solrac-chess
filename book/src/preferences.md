@@ -222,6 +222,17 @@ it. The Floating board draws a stepped board thin, its steps with it.
 
 ![The Terraced and Wooden posts boards](images/stepped-boards.png)
 
+Under a last line come five **vinyl** boards, the roll-up tournament boards used before the
+weighted rubber ones: **Brown vinyl**, **Green vinyl**, **Navy vinyl**, **Burgundy vinyl** and
+**Black vinyl**. Each is a thin printed sheet in the 2D board's buff with its own dark colour,
+a thin line round the squares and the coordinates printed close to them. A sheet that has
+lived rolled up never lies quite flat again, and these don't: a corner stands off the table,
+an edge keeps some of the roll, and a low swell or two crosses the sheet. The pieces stand
+on them as on any board. Their buff is lighter than any set's light pieces, so the orange
+line below shows with every set.
+
+![The Green vinyl board from a low seat, a corner off the table, and the Burgundy vinyl board from White's seat](images/vinyl-boards.png)
+
 Some pieces are hard to tell from some squares (the pewter figures on maple, say), and then an
 orange line under **Board** says so: "These pieces are hard to see on these squares." You can
 still play with them.
