@@ -110,7 +110,7 @@ clocks show the exact figures, and Solrac remembers which clock you chose.
 the oak of the Carved oak board's light squares, with that oak's wider grain. It was made to
 go with that board, and stands beside any. Everything else about it is the first clock's:
 its dials, its flags, its buttons and where it stands. Going from one wood to the other
-takes a moment the first time; the clock you had stands until the other is there.
+takes a moment; the clock you had stands until the other is there.
 
 ![The analog clock in carved oak on its carved table beside the Carved oak board, whose light squares its wood is a slightly lighter shade of](images/analog-clock-carved-oak.png)
 
