@@ -10,14 +10,22 @@ Solrac for Mac, Windows and Linux, not on the iPad.
 
 - **Two computers on the same network**: the one you play on (running Solrac) and the one
   that will do the thinking (the *engine computer*).
-- **cb2026 on the engine computer, built with its `net` feature.** The downloadable cb2026
-  releases don't include the network part yet, so for now you build it yourself:
+- **cb2026 on the engine computer, built with its `net` feature.** The cb2026 inside Solrac
+  (on a Mac, `Solrac.app/Contents/Helpers/cb2026`) is made for Solrac to start on its own
+  computer and has no network code: it answers `--serve` with "this build has no network
+  code". The downloadable cb2026 releases don't include the network part yet either, so for now
+  you build it once, on the engine computer, with [Rust](https://rustup.rs) installed:
 
   ```text
+  git clone https://github.com/cjus/chessengine
+  cd chessengine
   cargo build --release -p cb2026 --features net
   ```
 
-  The [cb2026 guide](https://cjus.github.io/chessengine/) explains the network code and how
+  The program is then `target/release/cb2026` (`target\release\cb2026.exe` on Windows); run the
+  commands below from that folder, with that path in place of `cb2026`. The engine computer
+  needs no Solrac and no Solrac licence. The
+  [cb2026 guide](https://cjus.github.io/chessengine/) explains the network code and how
   to build the engine. Macs with Apple chips are the tested combination; Windows and Intel
   Macs haven't been tried.
 - A few minutes at both keyboards, **once**. After that, Solrac connects by itself.
@@ -31,7 +39,7 @@ You don't need an account, and nothing here goes through the internet.
 Open a terminal and run:
 
 ```text
-cb2026 --serve 0.0.0.0:4026 --tls --discover --name "the study"
+cb2026 --serve 0.0.0.0:4026 --tls --discover --name "the study" --threads 8 --hash 1024
 ```
 
 - `--serve 0.0.0.0:4026` lets other computers on your network connect, on port 4026.
@@ -40,12 +48,18 @@ cb2026 --serve 0.0.0.0:4026 --tls --discover --name "the study"
   only for a loopback address.
 - `--discover` lets Solrac find the engine without you typing its address. Leave it out if you
   would rather type the address.
+- `--threads` is how many cores the engine searches with and `--hash` how many megabytes of
+  memory it uses. **Without them it searches with one thread and 16 MB**, however powerful the
+  computer is, so set them to what it can spare; the **Test** button shows what the engine runs
+  with.
 - `--name` is what you will see in Solrac, up to 32 bytes; use anything you like. It goes with
   `--discover`, and without it the name is `cb2026`.
 
 The engine prints its **fingerprint**, a long string of pairs of letters and digits that
 identifies this engine. Leave it running. Your computer may ask once whether to allow incoming
-connections for the program: allow it.
+connections for the program: allow it (on Windows, choose **Private networks**; on Linux, a
+firewall such as `ufw` may need `sudo ufw allow 4026/tcp`, and `sudo ufw allow 4026/udp` for
+`--discover`). **Ctrl-C**, or closing the terminal, stops the engine.
 
 ### 2. On the engine computer: open the pairing window
 
