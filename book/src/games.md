@@ -34,6 +34,13 @@ too, with its edits. A puzzle, an empty board, a position with no moves, and a l
 haven't edited aren't kept. The iPad has no Quit and doesn't keep the game this way. Drop the file
 on the window to step through it, or **Import** it once the database works again.
 
+If Solrac's database stops unexpectedly while Solrac is running, the Games window, Settings and
+Backups say so, and nothing more is saved until you open Solrac again: quit and open it again (on
+the iPad, close Solrac from the app switcher and open it again). On a Mac, Windows or Linux
+computer, a game on the board when you quit is kept as a PGN file in the `unsaved-games` folder in
+Solrac's data folder, as above. The iPad doesn't keep a game played after the stop: use **Copy PGN**
+to keep it.
+
 Nothing is deleted. Before a restore or an empty start, the old database is moved, untouched, into
 a folder beside it named with the date, such as `chessdb-damaged-2026-11-19-091405`, and your
 puzzles stay where they are.
