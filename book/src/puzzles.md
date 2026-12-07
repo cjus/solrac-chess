@@ -68,7 +68,13 @@ opponent. A wrong move is taken back and counted.
 - **Hint** marks the piece to move in red on the board, and says which square it is on.
 - **Show solution** plays the line out. The puzzle then counts as missed.
 - **Skip** finds another puzzle.
-- **Leave puzzles** puts your own game back on the board, exactly as you left it.
+- **Leave puzzles** puts your own game back on the board, exactly as you left it: the moves,
+  the players and, in a timed game, both clocks with the time they had. The time you spent on
+  puzzles isn't taken from either side, and a paused game comes back paused.
+
+While a puzzle is up the board is the puzzle's. New Game, Take Back, Resign, Draw, Paste Game, a
+dropped file and Games ▸ Replay or Carry On do nothing, and the card says "Finish or leave the
+puzzle first." Choose **Leave puzzles** (or finish the puzzle) and they work again.
 
 The chat stays along the bottom while you solve. Ask it for a hint ("give me a hint", "help")
 and it gives the puzzle's own hint, the same as **Hint**: the piece to move, marked in red. It
