@@ -185,6 +185,8 @@ one you aren't using shows.
   a game waits for its first move, are still once it is under way, and turn red when the
   game is over. The pulse rests when you leave Solrac alone for twenty seconds, and comes
   back when you move the pointer; with **Quality** at **Low** (**Interface**) it is off.
+  The **Frosted + smoked glass** board's lights do the same, from a very light grey
+  instead of cyan, and so do the **Circuit** table's and the **Edge-lit** clock's beside it.
 
   ![A pawn turning red as it is captured, and the board red when the game is over](images/solrac-lights.png)
 - **Pieces**: any set's pieces, on any board (choose the board under **Board**), say the
@@ -209,7 +211,8 @@ one you aren't using shows.
   slanting slit cut into the bishop's head, an egg on the pawn. The knight is a horse's head
   cut square, with an eye and a notch for its ears, and the rook a square block with a cross
   cut in its top. The pieces are cast in antique silver for White and bronze for Black,
-  with a speckled, mottled surface and darker metal in the cuts.
+  with a speckled, mottled surface and darker metal in the cuts. The board made to go with
+  them is **Frosted + smoked glass**, under **Board**.
 
   ![The Minimalist metal pieces on the Classic board](images/minimalist-metal.png)
 
@@ -224,7 +227,10 @@ pieces, and rules its own board in ink. The 2D board draws its own pieces, colou
 its own in ink, with a line under it saying so): the sets' boards, the last of them **Steel +
 gun metal**, the two Solrac sets' board (brushed metal squares in a dark metal frame, with a
 thin line of light round the squares, another round its edge, lit coordinates and a faint
-light between the squares); then, under a line, six boards with edges of their own,
+light between the squares), and **Frosted + smoked glass**, the same board in glass, made to
+go with the **Minimalist metal** pieces: frosted and smoked glass squares in a black glass
+frame, with its lines and coordinates lit a very light grey, and the pieces mirrored in the
+glass; then, under a line, six boards with edges of their own,
 each in its own woods: **Regency** (a carved, stepped border under a raised field, in bud
 rosewood), **Rounded** (large rounded corners, in golden rosewood), **Bevel** (a wide
 bevel on an ebony frame banded in golden rosewood), **Raised field** (the squares standing
@@ -238,6 +244,8 @@ the clock stands on a small carved oak table made to match the board, which lift
 under the squares.
 
 ![The Carved oak board, with the Lewis chessmen on it](images/carved-oak-board.png)
+
+![The Frosted + smoked glass board, with the Minimalist metal pieces on it](images/glass-board.png)
 
 Under another line come two **stepped** boards, each square the top of a block of its own
 height: **Terraced** (maple and ebony blocks falling in steps from a8 down to h1, in a thin

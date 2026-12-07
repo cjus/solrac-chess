@@ -118,8 +118,8 @@ takes a moment; the clock you had stands until the other is there.
 **Settings → Scene → Clock → Style**. It is the digital clock in dark metal, with
 brushed-steel buttons and two lines of light, one along its front under the displays and one
 round its base, as the Solrac board has. Its displays are dark, with figures in light. Its
-lights are the board's cyan, they pulse with the board before the first move and turn red when
-the game is over. They also turn red when the time of the side to move runs short (the last
+lights are the board's colour, cyan (light grey beside the **Frosted + smoked glass** board),
+they pulse with the board before the first move and turn red when the game is over. They also turn red when the time of the side to move runs short (the last
 tenth of the starting time, between 10 seconds and a minute), and that side's figures turn red
 with them, so you can see whose time it is.
 
