@@ -18,6 +18,10 @@ review. The button is greyed, with the reason on hover, while a review is under 
 position has no moves, or when the Games window has a newer version of the game (replay it from
 there).
 
+Reviewing a game again replaces the marks and better lines of the earlier review, and keeps
+the symbols, lines and comments you or the game's PGN gave. A game reviewed before this was
+added keeps its old marks.
+
 Under the move list, an **evaluation graph** shows a bar for each move, with marked moves as
 dots; click one to see the move. It appears once the game has evaluations.
 
@@ -46,13 +50,14 @@ where the game is over: step back first.
 Press ⌘E, click the evaluation bar or choose **View → Engine Thinking** to open the Engine
 Thinking window.
 It shows the evaluation bar, depth, nodes, speed, hash use, tablebase hits, time and the line
-the engine expects. While you play against Solrac it gives no hints on your turn.
+the engine expects. While you play against Solrac it gives no hints on your turn: the expected line shows only
+Solrac's own move, never the reply it expects from you.
 
 On an iPad, the inspector's **Engine** tab shows the evaluation and the expected line.
 
 When you step through or analyse a game, Solrac searches the position shown for up to 30
 seconds. **Stop** ends the search at once, and **Think longer** searches on. If Solrac
-stops working, **Restart Solrac** or **Try again** starts it again; the game carries on.
+stops working, **Restart Engine** or **Try again** starts it again; the game carries on.
 Click anywhere in Engine Thinking and the arrow keys step through the game as in the move
 list (← and →, Home and End, ↑ and ↓ for variations), so you can watch each position's
 analysis; Esc or a click elsewhere gives the keys back.

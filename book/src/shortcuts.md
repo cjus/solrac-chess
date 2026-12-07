@@ -10,7 +10,7 @@ Every key Solrac answers to. Press **F1** in Solrac for the same list. Keys are 
 - **F1** (⌘? on a Mac): Open Help
 - **⌘Q (Alt+F4)**: Quit Solrac
 
-## File
+## Game
 
 - **⌘N (Ctrl+N)**: New Game
 - **⌘L (Ctrl+L)**: Games Library
