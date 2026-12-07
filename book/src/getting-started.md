@@ -122,8 +122,8 @@ to scroll it; the step buttons stay along its bottom.
 ### The iPad layout on a computer {#ipad-layout}
 
 If you know Solrac for iPad, you can keep its design on a Mac, Windows or Linux computer:
-choose **iPad** under **Layout** on Settings' **Interface** page, and Solrac uses it the next time
-it starts. Nothing is taken away: the iPad layout has every feature of your computer's Solrac,
+choose **iPad** under **Layout** on Settings' **Interface** page, and Solrac changes to it
+at once, with no restart. Nothing is taken away: the iPad layout has every feature of your computer's Solrac,
 and your keyboard shortcuts all work. It only moves the menu bar's commands:
 
 - **Actions**, at the top of the menus on the left, has the Game menu's commands and the View

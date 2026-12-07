@@ -481,8 +481,8 @@ How Solrac itself works, which isn't part of a scene.
   one from its list. ⌘+ and ⌘− (the View menu's Larger Text and Smaller Text) change it too.
 - **Layout** (Mac, Windows and Linux): **Computer** (to start), with the menu bar along the top
   and the panel on the right, or **iPad**, Solrac for iPad's design: the menus on the left, the
-  inspector on the right, a handle on each side, and Settings as a sheet. Solrac uses the layout
-  you choose the next time it starts. The iPad layout keeps every feature of your computer's
+  inspector on the right, a handle on each side, and Settings as a sheet. Solrac changes to the layout
+  you choose at once, with no restart, and Settings stays open on the page you were on. The iPad layout keeps every feature of your computer's
   Solrac (see [The iPad layout on a computer](getting-started.md)), and
   Layout stays on this page in either one, so you can switch back. An iPad always shows its own
   layout, and has no Layout choice.
