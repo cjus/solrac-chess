@@ -50,3 +50,21 @@ Choosing **Automatic** again hands the decision back.
   engine leaves room for the board. If you raised it, lower it again.
 - A remote desktop is much slower than the computer's own screen, because it has no graphics
   chip. Run Solrac from the computer's own display.
+
+## When the computer is hot, saving power, or the window is hidden
+
+Solrac draws less when the computer asks it to, and you don't have to do anything:
+
+- **When it is hot.** If macOS (or iPadOS) says the computer is running hot ("Serious"), Solrac
+  draws the board with fewer pixels and looks in less often on what is going on elsewhere, such
+  as cb2026 thinking. When the computer is very hot ("Critical"), it draws even less. In a game
+  cb2026 plays against itself, it also rests longer between moves while the computer is hot
+  (its clock stops meanwhile, so it plays no weaker). It goes back to normal when the computer
+  has cooled.
+- **In Low Power Mode** (macOS, iPadOS), Solrac draws as when the computer is hot ("Serious"),
+  whatever its temperature.
+- **When Solrac's window is hidden**, minimised or completely covered by other windows, on any
+  computer, Solrac stops drawing at all. cb2026 goes on thinking, the clocks keep running and the
+  chat keeps answering, and a move is made within half a second. The picture is back the moment
+  you show the window. If a panel is in a window of its own and still showing, nothing stops.
+
