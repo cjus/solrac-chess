@@ -101,8 +101,9 @@ can change your answer under **Settings → AI**.
 
 - **Talk**: hold Space or the Talk button, for up to 30 seconds. The notice above the Rail
   counts the seconds ("Listening: let go to send"). What you say is turned into text **on your
-  Mac**, never sent and never saved. Until the voice has downloaded (once), Talk is greyed out,
-  and its tooltip says why; if the voice couldn't load, Talk waits until Solrac starts again.
+  Mac**, never sent and never saved. The first time you hold Talk, the voice that hears you downloads (once) and loads: the
+  recording you made is sent when it is ready, the notice says it is getting the voice ready, and Talk is
+  greyed out meanwhile with a tooltip that says why. If the voice couldn't load, Talk waits until Solrac starts again.
 - **Hands-free** keeps the microphone open without a wake word. It waits for you to pause,
   ignores Solrac's own speech, lets you speak over it, and hears an unclear move twice and
   checks it against the legal moves. Half a move, such as "Bishop", waits a moment for the
@@ -125,7 +126,7 @@ can change your answer under **Settings → AI**.
 - **The voice loads what you use.** Solrac loads the voice that reads replies aloud when
   replies are read, and the voice that hears you only when you first hold **Talk** or turn
   **Hands-free** on, so a player who never talks doesn't pay for it in memory (about 700 MB)
-  or at the start. The first time you use one, it takes a few seconds to get ready (Hands-free is
+  or at the start. The first time you use one, it takes a few seconds to get ready, or longer the first time while it downloads (Hands-free is
   switched on and waits; keep holding Talk and let go when you have spoken, and what you said is
   sent as soon as the voice is ready), and it stays loaded until Solrac quits.
 - The voice models (more than 800 MB together) download once, each when it is first needed. On
