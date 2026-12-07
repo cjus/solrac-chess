@@ -133,8 +133,8 @@ data folder (on the iPad, "Unsaved games" in Solrac's folder in Files), and remo
 the library has them. So quitting, a puzzle or an older copy replayed from Games loses nothing; if
 the library saves the game just as you quit, you may find a copy of it there. If you move on to
 another game first (New Game, another game opened, a paste), Solrac keeps the file, tells you its
-name and where it is, and has buttons to show the folder and to dismiss the note. Save PGN keeps the
-game too.
+name and where it is (or that it couldn't be kept), and has buttons to show the folder and to
+dismiss the note: each such note stays until you dismiss it. Save PGN keeps the game too.
 
 If the local database is unavailable (see above), only a single game can be loaded: a file larger than
 1 MB says "Not loaded", and a file of several games loads its first game.
