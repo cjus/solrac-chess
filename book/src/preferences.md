@@ -490,7 +490,7 @@ How Solrac itself works, which isn't part of a scene.
     board is already on that side (you turned it yourself, even by dragging it round) it stays. It doesn't turn against
     Solrac, in a replay, a puzzle or when you look back at an earlier move, when the game is
     over, or while a checkmate's or a promotion's close-up is under way (a promotion turns
-    when its close-up ends). It turns the 2D board too. Turning it on or off turns nothing by
+    when its close-up ends; the 2D board has no close-up to wait for). It turns the 2D board too. Turning it on or off turns nothing by
     itself: the next move does.
   - **Chat bar**, **Bottom** (to start) or **Top**, says which edge of the window the Rail is
     along: under the menu bar on a computer. On an iPad the Rail moves to the top while the
