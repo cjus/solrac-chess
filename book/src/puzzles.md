@@ -56,7 +56,7 @@ it, or by an edge to make it larger: a taller picker shows more of the theme lis
   and up), or any. These are the puzzles' own ratings, and they run a little different from
   a chess club's.
 
-Press **Start** and Solrac picks a random puzzle of that kind. The picker opens with your last choice. Puzzles whose rating isn't reliable
+Press **Start** and Solrac picks a random puzzle of that kind. The picker opens with your last choice, and Esc closes it. Puzzles whose rating isn't reliable
 yet are left out.
 
 ## Solving one
@@ -67,14 +67,16 @@ opponent. A wrong move is taken back and counted.
 
 - **Hint** marks the piece to move in red on the board, and says which square it is on.
 - **Show solution** plays the line out. The puzzle then counts as missed.
-- **Skip** finds another puzzle.
+- **Skip** finds another puzzle. The skipped one counts as a miss.
 - **Leave puzzles** puts your own game back on the board, exactly as you left it: the moves,
   the players and, in a timed game, both clocks with the time they had. The time you spent on
   puzzles isn't taken from either side, and a paused game comes back paused.
 
-While a puzzle is up the board is the puzzle's. New Game, Take Back, Resign, Draw, Paste Game, a
-dropped file and Games ▸ Replay or Carry On do nothing, and the card says "Finish or leave the
-puzzle first." Choose **Leave puzzles** (or finish the puzzle) and they work again.
+While a puzzle is up, even a solved one, the board is the puzzle's. New Game, Paste Game, a
+dropped file, Analyse and Games ▸ Replay or Carry On do nothing, and the puzzle's card (or the
+picker) says "Finish or leave the puzzle first." (on a solved puzzle's card, "Leave the puzzles
+first."). Take Back, Resign and Draw are greyed out. Choose **Leave puzzles** and they all work
+again.
 
 The chat stays along the bottom while you solve. Ask it for a hint ("give me a hint", "help")
 and it gives the puzzle's own hint, the same as **Hint**: the piece to move, marked in red. It
@@ -84,6 +86,6 @@ would leave the puzzle (a new game, loading a game): choose **Leave puzzles** fi
 your game library.
 
 When you finish, the card says whether it was a clean solve, and offers **Next puzzle** (the
-same theme and difficulty), **Try again** (the same puzzle) or **Back to picker**. The picker keeps how many you solved and how
+same theme and difficulty), **Try again** (the same puzzle) or **Back to picker**. The picker keeps how many puzzles you solved (a puzzle you solve again counts once) and how
 many days in a row you solved one. A puzzle solved after a wrong move, or with the solution shown,
 doesn't count as solved.
