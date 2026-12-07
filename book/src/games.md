@@ -17,6 +17,12 @@ says why, and what you can do:
 
 - **A newer version of Solrac saved it.** This version leaves it as it is, so the newer one
   still has everything. **Download the current Solrac** to carry on.
+- **Solrac couldn't finish updating how it keeps your games and settings.** After an update,
+  Solrac changes how it keeps them, and first makes a copy in the folder `migration-backups`
+  beside the database. If a step fails it stops there: your games and settings are as the last
+  step that completed left them, nothing is deleted, and nothing is saved until it works. **Show
+  in Finder** to look; updating Solrac may fix it. If the copy itself can't be made, Solrac changes
+  nothing and tries again by itself; **Try again** tries at once.
 - **It is damaged.** Solrac offers its newest backup, with its date and what it holds:
   **Restore** it, or **Choose another backup…** from the list. With no backup, **Start with an
   empty database**.
