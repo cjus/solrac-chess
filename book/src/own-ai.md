@@ -39,6 +39,11 @@ or ignore the board. If it doesn't suit you, switch back to Solrac Coach in a cl
 Solrac checks the key with the provider, then fills the **Model** list with what the provider
 offers. The key field empties, and the page says a key is kept.
 
+Until a key is saved (or a model chosen), the chat is off, and the page says so beside the
+provider: "The chat is off: No API key entered for Anthropic: add one in Settings → AI." The line
+goes as soon as the key is saved. The chat never falls back to Solrac Coach by itself, and
+Solrac's log (never the key) says the same once.
+
 - **The key is kept in this device's Keychain**, never in Solrac's settings, a file, the games
   library or a backup. Solrac shows only that a key is kept, never the key.
 - **Remove key** forgets it. Removing Solrac, or its data, doesn't remove a Keychain item; use
