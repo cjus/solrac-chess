@@ -16,7 +16,11 @@ The strip under the board is the **Rail**. From left to right:
   takes the whole width between the dial and the buttons. If the chat can't run, the field says
   why, as "The chat is off: ...".
 - **Send**, which turns into **Stop** while Solrac is working out a reply or speaking. Stop ends
-  the reply, the speech and any line it is showing on the board.
+  the reply, the speech and any line it is showing on the board. With your own AI provider
+  (see Own AI), the reply appears word by word as it is written, and while Solrac uses a tool
+  the Rail says what it is doing ("Looking at the board…", "Analysing the position…"). With
+  Solrac Coach the reply appears when it is finished. A reply is read aloud once it is
+  complete.
 - **Talk**, **Hands-free** and **Read aloud**, when the voice is ready (see below).
 - **History**, which opens the **Chat history** window.
 
