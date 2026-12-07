@@ -47,7 +47,7 @@ you like, and choose **Activate**. **Lost your key?** is on the same screen.
   Solrac, Quick actions, the Clock and the Opening each open and close: click the name. Closed, the
   Clock still shows both times, small, and the Opening its code and name on one line; while
   Quick actions is closed, the button that hides the panel is at the right of its name.
-  Solrac remembers which are open. At first only the Clock is. When the panel is taller than
+  Solrac remembers which are open. At first the Solrac section and the Clock are. When the panel is taller than
   the window, it scrolls.
 - **The chat** is the strip along the bottom of the board. Type in it, or press the
   microphone, to ask Solrac a question or to tell it a move. See [The chat and voice](chat-and-voice.md).
