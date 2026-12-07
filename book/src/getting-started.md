@@ -129,7 +129,7 @@ and your keyboard shortcuts all work. It only moves the menu bar's commands:
 - **Actions**, at the top of the menus on the left, has the Game menu's commands and the View
   menu's: Reset Camera and Zoom to Fit, Show Labels, Show Panel, Larger Text and
   Smaller Text, and the Scene list.
-- The menus have the Opening Explorer, **Documentation** (cb2026's book, in your browser) under
+- The menus have the Opening Explorer, **Documentation** (Solrac's guide, in your browser) under
   Solrac Help, and **Quit Solrac** at the bottom.
 - Engine Thinking and Engine Mind are on the inspector's **Engine** tab, and **Settings…** is
   in the menus, as on an iPad.
@@ -162,4 +162,4 @@ them.
   iPad, **About Solrac** is the last of the menus on the left, and the version is at their
   bottom.
 - **Help → Feedback…** sends a note to PNXStudios. You need to be signed in.
-- **Help → Solrac Documentation** opens the engine's book (cb2026), not this guide.
+- **Help → Solrac Documentation** opens Solrac's guide, the same pages as this Help, in your browser.
