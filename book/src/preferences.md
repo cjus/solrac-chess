@@ -602,8 +602,14 @@ model) with the provider's own words beside it, and you can switch back to Solra
 
 ![Settings, the Licence page](images/preferences-licence.png)
 
-Shows that this machine is activated, with the end of the key, a note with **Download** when a
-newer Solrac exists, and **Deactivate this machine**. The list of machines that use your key shows
+Shows that this machine is activated, with the end of the key, and until when the licence is
+confirmed ("Confirmed until 14 December 2026"). **Check now** asks the licence service at once,
+and is the button to press when an online feature (the Opening Explorer, game search, your
+collection or the puzzle packs) says the licence needs checking. If the last automatic check
+failed, the page says when ("Last check failed on …. Solrac will try again."): Solrac retries
+every hour while it is open, never interrupts a game, and in the last seven days before the
+licence runs out it warns you here. A note with **Download** shows when a newer Solrac exists,
+and **Deactivate this machine** frees this machine's place. The list of machines that use your key shows
 only when you try a fourth one. In the Mac App Store version this page is called **Purchases**,
 and has **Buy tokens** and **Restore Purchases** instead, and no Download. On an iPad it is
 **Purchases** too, and will show your App Store purchase and your chat tokens. See

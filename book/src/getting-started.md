@@ -17,8 +17,14 @@ you like, and choose **Activate**. **Lost your key?** is on the same screen.
   **Settings → Licence**; Solrac asks for the key again before you play here.
 - Activation gives Solrac a signed certificate that it checks on your machine, without the
   internet, each time it starts. It renews itself about weekly and stays valid for 30 days if
-  the licence service can't be reached, so a short time offline never stops you playing. If
-  it can't confirm the licence at all, it says so and offers **Try again**.
+  the licence service can't be reached, so a short time offline never stops you playing.
+  **Settings → Licence** says until when it is confirmed and has **Check now**; if a check
+  fails it says so and Solrac tries again every hour, and warns you in the last seven days.
+  If it can't confirm the licence at all, it says so and offers **Try again** and **Enter
+  your key again**. A licence is only ended when the service says it was refunded or this
+  machine was freed from another one; if the service merely doesn't recognise this machine,
+  Solrac keeps your key and your licence until the certificate runs out. If Solrac's licence
+  check stops unexpectedly, the title screen says so and offers **Try again**.
 - On Linux, see [Solrac on Linux](linux.md) for downloading and starting Solrac.
 - The key is kept in the system's secure storage: the macOS Keychain on a Mac, and a file only
   you can read in Solrac's data folder on Linux.
