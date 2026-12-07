@@ -17,7 +17,9 @@ Solrac for Mac, Windows and Linux, not on the iPad.
   cargo build --release -p cb2026 --features net
   ```
 
-  The [cb2026 guide](https://cjus.github.io/chessengine/) explains the network code and how
+  The cb2026 that comes inside Solrac has no network part either (it is made for Solrac to start
+  on its own computer, and answers `--serve` with "this build has no network code"), so the
+  engine computer needs a copy of its own. The [cb2026 guide](https://cjus.github.io/chessengine/) explains the network code and how
   to build the engine. Macs with Apple chips are the tested combination; Windows and Intel
   Macs haven't been tried.
 - A few minutes at both keyboards, **once**. After that, Solrac connects by itself.
@@ -67,7 +69,14 @@ On the computer you play on, open **Settings** (⌘,) and choose the **Network**
 **Pair a new engine**, the engines that answered a search of your network are listed under
 **Found on this network**, each with its name and address. **Search again** looks again. Click
 **Pair** next to yours. If a found engine says its pairing window is closed, run
-`cb2026 --pair` on that computer first.
+`cb2026 --pair` on that computer first. While Solrac connects, **Pair** is greyed out and
+**Cancel** gives up (an engine that doesn't answer is waited for up to half a minute). At most
+32 engines are listed.
+
+If an engine you already paired shows up at a different address (its computer was given a new
+one by your router), it says **Paired** and offers **Use this address**. Solrac connects there
+first and keeps the address only if the engine shows the same fingerprint, so you don't have to
+remove it and pair again.
 
 If nothing is listed, don't worry: an engine answers only if it was started with `--discover`,
 and many Wi-Fi networks and firewalls don't pass a search. Type the engine computer's address
@@ -123,7 +132,9 @@ Each paired engine has two buttons:
 
 If a paired engine is switched off or unreachable when a game starts, the panel says why
 (unreachable, a different certificate, refused or busy) and offers to start it again. The game
-waits, and picks up where it was once the engine answers. Connecting can take up to ten seconds.
+waits, and picks up where it was once the engine answers. Connecting can take up to ten seconds. A test or a pairing with an engine that stays silent (its
+computer asleep, say) ends with an error after a while; meanwhile **Cancel**, and choosing
+**This computer's engine plays**, work as usual.
 
 ## What is sent, and how it is protected
 
