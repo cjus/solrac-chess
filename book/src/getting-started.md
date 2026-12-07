@@ -139,10 +139,12 @@ keyboard as before. To go back, choose **Computer** under **Layout**.
 
 ## The voice on an iPad
 
-On an iPad, the first time you start Solrac it asks whether to download its voice (about
-830 MB, once), which reads replies aloud and hears what you say. It needs about 2 GB of free
-space while it unpacks. Choose **Download** and it shows on the loading screen with the usual
-**Continue** button. Choose **Not now** to type instead: Solrac doesn't ask again, and
+On an iPad, the voice is two downloads, each asked about when it is first needed. The first
+time you start Solrac it asks whether to download the voice that reads replies aloud (about
+350 MB, once). It needs free space while it unpacks, and says if there isn't enough. Choose
+**Download** and it shows on the loading screen with the usual **Continue** button. The first
+time you hold **Talk** or turn **Hands-free** on, it asks again for the voice that hears you
+(about 500 MB, once). Choose **Not now** to type instead: Solrac doesn't ask again, and
 **Settings → Avatar** has **Download** when you want it. See
 [The chat and voice](chat-and-voice.md).
 

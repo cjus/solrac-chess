@@ -126,10 +126,12 @@ can change your answer under **Settings → AI**.
   replies are read, and the voice that hears you only when you first hold **Talk** or turn
   **Hands-free** on, so a player who never talks doesn't pay for it in memory (about 700 MB)
   or at the start. The first time you use one, it takes a few seconds to get ready (Hands-free is
-  switched on and waits; Talk sends what you said as soon as it is ready), and it stays loaded
-  until Solrac quits.
-- The voice models (more than 800 MB) download once. On an iPad, Solrac asks first, on the
-  loading screen: **Download**, or **Not now** to type instead. Solrac remembers Not now, and
+  switched on and waits; keep holding Talk and let go when you have spoken, and what you said is
+  sent as soon as the voice is ready), and it stays loaded until Solrac quits.
+- The voice models (more than 800 MB together) download once, each when it is first needed. On
+  an iPad, Solrac asks first, on the loading screen for the voice that reads replies, and again
+  at your first Talk or Hands-free for the voice that hears you, each time saying how big it
+  is: **Download**, or **Not now** to type instead. Solrac remembers Not now, and
   **Settings → Avatar** has **Download** for later. Until then, replies aren't read
   aloud and Talk and Hands-free say why they wait.
 
