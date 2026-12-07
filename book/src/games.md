@@ -162,7 +162,7 @@ On an iPad there's no Backups window: iPadOS backs up the app's files, and the d
 below still runs.
 
 Solrac backs up your settings and your games once a day, a few seconds after it starts on a day
-you use it, and keeps the last seven. On a computer, if the day's backup can't be made, Solrac tries once more, and if that fails too the panel says why and that your games and settings are fine; **Back up now** tries again. If the backups folder can't be used at all, the panel says so, with the folder, and Solrac doesn't try again until you start it again. The **Backups** window lists them, newest first, each with
+you use it, and keeps the last seven. If the day's backup can't be made, Solrac tries once more, and if that fails too the panel says why and that your games and settings are fine; on a computer, **Back up now** tries again. If the backups folder can't be used at all, the panel says so (with the folder, on a computer), and Solrac doesn't try again until you start it again. The **Backups** window lists them, newest first, each with
 when it was made ("the day's backup", "made when you asked" or "before a restore"), how many games
 and settings it holds, and how large it is. A window with no backups yet says the first is made a
 few seconds after Solrac starts.
