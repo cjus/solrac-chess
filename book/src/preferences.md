@@ -144,7 +144,7 @@ one you aren't using shows.
     Turn them off for a clean sheet with only the board. On to start.
 - **2D board** (on the 2D board):
   - **Background**: **Midnight**, **Graphite**, **Slate**, **Forest**, **Wine** or **Sand**,
-    each a swatch, or one of the same four wood floors as the 3D board's, which puts the flat
+    each a swatch, or one of the same seven wood floors as the 3D board's, which puts the flat
     board on the floor, the floor a little darker so the board stands out.
   - **Light squares** and **Dark squares**: each from a colour picker with its own **Reset**.
     **Reset board colours** appears once you change either, and puts both back. The dark
@@ -292,17 +292,22 @@ The 3D board's chess clock.
 
 ### Table and floor {#table-and-floor}
 
-- **Table**: what the board stands on. **None** leaves it on its backdrop; or one of six
-  tables. Four are wood, each with its own edge: **Farmhouse oak** (a thick white-oak top glued from
+- **Table**: what the board stands on. **None** leaves it on its backdrop; or one of nine
+  tables. Seven are wood. Four are each in a wood of their own, with their own edge: **Farmhouse oak** (a thick white-oak top glued from
   wide boards, square edged), **Mid-century walnut** (one walnut panel, its edge undercut so it
   looks thin, on splayed legs; the table to start), **Library mahogany** (a moulded ogee edge) and **Café
-  ash** (pale ash with a rounded bullnose edge and big rounded corners). Two are metal, made for
+  ash** (pale ash with a rounded bullnose edge and big rounded corners). The other three are in the oak of
+  the **Carved oak** board, one for each of its finishes, so the board can stand on its own
+  wood: **Clear oak** (the light squares' oak, with a wide chamfer), **Stained oak** (the box's
+  stained oak and its moulding, a quarter-round under two small steps) and **Dyed oak** (the
+  dark squares' dyed oak, with a broad thumbnail edge). Two are metal, made for
   the Solrac sets: **Hull** (gun-metal plating, with seams, vents and conduits round a calm
   plate under the board) and **Circuit** (a dark metal top with traces of light running out
   from the board, which pulse and turn red with the board's lights). The table sits under
   whichever board you choose.
 - **Floor**: the wood floor under the table: **None**, **Oak planks** (to start), **Smoked
-  oak**, **Herringbone** or **Walnut planks**. It runs out to the horizon, a little darker far
+  oak**, **Herringbone** or **Walnut planks**, or one of three in the Carved oak board's oak:
+  **Clear oak planks**, **Stained oak herringbone** or **Dyed oak planks**. It runs out to the horizon, a little darker far
   away, as a room's floor does. The tables are large and square, so from a player's seat the
   board is surrounded by table: the floor shows past the table's edge when you turn the camera
   low, or in a tall window.
