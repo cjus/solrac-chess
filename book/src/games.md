@@ -97,7 +97,7 @@ The same rule decides what happens to the text or file you give Solrac:
   once: pasting or dropping the same game twice keeps it once. A line in the panel says what
   happened, such as "Loaded Morphy vs Duke, Paris 1858: 17 moves to step through", or "Not
   loaded" and why.
-- **A text or file with more than one game, or a file larger than 1 MB**, is imported into your
+- **A text or file with more than one game, or a file or pasted text larger than 1 MB**, is imported into your
   library. The Games window opens by itself and says how far the import has got, with **Stop**.
 
 How to give it:
