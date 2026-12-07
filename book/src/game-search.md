@@ -6,7 +6,7 @@ Press **⌘F** (Ctrl+F), or choose **View ▸ Game Search**, to find games in th
 over ten million games, from today's strongest online players to the historical games of the
 great tournaments and matches. Click a game to open it on the board.
 
-Game Search needs Solrac's licence and a connection. Whatever you have searched before is kept on
+Game Search needs Solrac's licence and a connection. If it says "This needs a newer Solrac: update to use it", the collection has moved on past your version: update Solrac. The Opening Explorer and the puzzle packs say the same. Whatever you have searched before is kept on
 your computer, so it can be found again without a connection.
 
 ## On the iPad
