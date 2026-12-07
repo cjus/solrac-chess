@@ -67,7 +67,7 @@ opponent. A wrong move is taken back and counted.
 
 - **Hint** marks the piece to move in red on the board, and says which square it is on.
 - **Show solution** plays the line out. The puzzle then counts as missed.
-- **Skip** finds another puzzle.
+- **Skip** finds another puzzle. The skipped one isn't counted.
 - **Leave puzzles** puts your own game back on the board, exactly as you left it: the moves,
   the players and, in a timed game, both clocks with the time they had. The time you spent on
   puzzles isn't taken from either side, and a paused game comes back paused.
