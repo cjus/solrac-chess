@@ -26,11 +26,13 @@ says why, and what you can do:
   don't allow it). Solrac says which folder, and tries again by itself; **Try again** tries at
   once.
 
-If you quit while the database is newer, damaged or not Solrac's, the game on the board can't be
-saved in it. Solrac keeps that game as a PGN file in its `unsaved-games` folder (in Solrac's data
-folder, beside the database; the window says where), named for the date, the time and the players.
-A puzzle or an empty board isn't kept. Drop the file on the window to step through it, or
-**Import** it once the database works again.
+On a Mac, Windows or Linux computer, if you quit while the database is newer, damaged or not
+Solrac's, the game on the board can't be saved in it. Solrac keeps that game as a PGN file in its
+`unsaved-games` folder (in Solrac's data folder, beside the database; the window says where), named
+for the date, the time and the players. A game you loaded and have edited, or reviewed, is kept
+too, with its edits. A puzzle, an empty board, a position with no moves, and a loaded game you
+haven't edited aren't kept. The iPad has no Quit and doesn't keep the game this way. Drop the file
+on the window to step through it, or **Import** it once the database works again.
 
 Nothing is deleted. Before a restore or an empty start, the old database is moved, untouched, into
 a folder beside it named with the date, such as `chessdb-damaged-2026-11-19-091405`, and your
