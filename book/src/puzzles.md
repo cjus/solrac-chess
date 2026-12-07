@@ -16,9 +16,11 @@ Choose **Not now** and nothing is downloaded; Solrac doesn't ask again at start-
 puzzles up later, choose **Game → Chess Puzzles…** and the same question comes back. If you
 close Solrac in the middle, it carries on the next time you start it and says it is resuming.
 If something goes wrong, the window says what, with **Try again**.
-If Solrac couldn't open its puzzle library (a damaged file, a full disk), the window says so and
-why: your games and settings are fine, and the puzzles can be downloaded again once you quit Solrac
-and move the file `knowledge.sqlite` out of Solrac's data folder.
+If Solrac couldn't open its puzzle library, the window says so: your games and settings are fine.
+If a newer version of Solrac set the library up, update Solrac. Otherwise, on a computer, the
+puzzles can be downloaded again once you quit Solrac and move the file `knowledge.sqlite` out of
+Solrac's data folder; on an iPad, quit Solrac and open it again, and if that doesn't help, contact
+support.
 
 If an earlier Solrac set up the full puzzle database (6.2 million puzzles, about 3.3 GB), Solrac
 removes it the next time it starts and sets up the starter set in its place, without asking
