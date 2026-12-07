@@ -64,6 +64,14 @@ Engine Thinking, which opens in its own window again the next time, with ⌘E or
 bar. ⌘E and F1 work in it as in Solrac's main window. Quitting Solrac, or closing its main
 window, closes it too. Solrac Help has the same icon and works the same way.
 
+Solrac remembers which of these windows were open and where each was (the monitor, and its place
+and size on it), and opens them there again the next time. It checks the place against the
+monitors it finds every time: a window whose monitor you unplugged, or whose screen got smaller,
+comes back onto the main window's monitor, wholly on the screen, never out of reach. On Linux
+with Wayland, which doesn't let a program say where its windows go, only that they were open is
+remembered. **Settings ▸ Interface ▸ Keep panels in their own windows on top** keeps them above
+other windows.
+
 ## Engine Mind
 
 ![Engine Mind: the best lines as a tree of small boards](images/engine-mind.png)
