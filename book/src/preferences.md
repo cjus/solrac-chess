@@ -494,6 +494,11 @@ How Solrac itself works, which isn't part of a scene.
 - **Panels**: **Panel opacity** of the smoked glass, 50 to 100 % (98 % to start), **Panel
   colour**, and **Engine Mind colour** for the Engine Mind view's panels. Each colour has a
   **Reset**. A colour too bright for the text is dimmed to the same hue.
+  **Keep panels in their own windows on top** (Mac, Windows and Linux; off to start) keeps
+  Engine Thinking, Help, the Opening Explorer and the chat above other windows while they are
+  in a window of their own. A window that is up changes as you switch it. Solrac remembers
+  where each of those windows was, and opens them there again after a restart: see
+  [Engine Thinking](learning.md) and [The chat in a window of its own](chat-and-voice.md).
 
 ## Avatar {#avatar}
 

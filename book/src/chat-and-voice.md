@@ -76,7 +76,9 @@ as on the Rail, and what Solrac does still happens on the board.
 **Tab** hides the chat's window with the panel, and shows both again. Closing the window with
 its red button hides the chat; Tab or **View ▸ Chat** opens it again. The icon at the top right
 of the window, **Put back in Solrac's window**, puts the chat back on the Rail. Solrac
-remembers where the chat is, and opens it in its own window after a restart if it was there.
+remembers where the chat is, and opens it in its own window after a restart if it was there,
+on the same monitor and in the same place, or on the main window's monitor if that one is gone.
+The window can be kept above others in Settings ▸ Interface.
 
 ## What it costs and what is sent
 
