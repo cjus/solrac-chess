@@ -106,8 +106,10 @@ can change your answer under **Settings → AI**.
 - **Hands-free** keeps the microphone open without a wake word. It waits for you to pause,
   ignores Solrac's own speech, lets you speak over it, and hears an unclear move twice and
   checks it against the legal moves. Half a move, such as "Bishop", waits a moment for the
-  rest. It is off at each start. The button is greyed until the voice is ready, with the
-  reason on hover ("Preparing the voice...", or "Unavailable: ..." and why). Each time you
+  rest. It is off at each start. The first time you turn it on, the voice that hears you
+  loads (a few seconds), and Hands-free starts listening when it is ready. The button is greyed while
+  the voice is getting ready or can't listen, with the reason on hover ("Preparing the voice…",
+  or "Unavailable: ..." and why). Each time you
   turn it on, Solrac does a **sound check**: it says "Sound check. Please say your name.",
   then you say your name. It measures how loud its own voice reaches the microphone and how
   loud you are, and sets how loudly you must speak to interrupt it halfway between the two.
@@ -120,6 +122,12 @@ can change your answer under **Settings → AI**.
   chooses Automatic, Always, In voice mode (when Hands-free is on) or Never, and the voice.
   Automatic reads everything, except on a computer with a weak graphics card, where it reads
   only in voice mode ([On a slower computer](slow-computers.md)).
+- **The voice loads what you use.** Solrac loads the voice that reads replies aloud when
+  replies are read, and the voice that hears you only when you first hold **Talk** or turn
+  **Hands-free** on, so a player who never talks doesn't pay for it in memory (about 700 MB)
+  or at the start. The first time you use one, it takes a few seconds to get ready (Hands-free is
+  switched on and waits; Talk sends what you said as soon as it is ready), and it stays loaded
+  until Solrac quits.
 - The voice models (more than 800 MB) download once. On an iPad, Solrac asks first, on the
   loading screen: **Download**, or **Not now** to type instead. Solrac remembers Not now, and
   **Settings → Avatar** has **Download** for later. Until then, replies aren't read
