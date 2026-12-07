@@ -58,6 +58,7 @@ The line above the games says how many the filters keep. Dates show as far as th
 
 Click a game to open it on the board, to step through, review, or play on from any move, as a
 pasted game opens. It replaces the game on the board, which is already saved in **Your games**.
-The game you open is kept there too, so it opens without a connection from then on.
+The game you open is kept there too, so it opens without a connection from then on, with the
+credit its source asks for written in it as PGN tags, which Save PGN and Copy PGN keep.
 
 The Opening Explorer's strongest games open the same way: click a game's players there.
