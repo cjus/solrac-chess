@@ -74,8 +74,14 @@ computer on your network, give its address in **Address**: it must start with `h
 isn't encrypted unless the address is `https://`.
 
 An **OpenAI-compatible server** is sent your key with every message, so its address must be
-`https://`, or a server on this computer or your own network: Solrac won't send a key over
-`http://` to an address on the internet, and says so beside the address.
+`https://`, or an `http://` address that Solrac can tell is yours. These count: this computer
+(`localhost`, `127.…`, `::1`, `0.0.0.0`); IP addresses on your network (`10.…`, `172.16.…` to
+`172.31.…`, `192.168.…`, `169.254.…`, IPv6 `fc…`, `fd…` and `fe80…`); Tailscale addresses
+(`100.64.…` to `100.127.…`); and names ending in `.local`, `.lan`, `.home.arpa`, `.internal` or
+`.localhost`, or with no dot at all (a computer's name). A number written another way
+(`http://3232235777`) counts as the address it stands for. Anything else is refused with "Solrac
+can't tell this address is on your network", beside the address: use `https://`, an IP address on
+your network, or a `.local` name.
 
 Reasoning models (Qwen 3, DeepSeek R1, gpt-oss and others) think before they answer. Solrac
 shows and reads only the answer: their thinking never appears in the chat. A model that runs
