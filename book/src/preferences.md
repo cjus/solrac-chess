@@ -567,8 +567,11 @@ Where the chat gets its answers.
   - **Model**: the list the provider gives; Solrac remembers one for each provider. **Refresh**
     asks again. Results vary with the model: the four providers named have been tested with
     Solrac's coach, a model on your own computer often can't use its tools.
+    When you type a name, use only letters, digits and `.` `-` `_` `:` `/` `@` `+` (no spaces) and at
+    most 128 characters; Solrac says so under the box and keeps the earlier model until the name fits.
   - **Address**: for a server on your network, or any other OpenAI-compatible one. It must start
-    with `http://` or `https://`, with no user, password or `?` in it. An address with no path,
+    with `http://` or `https://`, with no user, password or `?` in it, and be at most 128
+    characters long. An address with no path,
     such as `http://192.168.1.20:1234`, is asked under `/v1`, where these servers answer; type
     the path yourself if yours is elsewhere. On a Mac, the first time Solrac reaches another
     computer, macOS asks whether Solrac may use the local network: allow it, or turn Solrac on
