@@ -64,6 +64,18 @@ Errors are in a warning colour. In Hands-free, speech that wasn't meant for Solr
 talking to someone in the room, is shown dimmed as "Not meant for the chat, so it wasn't
 answered."
 
+**New conversation**, at the top right of the window, makes Solrac forget what was said so far.
+It does this by itself when the game on the board changes (a new game, a game loaded, or
+**Play from here**), so what you said about one game isn't carried into the next; a takeback
+doesn't. What is shown in the window stays.
+
+If a reply doesn't come, the chat says why. If the service says it is busy or limiting requests, or
+a connection can't be made, Solrac tries again a couple of times by itself before it says so. It
+never sends a message again after it may have been processed, because that could cost your
+tokens twice: when a reply takes longer than three minutes it says the message may still have
+been processed, so look at your tokens before you ask again. If the model answers with nothing,
+it says that, and you can ask again.
+
 ## The chat in a window of its own
 
 On a Mac, Windows or Linux, the icon at the top right of the Chat history window, **Open in its
