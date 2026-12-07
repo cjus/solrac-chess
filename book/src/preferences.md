@@ -83,7 +83,8 @@ and floor**, **Background**, **Lights**, **Camera** and **Audio**. Each is a sec
 with its name at the top. In the window at its usual size the sections are in one column; widen
 the window past about 900 points and they are in two. The chips above them (View, Pieces, Board,
 Clock, Table, Background, Lights, Camera, Audio) scroll a section to the top, and the chip of
-the section at the top is lit.
+the section at the top is lit: its name is brighter and underlined, as a tab's is, and a chip
+you point at is underlined too.
 
 **Scenes.** A scene is a look you keep, with a name and a picture: all nine sections at once,
 the board's whole look in one place, the view included, so a scene can be a 3D board, a 2D
@@ -359,8 +360,9 @@ With **Room paint**, the room is a wall of your own colour, and more controls ap
 Under **Board**, **Shine** (0 to 100 %, 10 % to start) is the sun's and the room's highlights
 in the board's lacquer, and **Reflection** (0 to 200 %, 50 % to start) is how much the board
 mirrors the pieces, where 100 % is what real lacquer reflects. Under **Pieces**, **Clearcoat**
-(0 to 100 %, 100 % to start) is the glossy shine on the pieces. **Reset** puts the light back
-as it starts. You can also ask Solrac in the chat to change the lights.
+(0 to 100 %, 100 % to start) is the glossy shine on the pieces. **Reset**, beside **Adjust on
+the board…** under the sliders, puts the light back as it starts. You can also ask Solrac in
+the chat to change the lights.
 
 **Adjust on the board…** puts Settings away and shows the five sliders in a small panel over
 the board, so you can judge the light on the board itself: at the board's left on a computer
@@ -427,8 +429,8 @@ back as they start; it leaves Black and white as it is.
 ![Settings, the Scene page's Audio section: the soundscape's picture and a line for each ring](images/preferences-audio.png)
 
 Everything the scene plays, as a **soundscape**: three rings of sound round the board. The
-section shows its picture and a line for each ring; **Edit soundscape…** (or a click on the
-picture) opens it. A scene keeps all of it, so a rainy-night scene can bring its rain back.
+section shows its picture and a line for each ring; **Edit soundscape…**, under the picture
+at the left (or a click on the picture), opens it. A scene keeps all of it, so a rainy-night scene can bring its rain back.
 
 ![The soundscape: the rings round the board, and the choices for each](images/soundscape.png)
 
@@ -535,7 +537,8 @@ Captions.
   sliding, as Engine Mind's view does.
 - **Show Solrac in the panel**: on to start. Turn it off and the panel starts with its row of
   buttons (on an iPad, with how strongly Solrac plays), leaving more room below; Solrac's face
-  still shows in the chat bar.
+  still shows in the chat bar. On a computer it is the same as opening and closing the
+  panel's **Solrac** section: click its name.
 
 **Explanation**
 

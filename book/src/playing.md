@@ -134,14 +134,14 @@ You set Solrac's strength in the New Game sheet, and you can change it during a 
 clock, the panel has a **Strength** row for the side Solrac plays. Both set the same thing.
 
 The panel's row starts closed, as one line that says how Solrac plays and thinks, such as
-"Solrac · ≈ 1800 Lichess rapid · 1.00 s" ("by the clock" in a game with a clock). Click it to
+"Solrac · ≈ 1800 rapid · 1.00 s" ("by the clock" in a game with a clock). Click it to
 open the sliders below; click it again to close them.
 
 - Against you, one row labelled **Solrac**.
 - Watching, one row for **White** and one for **Black**.
 - Between two people, none.
 
-A slider sets the **Level** and says what it is worth, such as "≈ 1100 Lichess rapid", or "full
+A slider sets the **Level** and says what it is worth, such as "≈ 1100 rapid", or "full
 strength" at the top. Where Solrac allows it, switch the row to **Rating** and the slider gives a
 rating from 600 to 2500 instead. Point at the slider to see more. Ratings of this kind are
 engine ratings, not people's, so expect them to feel a little different.

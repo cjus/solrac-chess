@@ -33,7 +33,9 @@ you like, and choose **Activate**. **Lost your key?** is on the same screen.
   playing, Pause, Next Track, Mute Solrac and Audio Settings…) and **Help**.
 
 ![The menu bar, with the Game menu open](images/menu-game.png)
-- **The panel** is on the right: Solrac's face, then **Quick actions**, three rows of buttons,
+- **The panel** is on the right: Solrac's face, under a **Solrac** section whose name you
+  click to hide or show it (**Settings → Avatar → Show Solrac in the panel** does the same),
+  then **Quick actions**, three rows of buttons,
   the same as the iPad's: Flip, the side view, Reset Camera and hide the panel; the board's labels, show the chess clock, the analog clock and
   Analyse; take back, save the game, paste and your games. Under them: whose move it is, the
   **Clock** in a game with a clock, how the position looks (the bar; click it for Engine
@@ -42,7 +44,7 @@ you like, and choose **Activate**. **Lost your key?** is on the same screen.
   The draw, resign, Move Now and copying are in the **Game** menu, Engine Thinking in **View**
   (⌘E) and Help in **Help**.
 
-  Quick actions, the Clock and the Opening each open and close: click the name. Closed, the
+  Solrac, Quick actions, the Clock and the Opening each open and close: click the name. Closed, the
   Clock still shows both times, small, and the Opening its code and name on one line; while
   Quick actions is closed, the button that hides the panel is at the right of its name.
   Solrac remembers which are open. At first only the Clock is. When the panel is taller than
