@@ -101,13 +101,17 @@ can change your answer under **Settings → AI**.
 
 - **Talk**: hold Space or the Talk button, for up to 30 seconds. The notice above the Rail
   counts the seconds ("Listening: let go to send"). What you say is turned into text **on your
-  Mac**, never sent and never saved. Until the voice has downloaded (once), Talk is greyed out,
-  and its tooltip says why; if the voice couldn't load, Talk waits until Solrac starts again.
+  Mac**, never sent and never saved. The first time you hold Talk, the voice that hears you downloads (once) and loads: the
+  recording you made is sent when it is ready, the notice says it is getting the voice ready, and Talk is
+  greyed out meanwhile with a tooltip that says why. On an iPad the first hold asks first whether to
+  download it: choose **Download**, and hold Talk again, since that first recording isn't sent. If the voice couldn't load, Talk waits until Solrac starts again.
 - **Hands-free** keeps the microphone open without a wake word. It waits for you to pause,
   ignores Solrac's own speech, lets you speak over it, and hears an unclear move twice and
   checks it against the legal moves. Half a move, such as "Bishop", waits a moment for the
-  rest. It is off at each start. The button is greyed until the voice is ready, with the
-  reason on hover ("Preparing the voice...", or "Unavailable: ..." and why). Each time you
+  rest. It is off at each start. The first time you turn it on, the voice that hears you
+  loads (a few seconds), and Hands-free starts listening when it is ready. The button is greyed while
+  the voice is getting ready or can't listen, with the reason on hover ("Preparing the voice…",
+  or "Unavailable: ..." and why). Each time you
   turn it on, Solrac does a **sound check**: it says "Sound check. Please say your name.",
   then you say your name. It measures how loud its own voice reaches the microphone and how
   loud you are, and sets how loudly you must speak to interrupt it halfway between the two.
@@ -120,8 +124,16 @@ can change your answer under **Settings → AI**.
   chooses Automatic, Always, In voice mode (when Hands-free is on) or Never, and the voice.
   Automatic reads everything, except on a computer with a weak graphics card, where it reads
   only in voice mode ([On a slower computer](slow-computers.md)).
-- The voice models (more than 800 MB) download once. On an iPad, Solrac asks first, on the
-  loading screen: **Download**, or **Not now** to type instead. Solrac remembers Not now, and
+- **The voice loads what you use.** Solrac loads the voice that reads replies aloud when
+  replies are read, and the voice that hears you only when you first hold **Talk** or turn
+  **Hands-free** on, so a player who never talks doesn't pay for it in memory (about 700 MB)
+  or at the start. The first time you use one, it takes a few seconds to get ready, or longer the first time while it downloads (Hands-free is
+  switched on and waits; keep holding Talk and let go when you have spoken, and what you said is
+  sent as soon as the voice is ready; on an iPad, which asks first, hold Talk again after you choose Download), and it stays loaded until Solrac quits.
+- The voice models (more than 800 MB together) download once, each when it is first needed. On
+  an iPad, Solrac asks first, on the loading screen for the voice that reads replies, and again
+  at your first Talk or Hands-free for the voice that hears you, each time saying how big it
+  is: **Download**, or **Not now** to type instead. Solrac remembers Not now, and
   **Settings → Avatar** has **Download** for later. Until then, replies aren't read
   aloud and Talk and Hands-free say why they wait.
 
