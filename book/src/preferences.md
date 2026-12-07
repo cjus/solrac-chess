@@ -485,6 +485,14 @@ How Solrac itself works, which isn't part of a scene.
 - **Panels**: **Panel opacity** of the smoked glass, 50 to 100 % (98 % to start), **Panel
   colour**, and **Engine Mind colour** for the Engine Mind view's panels. Each colour has a
   **Reset**. A colour too bright for the text is dimmed to the same hue.
+- **Reset**: **Reset all settings…** puts every setting back to how Solrac was when you
+  installed it, after asking first. The look and sounds of the board, how you play, the
+  panels, the chat's and AI choices and the rest of Settings go back to Solrac's own. **Your
+  games and the Games library, your saved scenes, your puzzles, your licence, your account and
+  the AI keys in your Keychain are kept**, and so are the window's size and place and the game
+  on the board. It can't be undone, except by restoring a backup (Backups window). It is
+  greyed out while Solrac's local database isn't available. Use it when a setting has left
+  Solrac looking or behaving in a way you can't put right one setting at a time.
 
 ## Avatar {#avatar}
 
