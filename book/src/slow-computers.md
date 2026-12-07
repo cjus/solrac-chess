@@ -54,18 +54,17 @@ Choosing **Automatic** again hands the decision back.
 ## If Solrac says it is already open {#already-open}
 
 Only one Solrac can use your games and settings at a time, so opening it a second time
-brings the first one forward and does nothing else. Sometimes a box says Solrac is already
-open instead:
+brings the first one forward and does nothing else, without a message. If nothing seems to
+happen, the first Solrac is probably still starting (which can take a while on a busy
+computer) or its window is minimised: look for it in the Dock or the taskbar, or wait a
+moment.
 
-- **"Still starting"**: the first Solrac is still opening, which can take a while on a busy
-  computer. Wait a moment; it comes forward by itself.
-- **"Hasn't answered yet"**: the first Solrac is busy, or its window is minimised. Look for it
-  in the Dock or the taskbar, or try again in a moment. Nothing is quit for you.
-- **"Has stopped responding"**: the first Solrac is frozen, or it never finished quitting.
-  Solrac asks whether to quit it and start again. Choose **Yes** to quit the frozen copy and
-  open a new one: your games are saved as you play. If you
-  would rather do it yourself, quit Solrac from Activity Monitor (Mac) or Task Manager
-  (Windows), then open it again.
+Only when the first Solrac has **stopped responding** (it is frozen, or it never finished
+quitting) does a box appear, asking whether to quit it and start again. Choose **Yes** to quit
+the frozen copy and open a new one: your games are saved as you play. If you would rather do
+it yourself, quit Solrac from Activity Monitor (Mac) or Task Manager (Windows), then open it
+again. Solrac only offers this when it can tell the copy is stuck, never just because it is
+slow.
 
 On Linux, without `zenity` installed, no box can be shown: the same words are written to the
 terminal Solrac was started from. Install `zenity`, or quit the first Solrac from your system
