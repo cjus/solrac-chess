@@ -79,10 +79,11 @@ out of room while thinking gives no answer; ask again, or load a model with a la
 
 With your own provider, a reply appears word by word as the model writes it, and the Rail says
 which tool Solrac is using while it waits. Solrac Coach shows a reply when it is finished. In
-both, the reply is read aloud once it is complete. With Ollama, LM Studio or another server that
-may write a model's thinking in its text, a reply appears from where the thinking ends; a model
-that doesn't mark its thinking shows its reply when it is finished, so its thinking is never
-shown, even for a moment.
+both, the reply is read aloud once it is complete. Ollama sends a model's thinking apart from its
+reply, so its replies appear word by word. With LM Studio or another server that may write a
+model's thinking in its text, a reply appears from where the thinking ends when the server
+marks it, and word by word when it sends thinking apart; a model that doesn't mark its thinking
+shows its reply when it is finished, so its thinking is never shown, even for a moment.
 
 ## What is sent, and your consent
 
