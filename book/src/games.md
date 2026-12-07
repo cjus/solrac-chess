@@ -127,10 +127,14 @@ main line, without its comments, variations or symbols, and the panel says "This
 for the library: only its main line was saved". If your changes to an analysed game make it too
 long, the panel says they weren't saved, and a game you play that grows too long says its latest
 moves weren't saved. Save PGN keeps each of them whole. If the library can't save a game, Solrac tries again at once, and after a second refusal the panel
-says so and keeps trying every half minute for as long as the game is on the board. Save PGN keeps
-the game meanwhile. If you move on to another game first (New Game, another game opened, a paste),
-Solrac keeps the game as a PGN file in the unsaved-games folder of Solrac's data folder, tells you
-its name and where it is, and has a button to show the folder.
+says so and keeps trying every half minute for as long as the game is on the board. While it can't
+save the game, Solrac keeps its latest moves in a PGN file in the unsaved-games folder of Solrac's
+data folder (on the iPad, "Unsaved games" in Solrac's folder in Files), and removes the file once
+the library has them. So quitting, a puzzle or an older copy replayed from Games loses nothing; if
+the library saves the game just as you quit, you may find a copy of it there. If you move on to
+another game first (New Game, another game opened, a paste), Solrac keeps the file, tells you its
+name and where it is, and has buttons to show the folder and to dismiss the note. Save PGN keeps the
+game too.
 
 If the local database is unavailable (see above), only a single game can be loaded: a file larger than
 1 MB says "Not loaded", and a file of several games loads its first game.
