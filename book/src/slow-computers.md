@@ -50,3 +50,23 @@ Choosing **Automatic** again hands the decision back.
   engine leaves room for the board. If you raised it, lower it again.
 - A remote desktop is much slower than the computer's own screen, because it has no graphics
   chip. Run Solrac from the computer's own display.
+
+## If Solrac says it is already open {#already-open}
+
+Only one Solrac can use your games and settings at a time, so opening it a second time
+brings the first one forward and does nothing else. Sometimes a box says Solrac is already
+open instead:
+
+- **"Still starting"**: the first Solrac is still opening, which can take a while on a busy
+  computer. Wait a moment; it comes forward by itself.
+- **"Hasn't answered yet"**: the first Solrac is busy, or its window is minimised. Look for it
+  in the Dock or the taskbar, or try again in a moment. Nothing is quit for you.
+- **"Has stopped responding"**: the first Solrac is frozen, or it never finished quitting.
+  Solrac asks whether to quit it and start again. Choose **Yes** to quit the frozen copy and
+  open a new one: your games are saved as you play. If you
+  would rather do it yourself, quit Solrac from Activity Monitor (Mac) or Task Manager
+  (Windows), then open it again.
+
+On Linux, without `zenity` installed, no box can be shown: the same words are written to the
+terminal Solrac was started from. Install `zenity`, or quit the first Solrac from your system
+monitor, and open it again.
