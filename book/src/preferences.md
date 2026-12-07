@@ -191,8 +191,8 @@ one you aren't using shows.
   Medieval pewter figures on the maple and ebony board. Besides the six sets' pieces there
   are **Jade + black** and **Carrara + Nero**, the Classic pieces' shapes in stone, **1852
   Staunton**, the heavier Staunton of the first sets, with its carved knight, in boxwood and
-  ebony, and **Carved discs**. Choosing a **Chess set** sets the pieces and the board; when
-  they come from different sets, **Chess set** says **Custom**.
+  ebony, **Carved discs** and **Minimalist metal**. Choosing a **Chess set** sets the pieces
+  and the board; when they come from different sets, **Chess set** says **Custom**.
 
   **Carved discs** are flat cream discs, as Chinese chess is played with: every piece is the
   same disc, and what it is is carved into its top inside a ring and painted in the cut. The
@@ -203,6 +203,15 @@ one you aren't using shows.
   them as they are.
 
   ![The carved discs on the Classic board](images/carved-discs.png)
+
+  **Minimalist metal** is a modern set of plain turned pieces, each rising in one curve
+  from a narrow band at its foot: a pyramid on the king, a lid and a ball on the queen, a
+  slanting slit cut into the bishop's head, an egg on the pawn. The knight is a horse's head
+  cut square, with an eye and a notch for its ears, and the rook a square block with a cross
+  cut in its top. The pieces are cast in antique silver for White and bronze for Black,
+  with a speckled, mottled surface and darker metal in the cuts.
+
+  ![The Minimalist metal pieces on the Classic board](images/minimalist-metal.png)
 
 The Sketch view draws the pieces in ink, and the Floating board hangs them from the board, so both
 have this section. The Sketch view has **Pieces** but no **Chess set**: it uses only a set's
