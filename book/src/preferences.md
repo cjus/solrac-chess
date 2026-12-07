@@ -458,6 +458,12 @@ sound playing, the soundscape suggests headphones, so the microphone hears you a
 sound. On an iPad the sound pauses while Solrac is in the background, and comes back where it
 left off.
 
+Solrac's own sounds follow your computer's choice of speakers: plug in headphones or switch to
+AirPods, and the moves, the clock and the music carry on there within a couple of seconds. The
+music and the room's and outside's sounds start again from their beginning, and a sound that
+was just playing is dropped. The program that reads replies aloud is separate and chooses its
+own output, so this doesn't cover it.
+
 ## Interface {#interface}
 
 ![Settings, the Interface page](images/preferences-interface.png)
