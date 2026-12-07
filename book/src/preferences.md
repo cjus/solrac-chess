@@ -1,6 +1,6 @@
 # Settings, page by page
 
-Open Settings with ⌘, (Ctrl+, on Windows and Linux) or **Solrac → Settings...**. On an
+Open Settings with ⌘, (Ctrl+, on Windows and Linux) or **Solrac → Settings…**. On an
 iPad, choose **Settings…** in the menus on the left. Changes take hold at once and are
 remembered.
 
