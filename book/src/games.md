@@ -17,6 +17,10 @@ says why, and what you can do:
 
 - **A newer version of Solrac saved it.** This version leaves it as it is, so the newer one
   still has everything. **Download the current Solrac** to carry on.
+- **Solrac couldn't bring it up to date.** After an update, Solrac changes how it keeps your
+  games and settings. If that fails it puts everything back as it was, and a copy from before is in
+  the folder `migration-backups` beside the database. **Show in Finder** to look; nothing is lost,
+  and Solrac opens it again once it is updated.
 - **It is damaged.** Solrac offers its newest backup, with its date and what it holds:
   **Restore** it, or **Choose another backup…** from the list. With no backup, **Start with an
   empty database**.
