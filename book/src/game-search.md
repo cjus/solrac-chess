@@ -61,3 +61,6 @@ pasted game opens. It replaces the game on the board, which is already saved in 
 The game you open is kept there too, so it opens without a connection from then on.
 
 The Opening Explorer's strongest games open the same way: click a game's players there.
+
+If the search, or the lookup that opens a game, stops unexpectedly, Solrac says so. Click the
+game again, or close the Game Search window and open it again, to try again.
