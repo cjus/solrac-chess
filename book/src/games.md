@@ -128,7 +128,10 @@ for the library: only its main line was saved". If your changes to an analysed g
 long, the panel says they weren't saved, and a game you play that grows too long says its latest
 moves weren't saved. Save PGN keeps each of them whole. If the library refuses to save a game,
 Solrac tries again at once, and after a second refusal the panel says so and keeps the message
-until a save succeeds, trying again every half minute. Save PGN keeps the game meanwhile.
+until a save succeeds, trying again every half minute. Save PGN keeps the game on the board
+meanwhile. If you move on to another game, the message names the game that wasn't saved and Solrac
+keeps trying; opening that game from Games picks up the moves that weren't saved yet, and saves
+them again from there.
 
 If the local database is unavailable (see above), only a single game can be loaded: a file larger than
 1 MB says "Not loaded", and a file of several games loads its first game.
