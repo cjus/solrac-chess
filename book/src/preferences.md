@@ -259,7 +259,7 @@ it. The Floating board draws a stepped board thin, its steps with it.
 
 ![The Terraced and Wooden posts boards](images/stepped-boards.png)
 
-Under a last line come five **vinyl** boards, the roll-up tournament boards used before the
+Under another line come five **vinyl** boards, the roll-up tournament boards used before the
 weighted rubber ones: **Brown vinyl**, **Green vinyl**, **Navy vinyl**, **Burgundy vinyl** and
 **Black vinyl**. Each is a thin printed sheet in the 2D board's buff with its own dark colour,
 a thin line round the squares and the coordinates printed close to them. A sheet that has
@@ -269,6 +269,17 @@ on them as on any board. Their buff is lighter than any set's light pieces, so t
 line below shows with every set.
 
 ![The Green vinyl board from a low seat, a corner off the table, and the Burgundy vinyl board from White's seat](images/vinyl-boards.png)
+
+Under a last line come five **metal** sheets: **Dark copper sheet**, **Gun metal sheet**,
+**Black ruthenium sheet**, **Black cobalt sheet** and **Black nickel sheet**. Each is a flat
+sheet of brushed light steel, its dark squares a metal of its own: antiqued copper, a warm
+gun metal grey, glossy black ruthenium, matt black cobalt (the darkest) or a cooler black
+nickel. Four small chrome balls under the corners lift the sheet off the table, so a thin
+gap shows beneath it from a low seat. The pieces stand on them as on any board, and the
+captured pieces and the clock stand on the table below. The Floating board draws them thin,
+and their balls with them.
+
+![The Dark copper sheet from White's right, a chrome ball under each corner](images/metal-boards.png)
 
 Some pieces are hard to tell from some squares (the pewter figures on maple, say), and then an
 orange line under **Board** says so: "These pieces are hard to see on these squares." You can
