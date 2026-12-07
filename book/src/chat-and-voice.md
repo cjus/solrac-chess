@@ -103,6 +103,17 @@ can change your answer under **Settings → AI**.
   counts the seconds ("Listening: let go to send"). What you say is turned into text **on your
   Mac**, never sent and never saved. Until the voice has downloaded (once), Talk is greyed out,
   and its tooltip says why; if the voice couldn't load, Talk waits until Solrac starts again.
+- **While the voice downloads** (once), the notice above the Rail says so, with how far it
+  has got ("The voice is downloading (42%). Replies will be read aloud when it is ready."), and
+  replies and Solrac's moves are only captioned, not read: no error appears after each move. If
+  the voice couldn't load, the notice says so once, with **Try again** (if you miss it, Solrac tries again when it starts). That starts the voice
+  again, and the coach starts a new conversation (the old one stays on screen); Hands-free goes
+  off until you turn it on.
+- **If Solrac can't hear the microphone**, Talk says so, and where to allow it (on a Mac:
+  System Settings ▸ Privacy & Security ▸ Microphone), and to check that it isn't muted.
+  Hands-free notices when the microphone has sent nothing but silence for a few seconds, says
+  the same, and turns itself off. A microphone that cleans up sound (Krisp, NVIDIA Broadcast)
+  can send silence too: choose the real microphone in your system's sound settings.
 - **Hands-free** keeps the microphone open without a wake word. It waits for you to pause,
   ignores Solrac's own speech, lets you speak over it, and hears an unclear move twice and
   checks it against the legal moves. Half a move, such as "Bishop", waits a moment for the
