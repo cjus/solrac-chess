@@ -43,8 +43,9 @@ cb2026 --serve 0.0.0.0:4026 --tls --discover --name "the study" --threads 8 --ha
 ```
 
 - `--serve 0.0.0.0:4026` lets other computers on your network connect, on port 4026.
-- `--tls` makes the engine encrypt the connection and accept only computers you approved. On an
-  address other than this computer's own, such as `0.0.0.0`, it does so anyway; the flag matters
+- `--tls` makes the engine encrypt the connection and accept only computers you approved. On any
+  address but a loopback one (`127.0.0.1`), such as `0.0.0.0` or this computer's own address on your
+  network, it does so anyway; the flag matters
   only for a loopback address.
 - `--discover` lets Solrac find the engine without you typing its address. Leave it out if you
   would rather type the address.
@@ -57,9 +58,13 @@ cb2026 --serve 0.0.0.0:4026 --tls --discover --name "the study" --threads 8 --ha
 
 The engine prints its **fingerprint**, a long string of pairs of letters and digits that
 identifies this engine. Leave it running. Your computer may ask once whether to allow incoming
-connections for the program: allow it (on Windows, choose **Private networks**; on Linux, a
-firewall such as `ufw` may need `sudo ufw allow 4026/tcp`, and `sudo ufw allow 4026/udp` for
-`--discover`). **Ctrl-C**, or closing the terminal, stops the engine.
+connections for the program: allow it (only if the firewall is on; a Mac's is off unless you
+turned it on, and asks again after you rebuild cb2026). On Windows, a new network is often
+filed as **Public**, and then the firewall blocks the engine on it: tick the network you are on,
+or switch the network to **Private** (Settings → Network & internet → the network → Network
+profile type), or allow cb2026 for that profile under Windows Security → Firewall & network
+protection → Allow an app through firewall. On Linux, a firewall such as `ufw` may need
+`sudo ufw allow 4026/tcp`, and `sudo ufw allow 4026/udp` for `--discover`). **Ctrl-C**, or closing the terminal, stops the engine.
 
 ### 2. On the engine computer: open the pairing window
 
@@ -71,7 +76,8 @@ cb2026 --pair
 
 It shows its fingerprint again and an **eight-digit code**, in two groups of four. The code
 works once, for five minutes, and the window closes after three wrong tries. Keep this terminal
-open: the code works only while the pairing window is open. Run it while `--serve` is running.
+open to see when the pairing succeeds; the code works once, for five minutes, and closes after
+three wrong tries, whether or not the terminal is still open. Run it while `--serve` is running.
 
 ### 3. In Solrac: find the engine
 
@@ -171,7 +177,8 @@ Solrac says what happened on the Network page. Here is what each message means.
 
 **"Nothing answered at that address. Is the engine running, and is it on this network?"**
 The engine isn't running, the address is wrong, a firewall is in the way, or the computers are
-on different networks. Check that `cb2026 --serve` is still running on the engine computer and
+on different networks. On Windows, a network set to **Public** blocks the engine too (see
+*Firewalls* below). Check that `cb2026 --serve` is still running on the engine computer and
 that you typed its current address. Many routers give a computer a new address now and then.
 
 **"This isn't the engine you paired with: it showed a different fingerprint. Nothing was
@@ -200,7 +207,9 @@ digits"**: type the eight digits shown by `cb2026 --pair`.
 
 If the engine computer has a firewall, let **TCP port 4026** through for connections and
 **UDP port 4026** for the search. If you started the engine on another port, use that port
-instead.
+instead. On Windows, check that the network isn't set to **Public** (Settings → Network &
+internet → the network → Network profile type): the firewall blocks the engine there even when
+you typed the address.
 
 ### Still stuck?
 
