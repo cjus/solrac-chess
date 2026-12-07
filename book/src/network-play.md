@@ -59,12 +59,13 @@ cb2026 --serve 0.0.0.0:4026 --tls --discover --name "the study" --threads 8 --ha
 The engine prints its **fingerprint**, a long string of pairs of letters and digits that
 identifies this engine. Leave it running. Your computer may ask once whether to allow incoming
 connections for the program: allow it (only if the firewall is on; a Mac's is off unless you
-turned it on, and asks again after you rebuild cb2026). On Windows, a new network is often
-filed as **Public**, and then the firewall blocks the engine on it: tick the network you are on,
-or switch the network to **Private** (Settings → Network & internet → the network → Network
-profile type), or allow cb2026 for that profile under Windows Security → Firewall & network
-protection → Allow an app through firewall. On Linux, a firewall such as `ufw` may need
-`sudo ufw allow 4026/tcp`, and `sudo ufw allow 4026/udp` for `--discover`). **Ctrl-C**, or closing the terminal, stops the engine.
+turned it on, and asks again after you rebuild cb2026). On Windows, the firewall asks which
+network types to allow: tick **Public networks** as well as **Private**, since Windows often
+files a new network as Public (check yours under Settings → Network & internet → your network →
+Network profile type), or allow cb2026 for that profile under Windows Security → Firewall &
+network protection → Allow an app through firewall. On Linux, a firewall such as `ufw` may need
+`sudo ufw allow 4026/tcp`, and `sudo ufw allow 4026/udp` for `--discover`). **Ctrl-C**, or
+closing the terminal, stops the engine.
 
 ### 2. On the engine computer: open the pairing window
 
@@ -175,10 +176,10 @@ The engine never says *why* it refused a connection, so a guesser learns nothing
 
 Solrac says what happened on the Network page. Here is what each message means.
 
-**"Nothing answered at that address. Is the engine running, and is it on this network?"**
+**"Nothing answered at that address. Is the engine running, on this network, and let through its computer's firewall (TCP port 4026)?"**
 The engine isn't running, the address is wrong, a firewall is in the way, or the computers are
-on different networks. On Windows, a network set to **Public** blocks the engine too (see
-*Firewalls* below). Check that `cb2026 --serve` is still running on the engine computer and
+on different networks. On Windows, a firewall rule that doesn't cover your network's type (Public or Private) blocks
+the engine too (see *Firewalls* below). Check that `cb2026 --serve` is still running on the engine computer and
 that you typed its current address. Many routers give a computer a new address now and then.
 
 **"This isn't the engine you paired with: it showed a different fingerprint. Nothing was
@@ -207,9 +208,9 @@ digits"**: type the eight digits shown by `cb2026 --pair`.
 
 If the engine computer has a firewall, let **TCP port 4026** through for connections and
 **UDP port 4026** for the search. If you started the engine on another port, use that port
-instead. On Windows, check that the network isn't set to **Public** (Settings → Network &
-internet → the network → Network profile type): the firewall blocks the engine there even when
-you typed the address.
+instead. On Windows, check which type your network is under (Settings → Network & internet → your
+network → Network profile type) and that the rule covers it: the firewall blocks the engine
+otherwise, even when you typed the address.
 
 ### Still stuck?
 
