@@ -194,7 +194,7 @@ one you aren't using shows.
   Medieval pewter figures on the maple and ebony board. Besides the six sets' pieces there
   are **Jade + black** and **Carrara + Nero**, the Classic pieces' shapes in stone, **1852
   Staunton**, the heavier Staunton of the first sets, with its carved knight, in boxwood and
-  ebony, **Carved discs** and **Minimalist metal**. Choosing a **Chess set** sets the pieces
+  ebony, **Carved discs**, **Minimalist metal** and three metal sets. Choosing a **Chess set** sets the pieces
   and the board; when they come from different sets, **Chess set** says **Custom**.
 
   **Carved discs** are flat cream discs, as Chinese chess is played with: every piece is the
@@ -216,6 +216,16 @@ one you aren't using shows.
   them is **Frosted + smoked glass**, under **Board**.
 
   ![The Minimalist metal pieces on the Classic board](images/minimalist-metal.png)
+
+  The three metal sets are the Classic pieces' shapes turned in metal: **Brushed steel +
+  gun metal**, **Chrome + black ruthenium** and **Brass + black nickel**. Each dark side is
+  the dark metal of one of the metal sheet boards under **Board**, so each set has a board to
+  match: the **Gun metal sheet**, the **Black ruthenium sheet** and the **Black nickel
+  sheet**. They look handled: fine scratches, a few small dents, and edges worn through the
+  dark finish to the brass, silver or nickel under it. The brushed steel is brushed round
+  each piece, as on a lathe, so its highlight spreads round it instead of shining in one spot.
+
+  ![The Brass + black nickel pieces on the Black nickel sheet](images/metal-sets.png)
 
 The Sketch view draws the pieces in ink, and the Floating board hangs them from the board, so both
 have this section. The Sketch view has **Pieces** but no **Chess set**: it uses only a set's
