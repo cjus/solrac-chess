@@ -77,6 +77,15 @@ Reasoning models (Qwen 3, DeepSeek R1, gpt-oss and others) think before they ans
 shows and reads only the answer: their thinking never appears in the chat. A model that runs
 out of room while thinking gives no answer; ask again, or load a model with a larger context.
 
+With your own provider, a reply appears word by word as the model writes it (by the Rail, and
+in History if it is open), and the Rail says which tool Solrac is using while it waits. Solrac
+Coach shows a reply when it is finished. In both, the reply is read aloud once it is complete.
+Ollama sends a model's thinking apart from its reply, so its replies appear word by word. With
+LM Studio or another OpenAI-compatible server, a reply appears word by word only if the server
+sends the model's thinking apart, or from where the thinking ends if the model marks it. Any
+other model's reply there, a model that doesn't think included, appears when it is finished, so
+a model's thinking is never shown, even for a moment.
+
 ## What is sent, and your consent
 
 Before your first message to a provider, Solrac tells you where the chat goes and asks you to
