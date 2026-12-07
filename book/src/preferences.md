@@ -461,8 +461,9 @@ left off.
 Solrac's own sounds follow your computer's choice of speakers: plug in headphones or switch to
 AirPods, and the moves, the clock and the music carry on there within a couple of seconds. The
 music and the room's and outside's sounds start again from their beginning, and a sound that
-was just playing is dropped. The program that reads replies aloud is separate and chooses its
-own output, so this doesn't cover it.
+was just playing is dropped: a sentence being read aloud is cut off at the switch, and the next
+one comes out of the new speakers. The microphone is separate, and this
+doesn't cover it.
 
 ## Interface {#interface}
 
