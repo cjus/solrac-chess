@@ -102,11 +102,11 @@ can change your answer under **Settings → AI**.
 - **Talk**: hold Space or the Talk button, for up to 30 seconds. The notice above the Rail
   counts the seconds ("Listening: let go to send"). What you say is turned into text **on your
   Mac**, never sent and never saved. Until the voice has downloaded (once), Talk is greyed out,
-  and its tooltip says why; if the voice couldn't load, Talk waits until you choose **Try again** in the notice above the Rail, or Solrac starts again.
+  and its tooltip says why; if the voice couldn't load, Talk waits until Solrac starts again.
 - **While the voice downloads** (once), the notice above the Rail says so, with how far it
   has got ("The voice is downloading (42%). Replies will be read aloud when it is ready."), and
   replies and Solrac's moves are only captioned, not read: no error appears after each move. If
-  the voice couldn't load, the notice says so once, with **Try again**. That starts the voice
+  the voice couldn't load, the notice says so once, with **Try again** (if you miss it, Solrac tries again when it starts). That starts the voice
   again, and the coach starts a new conversation (the old one stays on screen); Hands-free goes
   off until you turn it on.
 - **If Solrac can't hear the microphone**, Talk says so, and where to allow it (on a Mac:
