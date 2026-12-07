@@ -123,7 +123,8 @@ Each paired engine has two buttons:
 
 If a paired engine is switched off or unreachable when a game starts, the panel says why
 (unreachable, a different certificate, refused or busy) and offers to start it again. The game
-waits, and picks up where it was once the engine answers. Connecting can take up to ten seconds.
+waits, and picks up where it was once the engine answers. Connecting can take up to ten seconds. If Solrac's connection to other computers stops
+unexpectedly, the page says so; close Settings and open the page again to start it again.
 
 ## What is sent, and how it is protected
 
