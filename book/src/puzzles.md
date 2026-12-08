@@ -48,6 +48,11 @@ it, or by an edge to make it larger: a taller picker shows more of the theme lis
 
 - **Today's puzzle** is a puzzle of the day from the Solrac collection, the same for everyone on
   a date.
+- **Missed puzzles** says how many puzzles you got wrong (a wrong move made, or the solution
+  shown). **Retry** plays one again, and **Next** goes to the next missed one. A puzzle you solve
+  with no wrong move leaves the list, and one you miss again stays. Puzzles missed before this
+  version of Solrac kept them can't be replayed, and the button says so when those are all you
+  have.
 - **Practise** groups the themes: motifs (forks, pins, sacrifices…), checkmates (mate in 2,
   back rank mate…), endgames, the phase of the game, openings (by family: Sicilian Defense,
   Italian Game…), or any theme. Each theme shows how many
