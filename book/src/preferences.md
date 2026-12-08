@@ -4,8 +4,8 @@ Open Settings with ⌘, (Ctrl+, on Windows and Linux) or **Solrac → Settings..
 iPad, choose **Settings…** in the menus on the left. Changes take hold at once and are
 remembered.
 
-Settings has a list of pages down its left side: Game, Scene, Interface, Avatar, AI, Account,
-Licence (Purchases in the App Store versions) and Network. Click or tap one to show it. A **?**
+Settings has a list of pages down its left side: Game, Scene, Interface, Avatar, AI, Add-ons,
+Account, Licence (Purchases in the App Store versions) and Network. Click or tap one to show it. A **?**
 at the top of each page opens the part of this page about it; on Scene, scrolled down, about the
 section at the top.
 
@@ -477,8 +477,9 @@ The picture is the board from above, with you at the bottom:
 The room's sound and the outside's play together, with the music: a fireplace on your left and
 rain outside, say. Each sound plays for as long as it is chosen, looping without a break. A sound
 that isn't on your computer yet shows its size in the list, and downloads the first time you
-choose it (about 5 to 13 MB), with its progress under the list and **Cancel**. The sound before
-it keeps playing until it is ready. If the download fails, a line says why, with **Try again**,
+choose it (about 2 to 13 MB), with its progress under the list and **Cancel**. It joins the
+queue of **Settings → Add-ons**, where you can also download, cancel and remove sounds. The
+sound before it keeps playing until it is ready. If the download fails, a line says why, with **Try again**,
 which picks up where it stopped. After that it plays without downloading again.
 
 **Where each sound plays**: **Around** (to start) fills its ring, as recorded, all around you.
@@ -637,6 +638,12 @@ only when you try a fourth one. In the Mac App Store version this page is called
 and has **Buy tokens** and **Restore Purchases** instead, and no Download. On an iPad it is
 **Purchases** too, and will show your App Store purchase and your chat tokens. See
 [Getting started](getting-started.md).
+
+## Add-ons {#add-ons}
+
+What Solrac can download and has downloaded: the room and outside sounds today, and the sets,
+boards, tables, floors, clocks and avatars that are in the app. **Download** asks first, one
+download runs at a time, and **Remove** frees the room. See [Add-ons](add-ons.md).
 
 ## Network {#network}
 
