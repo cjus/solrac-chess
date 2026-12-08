@@ -19,7 +19,8 @@ says why, and what you can do:
   still has everything. **Download the current Solrac** to carry on.
 - **It is damaged.** Solrac offers its newest backup, with its date and what it holds:
   **Restore** it, or **Choose another backup…** from the list. With no backup, **Start with an
-  empty database**.
+  empty database**. If the list of backups can't be read, Solrac says so, and **Try again**
+  looks for them again.
 - **The file isn't Solrac's.** **Show in Finder** to look at it, or **Start with an empty
   database**.
 - **Solrac can't save to its folder** (the disk is full, it is read-only, or its permissions
