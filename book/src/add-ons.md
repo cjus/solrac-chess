@@ -21,8 +21,8 @@ without its pieces, a table whole, a clock alone, a floor from above, a sound as
 where it stands, and its button. An item that is also sold in a pack, such as **Megapack I**,
 carries the pack's name on its picture, and its page says so.
 
-Click a card's picture or name to open its page: the picture large, the size, where it
-stands, why a download failed, and its buttons. **Download** asks there. **Close**, a click on
+Click a card's picture or name to open its page: the picture as large as the window allows,
+the size, where it stands, why a download failed, and its buttons. **Download** asks there. **Close**, a click on
 the picture or Esc puts it away.
 
 - **In the app**: nothing to download and nothing to remove.
