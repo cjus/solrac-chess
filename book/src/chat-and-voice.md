@@ -101,7 +101,7 @@ can change your answer under **Settings → AI**.
 
 - **Talk**: hold Space or the Talk button, for up to 30 seconds. The notice above the Rail
   counts the seconds ("Listening: let go to send"). What you say is turned into text **on your
-  Mac**, never sent and never saved. Until the voice has downloaded (once), Talk is greyed out,
+  Mac**, never sent and never saved (not even in Solrac's log, which notes only how long you spoke). Until the voice has downloaded (once), Talk is greyed out,
   and its tooltip says why; if the voice couldn't load, Talk waits until Solrac starts again.
 - **Hands-free** keeps the microphone open without a wake word. It waits for you to pause,
   ignores Solrac's own speech, lets you speak over it, and hears an unclear move twice and

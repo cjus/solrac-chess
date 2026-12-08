@@ -165,3 +165,23 @@ them.
   bottom.
 - **Help → Feedback…** sends a note to PNXStudios. You need to be signed in.
 - **Help → Solrac Documentation** opens the engine's book (cb2026), not this guide.
+
+## When something goes wrong
+
+Solrac keeps a **log**: a plain text file of what it did and what went wrong, for when
+something misbehaves or Solrac stops. **Help → Show Log** opens its folder (on a computer; an
+iPad has no menu for it). It is `solrac.log`, with up to four older
+files beside it (`solrac.1.log` to `solrac.4.log`), about 5 MB at most; the oldest is deleted
+as new ones start. The folder is `logs` in Solrac's data folder, beside your games and
+settings.
+
+- **The log stays on your computer.** Solrac never sends it anywhere. If you write to us about a
+  problem, you may attach it, and you can read it first: it is text. It never holds your
+  licence key, your account's sign-in, an AI provider's key, what you typed into the chat, or
+  what you said to the microphone (Hands-free notes only how long you spoke and how many words
+  it heard).
+- **If Solrac stopped by itself**, the next start says "Solrac closed unexpectedly last
+  time", with **Show log**. The reason, where it happened and a trace are in the log.
+- **If Solrac can't open at all**, for example because the computer's graphics can't be used,
+  a message says so, and says where the log is. Updating the graphics drivers fixes most of
+  these.
