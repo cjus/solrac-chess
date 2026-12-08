@@ -17,10 +17,9 @@ for each kind, one row of cards with **See all** at its end; the other tabs show
 theirs (on **Sounds**, the room's and the outside's under their own headings).
 
 Every add-on is a card: its picture, the item alone on white (a set's pieces close up, a board
-without its pieces, a table whole, a clock alone, a floor from above), its name, its size or
+without its pieces, a table whole, a clock alone, a floor from above, a sound as the thing you hear), its name, its size or
 where it stands, and its button. An item that is also sold in a pack, such as **Megapack I**,
-carries the pack's name on its picture, and its page says so. Sounds show their name on a coloured card until their
-pictures are made.
+carries the pack's name on its picture, and its page says so.
 
 Click a card's picture or name to open its page: the picture large, the size, where it
 stands, why a download failed, and its buttons. **Download** asks there. **Close**, a click on
