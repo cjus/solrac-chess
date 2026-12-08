@@ -14,8 +14,12 @@ how much your disk has left (**Free**).
 The tabs (**All**, **Sets**, **Boards**, **Tables**, **Floors**, **Clocks**, **Avatars** and
 **Sounds**) show one kind each, and **All** and **Sounds** group their rows under a heading for
 each kind (the room's sounds and the outside's are separate groups). Every row is one add-on,
-with its size and where it stands. Anything you can see has a small picture beside it: click
-the picture to see it larger (**Close**, a click on it or Esc puts it away). Sounds have none.
+with its size and where it stands. Anything you can see has a small picture beside it, the
+item alone on white: a set's pieces close up, a board without its pieces, a table whole, a
+clock alone, a floor from above. Click the picture to see it larger, with the item's size,
+where it stands and its buttons under it, so you can **Download** (or **Cancel**, or
+**Remove**) it right there. **Close**, a click on the picture or Esc puts it away. Sounds have
+no picture yet.
 
 - **In the app**: nothing to download and nothing to remove.
 - **Not downloaded**: with **Download**.
