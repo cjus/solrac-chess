@@ -18,7 +18,8 @@ theirs (on **Sounds**, the room's and the outside's under their own headings).
 
 Every add-on is a card: its picture, the item alone on white (a set's pieces close up, a board
 without its pieces, a table whole, a clock alone, a floor from above), its name, its size or
-where it stands, and its button. Sounds show their name on a coloured card until their
+where it stands, and its button. An item that is also sold in a pack, such as **Megapack I**,
+carries the pack's name on its picture, and its page says so. Sounds show their name on a coloured card until their
 pictures are made.
 
 Click a card's picture or name to open its page: the picture large, the size, where it
