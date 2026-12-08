@@ -22,8 +22,11 @@ where it stands, and its button. An item that is also sold in a pack, such as **
 carries the pack's name on its picture, and its page says so.
 
 Click a card's picture or name to open its page: the picture as large as the window allows,
-the size, where it stands, why a download failed, and its buttons. **Download** asks there. **Close**, a click on
-the picture or Esc puts it away.
+the size, where it stands, why a download failed, and its buttons, with **Close** at the right
+end. **Download** asks there. **‹** and **›** (or the left and right arrow keys) go to the item
+before and after it of the same kind, and the page says which it is, such as "3 of 14". Drag
+the page by its title to move it out of the way. **Close**, a click on the picture or Esc puts
+it away.
 
 - **In the app**: nothing to download and nothing to remove.
 - A size, like **26 MB**: not downloaded yet, with **Download**.
