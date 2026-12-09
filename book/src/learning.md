@@ -21,10 +21,29 @@ there).
 Under the move list, an **evaluation graph** shows a bar for each move, with marked moves as
 dots; click one to see the move. It appears once the game has evaluations.
 
+### The review's summary
+
+![A reviewed game's graph, with each side's counts, accuracy and key moments under it](images/review-summary.png)
+
+Under the graph of a reviewed game, a **summary** says how each side played:
+
+- **Counts** of inaccuracies (`?!`), mistakes (`?`) and blunders (`??`), each side's own.
+  Only the review's verdicts are counted, not symbols you or the PGN gave.
+- **Accuracy**, from 0 to 100%: how much of its winning chances a side kept, move by move.
+  It is worked out the way Lichess works out its accuracy. A slip in a sharp position costs
+  more than one in a quiet or long-decided one, and a few bad moves pull it down hard.
+- **Key moments**: the move that decided the game, chances that were missed (a mistake
+  answered by another), and the largest swings. Click one to see the position after it.
+
+The summary is saved with the game, so a reviewed game opened later from the Games window
+or a PGN file shows it again. Evaluations that came with a PGN from elsewhere have a graph
+but no summary, since Solrac didn't judge their moves.
+
 ## After a game
 
-When a game ends, a **Game over** notice offers **Play again**, **Analyse**, **Review** and
-**Close**. **Review** analyses the game first, then reviews it. On an iPad, **Analyse** is
+When a game ends, a **Game over** notice offers **Play again**, **Analyse**, **Review this
+game** and **Close**. **Review this game** analyses the game first, then reviews it, and its
+summary appears under the graph when the review is done. On an iPad, **Analyse** is
 **Replay**: it steps through the game and edits nothing. Review there uses the game's own
 Solrac once it isn't playing, and the button is greyed with the reason while it is.
 
