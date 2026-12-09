@@ -33,9 +33,25 @@ Under the graph of a reviewed game, a **summary** says how each side played:
   It is worked out the way Lichess works out its accuracy. A slip in a sharp position costs
   more than one in a quiet or long-decided one, and a few bad moves pull it down hard.
 - **Key moments**: the move that decided the game, chances that were missed (a mistake
-  answered by another), and the largest swings. Click one to see the position after it.
+  answered by another), the largest swings, and the only moves (a reply that alone kept the
+  game in hand). Click one to see the position after it. Solrac looks at each moment again,
+  more deeply, before it calls it one, and leaves out a moment that doesn't hold up.
 
-The summary is saved with the game, so a reviewed game opened later from the Games window
+### The game's story
+
+![A reviewed game's story under its summary, with the chapters marked on the graph](images/game-story.png)
+
+Under the summary, **the story** tells the game in a few plain sentences, with no notation:
+who had which side, the shape of the whole game (decided early, a comeback, a see-saw), the
+chapters it fell into, the key moments, the themes that lasted (a pin, an open file by a
+king, a weak pawn), the pieces that never moved, the clock when the game has one, and how it
+ended. A game you played here is told to you. Click a sentence about a move to see the
+position after it.
+
+The chapters are marked on the evaluation graph by faint lines. Point at the graph to see
+which chapter a move is in.
+
+The summary and the story are saved with the game, so a reviewed game opened later from the Games window
 or a PGN file shows it again. Evaluations that came with a PGN from elsewhere have a graph
 but no summary, since Solrac didn't judge their moves.
 
@@ -43,7 +59,8 @@ but no summary, since Solrac didn't judge their moves.
 
 When a game ends, a **Game over** notice offers **Play again**, **Analyse**, **Review this
 game** and **Close**. **Review this game** analyses the game first, then reviews it, and its
-summary appears under the graph when the review is done. On an iPad, **Analyse** is
+summary and story appear under the graph when the review is done. The progress bar says
+when Solrac is taking a closer look at the key moments. On an iPad, **Analyse** is
 **Replay**: it steps through the game and edits nothing. Review there uses the game's own
 Solrac once it isn't playing, and the button is greyed with the reason while it is.
 
