@@ -36,7 +36,7 @@ The panel's last row of buttons has the files', after take back, in this order:
 
 1. **Save the game (PGN)** writes it to the **Solrac** folder in your Documents folder, in a file
    named for the date, the time and the players, such as
-   `2026-10-22 15.04 Player vs cb2026 0.1.0.pgn` (the engine's name and version). There is no
+   `2026-10-22 15.04 Player vs Solrac 1.0.3.pgn` (Solrac's name and its engine's version). There is no
    dialog. A second game saved in the same minute with the same players gets "(2)" after its
    name. A line under the row says where it went ("Saved as ~/Documents/Solrac/...") or why it
    couldn't be saved.
