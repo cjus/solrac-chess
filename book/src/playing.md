@@ -10,7 +10,7 @@ squares or onto its rook.
 
 On an iPad, tap instead of click, and drag with a finger. With a keyboard's trackpad or a mouse,
 the iPad works as a computer does: click, drag, and scroll with two fingers. Touch and hold an
-empty square or the table, not a piece, until the ring round your finger fills, to hide the
+empty square or the space round the board, not a piece, until the ring round your finger fills, to hide the
 whole interface or bring it back, as **Tab** does.
 
 The board marks what matters. The square you picked is lit, a dot shows each quiet move the

@@ -121,8 +121,8 @@ still shows both times, small, and the Opening its code and name on one line. So
 remembers which are open; at first only the Clock is. With them all open, drag the inspector
 to scroll it; the step buttons stay along its bottom.
 
-To see only the board, touch and hold an empty square, or the table round the board, until
-the ring round your finger fills: the menus, the inspector and the chat slide away together.
+To see only the board, touch and hold an empty square, or anywhere round the board, until the
+ring round your finger fills: the menus, the inspector and the chat slide away together.
 Touch and hold again to bring them back. A finger on a piece, or with a piece picked up, moves
 pieces as always and never hides anything. The handle at the middle of each side still shows
 or hides that side alone, and with a keyboard, **Tab** does what the long press does.
