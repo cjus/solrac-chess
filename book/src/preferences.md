@@ -48,9 +48,8 @@ shrinks the window to fit, keeping its shape, and remembers that size instead.
 Who you are, for Solrac. Both are optional, are kept on this computer, and stay when you
 reset all settings.
 
-- **Name**: the name on the games you play in Solrac, in place of "Player". It is kept when
-  you press Return or click elsewhere. Clear it to go back to "Player". Games saved before
-  keep the name they had.
+- **Name**: the name on the games you play in Solrac, in place of "Player". Clear it to go
+  back to "Player". Games saved before keep the name they had.
 - **I have a rating**: switch it on and set your rating if you have one. Solrac's coach
   then shows you the tempting moves that matter at your strength, in every game. Without
   one, it takes the level you play against as your strength, and with no level (a game
