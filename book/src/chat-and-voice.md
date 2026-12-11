@@ -48,7 +48,11 @@ kept. The chat can also have a window of its own (see below).
   from text, step through a game, and play on from a position.
 - When it describes a line, it **plays it out on the board** with arrows and rings, timed to
   its voice, then restores your game. A banner with **Stop** shows while it does. Press Esc,
-  click **Stop**, click the board, hold Talk, type a message, or change the game, and it stops.
+  click **Stop**, click the board, hold Talk, type a message, step in the move list, or change
+  the game, and it stops.
+- While you look back at an earlier move in the move list, it talks about the position on the
+  board, and its lines play from there. Afterwards the board stays on the move you were
+  looking at.
 - During a game it gives ideas, not moves, and nothing on your turn from the engine.
 - During a chess puzzle it gives the puzzle's own hint when you ask (the piece to move, as
   **Hint** does), and never the solution: it shows no lines and doesn't analyse the puzzle.
