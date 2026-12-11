@@ -4,8 +4,8 @@ Open Settings with ⌘, (Ctrl+, on Windows and Linux) or **Solrac → Settings..
 iPad, choose **Settings…** in the menus on the left. Changes take hold at once and are
 remembered.
 
-Settings has a list of pages down its left side: Game, Scene, Interface, Avatar, AI, Add-ons,
-Account, Licence (Purchases in the App Store versions) and Network. Click or tap one to show it. A **?**
+Settings has a list of pages down its left side: Profile, Game, Scene, Interface, Avatar, AI,
+Add-ons, Account, Licence (Purchases in the App Store versions) and Network. Click or tap one to show it. A **?**
 at the top of each page opens the part of this page about it; on Scene, scrolled down, about the
 section at the top.
 
@@ -40,6 +40,24 @@ it.
 
 Solrac also remembers the size of its window. If the screen is too small for it, Solrac
 shrinks the window to fit, keeping its shape, and remembers that size instead.
+
+## Profile {#profile}
+
+![Settings, the Profile page](images/preferences-profile.png)
+
+Who you are, for Solrac. Both are optional, are kept on this computer, and stay when you
+reset all settings.
+
+- **Name**: the name on the games you play in Solrac, in place of "Player". It is kept when
+  you press Return or click elsewhere. Clear it to go back to "Player". Games saved before
+  keep the name they had.
+- **I have a rating**: switch it on and set your rating if you have one. Solrac's coach
+  then shows you the tempting moves that matter at your strength, in every game. Without
+  one, it takes the level you play against as your strength, and with no level (a game
+  between two people, a loaded game, or Solrac at full strength) it assumes a club
+  player's, and says so. Solrac's levels use Lichess's rapid ratings: a Chess.com or FIDE
+  rating is usually lower than the same player's Lichess rating, so you may want to add a
+  little.
 
 ## Game {#game}
 
