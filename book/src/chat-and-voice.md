@@ -49,6 +49,9 @@ kept. The chat can also have a window of its own (see below).
 - When it describes a line, it **plays it out on the board** with arrows and rings, timed to
   its voice, then restores your game. A banner with **Stop** shows while it does. Press Esc,
   click **Stop**, click the board, hold Talk, type a message, or change the game, and it stops.
+- To make a point without moves ("the knight eyes d5", "f7 is weak"), it **puts still arrows
+  and rings on the board**, green, red, yellow or blue, on the position the board shows. They
+  stay until the next move, your next message, a step in the move list, or Esc.
 - During a game it gives ideas, not moves, and nothing on your turn from the engine.
 - During a chess puzzle it gives the puzzle's own hint when you ask (the piece to move, as
   **Hint** does), and never the solution: it shows no lines and doesn't analyse the puzzle.
