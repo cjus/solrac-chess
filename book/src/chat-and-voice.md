@@ -43,12 +43,24 @@ kept. The chat can also have a window of its own (see below).
   player's when there is none). If a reply still names a move the analysis didn't give, a
   note under it says so.
 - It can turn, tilt, zoom and fit the camera or face a side, and change the clock, strength,
-  think time, lights, environment, sound and voice, labels and the panel.
+  think time, lights, environment, sound and voice, and the labels.
+- It can **open, close, detach and attach the windows** over the board: Engine Thinking, the
+  Opening Explorer, Game Search, the Games Library, Help (at a topic), Settings (at a page),
+  New Game's form, Chess Puzzles, About, Feedback, the chat's own window and Engine Mind. Say
+  "show me what the engine is thinking", "open Settings at Scene", "close that" or "close all
+  the windows": it knows which windows are open, so "that" is the one you were looking at.
+- It can **hide and show the whole interface** (the panel, the menu bar and the chat), as Tab
+  does: "hide everything, I just want the board". With Hands-free on you can ask for it back;
+  otherwise press Tab or Esc.
 - It can take back, offer or answer a draw, copy the position or the game, save or load a game
   from text, step through a game, and play on from a position.
 - When it describes a line, it **plays it out on the board** with arrows and rings, timed to
   its voice, then restores your game. A banner with **Stop** shows while it does. Press Esc,
-  click **Stop**, click the board, hold Talk, type a message, or change the game, and it stops.
+  click **Stop**, click the board, hold Talk, type a message, step in the move list, or change
+  the game, and it stops.
+- While you look back at an earlier move in the move list, it talks about the position on the
+  board, and its lines play from there. Afterwards the board stays on the move you were
+  looking at.
 - To make a point without moves ("the knight eyes d5", "f7 is weak"), it **puts still arrows
   and rings on the board**, green, red, yellow or blue, on the position the board shows. They
   stay until the next move, your next message, a step in the move list, or Esc.
