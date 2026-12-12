@@ -370,9 +370,15 @@ With **Room paint**, the room is a wall of your own colour, and more controls ap
 Under **Board**, **Shine** (0 to 100 %, 10 % to start) is the sun's and the room's highlights
 in the board's lacquer, and **Reflection** (0 to 200 %, 50 % to start) is how much the board
 mirrors the pieces, where 100 % is what real lacquer reflects. Under **Pieces**, **Clearcoat**
-(0 to 100 %, 100 % to start) is the glossy shine on the pieces. **Reset**, beside **Adjust on
+(0 to 100 %, 100 % to start) is the glossy shine on the pieces, and **Reflect the board** (off
+to start) lights the pieces by the board as well as the room: metal pieces reflect the board's
+colour, and wooden ones pick up its warmth. **Strength** (25 to 250 %, 100 % to start) is how
+strongly: 100 % is the board's true light. Both show on the 3D board, and are greyed at Low
+quality, which leaves them out (Interface → Graphics). **Reset**, beside **Adjust on
 the board…** under the sliders, puts the light back as it starts. You can also ask Solrac in
 the chat to change the lights.
+
+![Metal pieces without and with Reflect the board](images/reflect-board.png)
 
 **Adjust on the board…** puts Settings away and shows the five sliders in a small panel over
 the board, so you can judge the light on the board itself: at the board's left on a computer
