@@ -61,6 +61,9 @@ kept. The chat can also have a window of its own (see below).
 - While you look back at an earlier move in the move list, it talks about the position on the
   board, and its lines play from there. Afterwards the board stays on the move you were
   looking at.
+- To make a point without moves ("the knight eyes d5", "f7 is weak"), it **puts still arrows
+  and rings on the board**, green, red, yellow or blue, on the position the board shows. They
+  stay until the next move, your next message, a step in the move list, or Esc.
 - During a game it gives ideas, not moves, and nothing on your turn from the engine.
 - During a chess puzzle it gives the puzzle's own hint when you ask (the piece to move, as
   **Hint** does), and never the solution: it shows no lines and doesn't analyse the puzzle.
