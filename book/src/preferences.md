@@ -372,8 +372,9 @@ in the board's lacquer, and **Reflection** (0 to 200 %, 50 % to start) is how mu
 mirrors the pieces, where 100 % is what real lacquer reflects. Under **Pieces**, **Clearcoat**
 (0 to 100 %, 100 % to start) is the glossy shine on the pieces, and **Reflect the board** (off
 to start) lights the pieces by the board as well as the room: metal pieces reflect the board's
-colour, and wooden ones pick up its warmth. It shows on the 3D board, and is greyed at Low
-quality, which leaves it out (Interface → Graphics). **Reset**, beside **Adjust on
+colour, and wooden ones pick up its warmth. **Strength** (25 to 250 %, 100 % to start) is how
+strongly: 100 % is the board's true light. Both show on the 3D board, and are greyed at Low
+quality, which leaves them out (Interface → Graphics). **Reset**, beside **Adjust on
 the board…** under the sliders, puts the light back as it starts. You can also ask Solrac in
 the chat to change the lights.
 
