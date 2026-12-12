@@ -19,7 +19,9 @@ position has no moves, or when the Games window has a newer version of the game 
 there).
 
 Under the move list, an **evaluation graph** shows a bar for each move, with marked moves as
-dots; click one to see the move. It appears once the game has evaluations.
+dots; click one to see the move. It appears once the game has evaluations. Each move in the
+list shows its evaluation beside it too, unless the list is too narrow to fit both, as it can
+be in an iPad's inspector; the graph still shows every move's.
 
 ### The review's summary
 
@@ -75,7 +77,8 @@ for Mac, Windows and Linux, not on the iPad (see [Solrac for iPad](getting-start
 
 ## Replay
 
-Load a game and use Start, Back, Forward and End, or the arrow keys. **Play from here** carries
+Load a game and use Start, Back, Forward and End, or the arrow keys; on an iPad, they are the
+buttons along the bottom of the inspector. **Play from here** carries
 on from any position, including a variation, as any kind of game. It is greyed in a position
 where the game is over: step back first.
 
