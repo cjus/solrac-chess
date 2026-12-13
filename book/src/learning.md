@@ -53,6 +53,16 @@ position after it.
 The chapters are marked on the evaluation graph by faint lines. Point at the graph to see
 which chapter a move is in.
 
+**Tell the story**, under it, has the AI coach retell the story in warmer words, as a coach
+would tell a friend what happened. It keeps to the facts of the plain story and adds none of
+its own: each passage is checked against them, and one that strays is told plainly instead.
+How long it runs follows **Explanation detail**: Short tells the few facts that matter most,
+and only Verbose tells the setting (the themes and the pieces that never moved). The told
+story takes the plain one's place, its passages links to their moves, as the sentences are.
+Like a chat message, it goes to the chat's AI: Solrac Coach, paid with your tokens, or your
+own provider under Settings → AI, and the first time it asks you to agree, as the chat does.
+It is kept until you quit Solrac.
+
 The summary and the story are saved with the game, so a reviewed game opened later from the Games window
 or a PGN file shows it again. Evaluations that came with a PGN from elsewhere have a graph
 but no summary, since Solrac didn't judge their moves.
