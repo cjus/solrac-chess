@@ -162,12 +162,12 @@ few seconds after Solrac starts.
 - **Back up now** makes one at once.
 - **Show in Finder** opens the folder the backups are kept in. On Windows the button says **Show
   in Explorer**, and on Linux **Show folder**.
-- **Restore...** puts the selected backup's games and settings back. It asks again, with
+- **Restore…** puts the selected backup's games and settings back. It asks again, with
   **Restore** or **Keep what I have**. Before it restores, Solrac backs up what you have ("before
   a restore"), so a restore can itself be undone by restoring that one. The game on the board
   stays on the board.
 
-**Restore...** is greyed, with its reason when you hover it, when no backup is selected, while
+**Restore…** is greyed, with its reason when you hover it, when no backup is selected, while
 your settings are still being saved ("Wait for your settings to be saved") and while an import
 runs ("Wait for the import to end").
 
