@@ -119,7 +119,13 @@ Quick actions, the **Clock** and the **Opening** (at the top of the Moves tab) e
 close with a tap on the name, so the move list has room on a smaller iPad. Closed, the Clock
 still shows both times, small, and the Opening its code and name on one line. Solrac
 remembers which are open; at first only the Clock is. With them all open, drag the inspector
-to scroll it; the step buttons stay along its bottom.
+to scroll it; the step buttons stay along its bottom. A small arrow in its lower right corner
+says there is more below.
+
+To make the inspector wider, drag the short bar on its left edge toward the board; drag it back
+to narrow it. The board and the chat bar make room. It never gets narrower than its buttons
+need, nor so wide that the board has to move above it, and it stays as you leave it until
+Solrac quits.
 
 To see only the board, touch and hold an empty square, or anywhere round the board, until the
 ring round your finger fills: the menus, the inspector and the chat slide away together.
