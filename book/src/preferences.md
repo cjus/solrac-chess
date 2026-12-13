@@ -133,6 +133,14 @@ marked edited, then **Save Scene**, **Save as New Scene…**, **Revert Scene** a
 Settings…**, which opens this page. With no scenes yet it has **Save as Scene…**. Scenes are kept
 on this computer with your games, and in its backups.
 
+**A scene or setting that names an add-on you don't have.** A scene saved with a set, board,
+table, floor, clock or sound that isn't on this computer (you removed it, or the scene came
+from another computer) still opens: Solrac shows its own in that item's place, and a line
+under the scenes says how many add-ons the scene uses and how large they are, with
+**Download**. They download through **Settings → Add-ons**, and each takes its place by
+itself when it is ready. The scene isn't marked edited meanwhile, and saving it keeps the
+items it names. Choosing something else in that item's place drops it from the line.
+
 ![Settings, the Scene page with the 2D board](images/preferences-scene-2d.png)
 
 With the 2D board, in the Sketch view or on the Floating board, the page shows only the
@@ -322,11 +330,13 @@ The 3D board's chess clock.
   nothing stands there, and the board, the captured pieces and the camera take back its room;
   the panel's clocks stay. The panel's chess clock button switches it too.
 - **Style**: which chess clock stands beside the board.
-  **Digital** is the usual one. **Edge-lit** is the same clock in dark metal with lines of
-  light, made for the Solrac sets: its lights follow the board's, and turn red when the
-  running side's time is short. **Analog** is a wooden clock with two dials, whose hands,
-  flags and buttons follow the game (see [Playing a game](playing.md)). **Analog, carved oak**
-  is that clock in the oak of the Carved oak board's light squares, a shade lighter.
+  **Analog** is the usual one: a wooden clock with two dials, whose hands, flags and buttons
+  follow the game (see [Playing a game](playing.md)). **Digital** shows the times in figures.
+  **Edge-lit** is the digital clock in dark metal with lines of light, made for the Solrac
+  sets: its lights follow the board's, and turn red when the running side's time is short.
+  **Analog, carved oak** is the analog clock in the oak of the Carved oak board's light
+  squares, a shade lighter; it is a free download in **Settings → Add-ons**, and is listed
+  here once it is on your computer.
   Solrac remembers your choice, and a scene you save keeps it.
 - **Clock shell** (the digital clock): the colour of the clock's shell. Pick it from
   the colour picker, or click a swatch: **Original black** (the usual one), **Cognac** or
@@ -341,8 +351,8 @@ The 3D board's chess clock.
 
 - **Table**: what the board stands on. **None** leaves it on its backdrop; or one of nine
   tables. Seven are wood. Four are each in a wood of their own, with their own edge: **Farmhouse oak** (a thick white-oak top glued from
-  wide boards, square edged), **Mid-century walnut** (one walnut panel, its edge undercut so it
-  looks thin, on splayed legs; the table to start), **Library mahogany** (a moulded ogee edge) and **Café
+  wide boards, square edged; the table to start), **Mid-century walnut** (one walnut panel, its edge undercut so it
+  looks thin, on splayed legs), **Library mahogany** (a moulded ogee edge) and **Café
   ash** (pale ash with a rounded bullnose edge and big rounded corners). The other three are in the oak of
   the **Carved oak** board, one for each of its finishes, so the board can stand on its own
   wood: **Clear oak** (the light squares' oak, with a wide chamfer), **Stained oak** (the box's
@@ -509,12 +519,11 @@ The picture is the board from above, with you at the bottom:
   - **Window**: **Closed** (to start) or **Open**, which lets more of the outside in.
 
 The room's sound and the outside's play together, with the music: a fireplace on your left and
-rain outside, say. Each sound plays for as long as it is chosen, looping without a break. A sound
-that isn't on your computer yet shows its size in the list, and downloads the first time you
-choose it (about 2 to 13 MB), with its progress under the list and **Cancel**. It joins the
-queue of **Settings → Add-ons**, where you can also download, cancel and remove sounds. The
-sound before it keeps playing until it is ready. If the download fails, a line says why, with **Try again**,
-which picks up where it stopped. After that it plays without downloading again.
+rain outside, say. Each sound plays for as long as it is chosen, looping without a break. The
+list shows only the sounds that are on your computer; when there are more, it ends with a line
+saying they are in **Settings → Add-ons**, where you download, cancel and remove them (about 2
+to 13 MB each). The same goes for the sets, boards, tables, floors, clocks and avatars on the
+Scene page: each list offers what is installed, and **Add-ons** lists everything.
 
 **Where each sound plays**: **Around** (to start) fills its ring, as recorded, all around you.
 **Placed** puts it at one place on its ring, shown as a marker. A sound stays on its own ring:
