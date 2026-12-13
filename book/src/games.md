@@ -64,7 +64,9 @@ Click a game to select it, then use the buttons along the top:
    clock's times.
 3. **Save PGN** writes it to the Solrac folder in your Documents folder, as above.
 4. **Copy PGN** puts the whole game on the clipboard, ready to paste into an email, a forum or
-   another chess program.
+   another chess program. A game opened from the Solrac collection carries its source, licence
+   and credit (`Source`, `SourceURL`, `License`, `Attribution`) as tags in the PGN, so the
+   credit its licence asks for travels with the game.
 5. **Copy FEN** puts the position the game ends at on the clipboard, in FEN, the one line most
    chess programs and sites read to set up a position.
 6. **Delete** removes it after asking again: **Delete** or **Keep**. It can't be undone.
