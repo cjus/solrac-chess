@@ -151,12 +151,12 @@ and your keyboard shortcuts all work. It only moves the menu bar's commands:
 It is the iPad's design only: a computer has no on-screen keyboard, and you use the mouse and
 keyboard as before. To go back, choose **Computer** under **Layout**.
 
-## The voice on an iPad
+## The voice's download
 
-On an iPad, the first time you start Solrac it asks whether to download its voice (about
+On a computer or an iPad, the first time you start Solrac it asks whether to download its voice (about
 830 MB, once), which reads replies aloud and hears what you say. It needs about 2 GB of free
 space while it unpacks. Choose **Download** and it shows on the loading screen with the usual
-**Continue** button. Choose **Not now** to type instead: Solrac doesn't ask again, and
+**Continue** button; if the connection drops, **Try again** carries on from where it stopped. Choose **Not now** to type instead: Solrac doesn't ask again, and
 **Settings → Avatar** has **Download** when you want it. See
 [The chat and voice](chat-and-voice.md).
 
