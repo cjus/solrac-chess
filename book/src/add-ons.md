@@ -1,10 +1,19 @@
 # Add-ons
 
-Add-ons are the extra files Solrac can keep on your computer instead of in the app: today the
-**room and outside sounds** of the soundscape. Chess sets, boards, tables, floors, clocks and
-avatars are listed too, so you can see them, but they are in the app for now and need no
-download. Later versions of Solrac move some of them out of the app, so the app is smaller to
-download, and you choose which to fetch.
+Add-ons are the extra files Solrac can keep on your computer instead of in the app, so the app
+is smaller to download and you choose what to fetch. They are free: the **room and outside
+sounds** of the soundscape, four chess sets (**Jade + black**, **Carrara + Nero**, **Solrac
+Lightline** and **Solrac Mech**), two boards (**Maple + ebony** and **Steel + gun metal**),
+three tables (**Mid-century walnut**, **Hull** and **Circuit**), the **Smoked oak** floor and
+the **Analog, carved oak** clock. Everything else on the page is in the app and needs no
+download.
+
+A set, board, table, floor or clock that isn't on your computer isn't offered on the Scene
+page: download it here and it joins that page's lists. A scene that names one you don't have
+still opens, with Solrac's own in its place and a line on the Scene page that offers the
+download (see [Settings](preferences.md)). If you chose one of these in an earlier
+version of Solrac, where it was in the app, Solrac downloads it by itself the first time you
+start this one.
 
 Open **Settings → Add-ons** (see also [Preferences, tab by tab](preferences.md)). At its top it says how much room the downloads take (**Used**) and
 how much your disk has left (**Free**).
