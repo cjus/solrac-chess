@@ -6,7 +6,7 @@ Press **⌘F** (Ctrl+F), or choose **View ▸ Game Search**, to find games in th
 over ten million games, from today's strongest online players to the historical games of the
 great tournaments and matches. Click a game to open it on the board.
 
-Game Search needs Solrac's licence and a connection. Whatever you have searched before is kept on
+Game Search needs Solrac's licence and a connection. A build that doesn't check a licence (a development build, and the Windows program for now) has no Licence page and can't search the collection: it says so, and the collection comes with the licensed Solrac. Whatever you have searched before is kept on
 your computer, so it can be found again without a connection.
 
 ## On the iPad

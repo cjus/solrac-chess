@@ -14,8 +14,15 @@ Solrac for Mac, Windows and Linux, not on the iPad.
   releases don't include the network part yet, so for now you build it yourself:
 
   ```text
+  git clone https://github.com/cjus/chessengine
+  cd chessengine
   cargo build --release -p cb2026 --features net
   ```
+
+  The program is then `target/release/cb2026` in that folder (`target\release\cb2026.exe` on
+  Windows). The cb2026 that comes inside Solrac doesn't have the network part (on a Mac it is
+  `Solrac.app/Contents/Helpers/cb2026`; on Linux it is `cb2026` beside `solrac`): it answers
+  `--serve` with "this build has no network code".
 
   The [cb2026 guide](https://cjus.github.io/chessengine/) explains the network code and how
   to build the engine. Macs with Apple chips are the tested combination; Windows and Intel
@@ -28,11 +35,14 @@ You don't need an account, and nothing here goes through the internet.
 
 ### 1. On the engine computer: start the engine
 
-Open a terminal and run:
+Open a terminal in the folder you built it in (`chessengine`) and run it (on Windows, in
+PowerShell, `.\target\release\cb2026.exe` instead of `./target/release/cb2026`):
 
 ```text
-cb2026 --serve 0.0.0.0:4026 --tls --discover --name "the study"
+./target/release/cb2026 --serve 0.0.0.0:4026 --tls --discover --name "the study"
 ```
+
+The commands below say `cb2026` for that same program.
 
 - `--serve 0.0.0.0:4026` lets other computers on your network connect, on port 4026.
 - `--tls` makes the engine encrypt the connection and accept only computers you approved. On an
