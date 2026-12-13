@@ -145,8 +145,11 @@ open the sliders below; click it again to close them.
 
 A slider sets the **Level** and says what it is worth, such as "≈ 1100 rapid", or "full
 strength" at the top. Where Solrac allows it, switch the row to **Rating** and the slider gives a
-rating from 600 to 2500 instead. Point at the slider to see more. Ratings of this kind are
-engine ratings, not people's, so expect them to feel a little different.
+rating from 600 to 2500 instead. Point at the slider to see more. The ratings are on the
+Lichess rapid scale, a people's scale, so someone of that rating should find Solrac a fair
+match. If the slider names another list instead (CCRL or CEGT), those ratings come from games
+between engines, not people, and someone with the same rating will find Solrac much
+stronger: its hover says so.
 
 Next to it, **per move** sets how long Solrac thinks about each move, from 0.1 to 10 seconds.
 It is greyed in a game with a clock, because the clock decides: "This game's clock sets how long
