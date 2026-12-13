@@ -122,6 +122,20 @@ how many were added. Only one import runs at a time; another says "Not imported:
 under way". Older PGN files that aren't UTF-8 are read too. Comments, symbols and variations in a
 game are kept as they were read, so a game you open to analyse keeps its notes.
 
+A game pasted or dropped that is too long for the library (about 32 KB of text) is kept as its
+main line, without its comments, variations or symbols, and the panel says "This game is too long
+for the library: only its main line was saved". If your changes to an analysed game make it too
+long, the panel says they weren't saved, and a game you play that grows too long says its latest
+moves weren't saved. Save PGN keeps each of them whole. If the library can't save a game, Solrac tries again at once, and after a second refusal the panel
+says so and keeps trying every half minute for as long as the game is on the board. While it can't
+save the game, Solrac keeps its latest moves in a PGN file in the unsaved-games folder of Solrac's
+data folder (on the iPad, "Unsaved games" in Solrac's folder in Files), and removes the file once
+the library has them. So quitting, a puzzle or an older copy replayed from Games loses nothing; if
+the library saves the game just as you quit, you may find a copy of it there. If you move on to
+another game first (New Game, another game opened, a paste), Solrac keeps the file, tells you its
+name and where it is (or that it couldn't be kept), and has buttons to show the folder and to
+dismiss the note: each such note stays until you dismiss it. Save PGN keeps the game too.
+
 If the local database is unavailable (see above), only a single game can be loaded: a file larger than
 1 MB says "Not loaded", and a file of several games loads its first game.
 
@@ -154,7 +168,7 @@ On an iPad there's no Backups window: iPadOS backs up the app's files, and the d
 below still runs.
 
 Solrac backs up your settings and your games once a day, a few seconds after it starts on a day
-you use it, and keeps the last seven. The **Backups** window lists them, newest first, each with
+you use it, and keeps the last seven. If the day's backup can't be made, Solrac tries once more, and if that fails too the panel says why and that your games and settings are fine; on a computer, **Back up now** tries again. If the backups folder can't be used at all, the panel says so (with the folder, on a computer), and Solrac doesn't try again until you start it again. The **Backups** window lists them, newest first, each with
 when it was made ("the day's backup", "made when you asked" or "before a restore"), how many games
 and settings it holds, and how large it is. A window with no backups yet says the first is made a
 few seconds after Solrac starts.
