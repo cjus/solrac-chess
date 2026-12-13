@@ -5,7 +5,7 @@ is smaller to download and you choose what to fetch. They are free: the **room a
 sounds** of the soundscape, four chess sets (**Jade + black**, **Carrara + Nero**, **Solrac
 Lightline** and **Solrac Mech**), two boards (**Maple + ebony** and **Steel + gun metal**),
 three tables (**Mid-century walnut**, **Hull** and **Circuit**), the **Smoked oak** floor and
-the **Analog, carved oak** clock. Everything else on the page is in the app and needs no
+two clocks (**Edge-lit** and **Analog, carved oak**). Everything else on the page is in the app and needs no
 download.
 
 A set, board, table, floor or clock that isn't on your computer isn't offered on the Scene
