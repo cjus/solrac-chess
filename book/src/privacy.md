@@ -8,7 +8,7 @@ four places, and only these (a fifth, if you choose it: your own AI provider, be
 | **Licence** (release builds) | PNXStudios' licence service | Your licence key, this machine's name and a fingerprint of it, the operating system's and Solrac's versions. It answers with a certificate, and may say a newer Solrac exists. |
 | **Account** | PNXStudios' sign-in and the account database | What signing in to solrac-chess.com needs. Accounts and licences are kept apart. |
 | **Chat** | PNXStudios' relay, then OpenRouter and the company whose language model answers | What you type or say (as text), the position and analysis a question needs, and which licence seat or account pays for it. Solrac asks before your first message is sent. |
-| **Downloads** | PNXStudios' download server | The voice models, once, and the page for a new release, which you open yourself. |
+| **Downloads** | PNXStudios' download server | The voice models, once, after you agree to it, and the page for a new release, which you open yourself. |
 
 Also:
 
