@@ -43,8 +43,10 @@ Under the graph of a reviewed game, a **summary** says how each side played:
 
 Under the summary, **the story** tells the game in a few plain sentences, with no notation:
 who had which side, the shape of the whole game (decided early, a comeback, a see-saw), the
-chapters it fell into, the key moments, the themes that lasted (a pin, an open file by a
-king, a weak pawn), the pieces that never moved, the clock when the game has one, and how it
+chapters it fell into, the key moments and why each mattered (a piece it left to be won or
+pinned and when that piece was taken, what the reply did, what it cost, what the better move
+would have done), the themes that lasted (a pin, an open file by a king, a weak pawn), the
+pieces that never moved, the clock when the game has one, and how it
 ended. A game you played here is told to you. Click a sentence about a move to see the
 position after it.
 

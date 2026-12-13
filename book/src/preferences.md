@@ -387,9 +387,15 @@ With **Room paint**, the room is a wall of your own colour, and more controls ap
 Under **Board**, **Shine** (0 to 100 %, 10 % to start) is the sun's and the room's highlights
 in the board's lacquer, and **Reflection** (0 to 200 %, 50 % to start) is how much the board
 mirrors the pieces, where 100 % is what real lacquer reflects. Under **Pieces**, **Clearcoat**
-(0 to 100 %, 100 % to start) is the glossy shine on the pieces. **Reset**, beside **Adjust on
+(0 to 100 %, 100 % to start) is the glossy shine on the pieces, and **Reflect the board** (off
+to start) lights the pieces by the board as well as the room: metal pieces reflect the board's
+colour, and wooden ones pick up its warmth. **Strength** (25 to 250 %, 100 % to start) is how
+strongly: 100 % is the board's true light. Both show on the 3D board, and are greyed at Low
+quality, which leaves them out (Interface → Graphics). **Reset**, beside **Adjust on
 the board…** under the sliders, puts the light back as it starts. You can also ask Solrac in
 the chat to change the lights.
+
+![Metal pieces without and with Reflect the board](images/reflect-board.png)
 
 **Adjust on the board…** puts Settings away and shows the five sliders in a small panel over
 the board, so you can judge the light on the board itself: at the board's left on a computer
@@ -404,11 +410,11 @@ How the camera draws the board: black and white, then the lens and what it does 
 The 3D board uses all of them. The Floating board and the Sketch view are 3D views too, and use
 what fits them; the rest is greyed out, with a line saying why:
 
-- **Floating board**: Exposure, Glow and Vignette. Its illusion needs its own long lens, sharp
-  at every depth, so Lens and Background blur are greyed.
+- **Floating board**: Exposure, Glow, Vignette, Warmth, Contrast and Saturation. Its illusion
+  needs its own long lens, sharp at every depth, so Lens and Background blur are greyed.
 - **Sketch view**: Lens and Vignette. Its ink has no blur or glow and keeps its own tones, so
-  Background blur, Exposure and Glow are greyed, and so is Black and white: the Sketch view
-  keeps its own ink and paper.
+  Background blur, Exposure, Glow, Warmth, Contrast and Saturation are greyed, and so is Black
+  and white: the Sketch view keeps its own ink and paper.
 - **2D board**: Black and white only, with a line saying where the rest are.
 
 **Black and white** draws the board in black and white: the 3D board at either quality, and the
@@ -447,9 +453,20 @@ start).
 
 **Vignette**: the picture's corners darkened, from 0 (to start) to 100 %.
 
+**Warmth**: the picture's colour temperature, from −100 % (cooler, towards blue) to 100 %
+(warmer, towards amber); 0 (to start) leaves the scene as it is lit. A little goes a long way.
+
+**Contrast**: how far apart the picture's darks and lights are, from 90 % to 115 % (100 % to
+start).
+
+**Saturation**: how strong the colours are, from 50 % (muted) to 150 % (rich); 100 % to start.
+
+![The board as it starts, warmer, cooler, with more contrast, richer and muted](images/camera-colour.png)
+
 Background blur and Glow are greyed at Low quality, which leaves them out, with a line saying
-so (Interface → Graphics). **Reset camera** puts the lens, blur, exposure, glow and vignette
-back as they start; it leaves Black and white as it is.
+so (Interface → Graphics); Warmth, Contrast and Saturation work at either quality. **Reset
+camera** puts the lens, blur, exposure, glow, vignette, warmth, contrast and saturation back
+as they start; it leaves Black and white as it is.
 
 ### Audio {#audio}
 
