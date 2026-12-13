@@ -16,7 +16,8 @@ engine and depth it used. A progress bar shows "Reviewing: N of M positions", an
 cancel. Nothing is written unless the review finishes. The same position always gets the same
 review. The button is greyed, with the reason on hover, while a review is under way, when a
 position has no moves, or when the Games window has a newer version of the game (replay it from
-there).
+there). On an iPad, the **Review** button is under the game's title in the inspector's
+**Moves** tab, and when it is greyed the reason is written under it.
 
 Under the move list, an **evaluation graph** shows a bar for each move, with marked moves as
 dots; click one to see the move. It appears once the game has evaluations. Each move in the
