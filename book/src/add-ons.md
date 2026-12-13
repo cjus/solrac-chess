@@ -11,7 +11,7 @@ download.
 A set, board, table, floor or clock that isn't on your computer isn't offered on the Scene
 page: download it here and it joins that page's lists. A scene that names one you don't have
 still opens, with Solrac's own in its place and a line on the Scene page that offers the
-download (see [Settings](preferences.md#scene)). If you chose one of these in an earlier
+download (see [Settings](preferences.md)). If you chose one of these in an earlier
 version of Solrac, where it was in the app, Solrac downloads it by itself the first time you
 start this one.
 
