@@ -79,5 +79,6 @@ your game library.
 
 When you finish, the card says whether it was a clean solve, and offers **Next puzzle** (the
 same theme and difficulty), **Try again** (the same puzzle) or **Back to picker**. The picker keeps how many you solved and how
-many days in a row you solved one. A puzzle solved after a wrong move, or with the solution shown,
+many days in a row you solved one; click or tap that line to see how you do at each theme (puzzles
+solved of puzzles played, each counted once by its latest result). A puzzle solved after a wrong move, or with the solution shown,
 doesn't count as solved.
