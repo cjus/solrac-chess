@@ -100,7 +100,8 @@ Thinking window.
 It shows the evaluation bar, depth, nodes, speed, hash use, tablebase hits, time and the line
 the engine expects. While you play against Solrac it gives no hints on your turn.
 
-On an iPad, the inspector's **Engine** tab shows the evaluation and the expected line.
+On an iPad, the inspector's **Engine** tab shows the evaluation and the expected line, and the
+**Engine drawer** shows it above the Rail (below).
 
 When you step through or analyse a game, Solrac searches the position shown for up to 30
 seconds. **Stop** ends the search at once, and **Think longer** searches on. If Solrac
@@ -108,6 +109,25 @@ stops working, **Restart Solrac** or **Try again** starts it again; the game car
 Click anywhere in Engine Thinking and the arrow keys step through the game as in the move
 list (← and →, Home and End, ↑ and ↓ for variations), so you can watch each position's
 analysis; Esc or a click elsewhere gives the keys back.
+
+### The Engine drawer (iPad and iPhone)
+
+![The Engine drawer above the Rail, with Solrac's best line](images/engine-drawer.png)
+
+On an iPad or an iPhone, the **Engine** button on the Rail (the brain, between the field and
+Send) opens the **Engine drawer**: a row of the Rail above it, with Solrac's best line so far.
+From the left: a dot, amber while Solrac searches; the score from White's side; the line; the
+depth Solrac has reached; and **Stop** or **Think**. Tap the button again to close it.
+
+When you step through or analyse a game, or a game is over, opening the drawer starts Solrac
+on the position shown, and each move you step to starts it there. It searches for up to 30
+seconds; **Stop** ends the search and keeps its line, and **Think** searches on. It uses the
+Solrac that plays your games, so it waits while that one is playing or reviewing a game, and
+says so.
+
+In a game you play, the drawer shows Solrac's own search while it thinks about its move. On
+your turn it shows only the move Solrac played, never the reply it expects from you, and its
+button is greyed: Solrac gives no hints in a game you play.
 
 **In a window of its own** (Mac, Windows and Linux): the icon at the top right of the panel opens
 Engine Thinking in a window you can drag to another monitor, move, resize or make full
