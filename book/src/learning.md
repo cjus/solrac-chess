@@ -50,8 +50,8 @@ chapters it fell into, the key moments and why each mattered (a piece it left to
 pinned and when that piece was taken, what the reply did, what it cost, what the better move
 would have done), the themes that lasted (a pin, an open file by a king, a weak pawn), the
 pieces that never moved, the clock when the game has one, and how it
-ended. A game you played here is told to you. Click a sentence about a move to see the
-position after it.
+ended. A game you played here is told to you. The moves it names are links: click "move 17"
+or "Black's move 8" to see the position after that move.
 
 The chapters are marked on the evaluation graph by faint lines. Point at the graph to see
 which chapter a move is in.
@@ -61,7 +61,7 @@ would tell a friend what happened. It keeps to the facts of the plain story and 
 its own: each passage is checked against them, and one that strays is told plainly instead.
 How long it runs follows **Explanation detail**: Short tells the few facts that matter most,
 and only Verbose tells the setting (the themes and the pieces that never moved). The told
-story takes the plain one's place, its passages links to their moves, as the sentences are.
+story takes the plain one's place, the moves it names links, as the plain story's are.
 Like a chat message, it goes to the chat's AI: Solrac Coach, paid with your tokens, or your
 own provider under Settings → AI, and the first time it asks you to agree, as the chat does.
 It is kept until you quit Solrac.
