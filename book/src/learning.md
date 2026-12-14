@@ -64,7 +64,13 @@ and only Verbose tells the setting (the themes and the pieces that never moved).
 story takes the plain one's place, the moves it names links, as the plain story's are.
 Like a chat message, it goes to the chat's AI: Solrac Coach, paid with your tokens, or your
 own provider under Settings → AI, and the first time it asks you to agree, as the chat does.
-It is kept until you quit Solrac.
+It is kept with the game: open the game again, even after Solrac restarts, and the told story
+is there without asking again and spending more tokens. If the game or its review has changed
+since, the told story no longer fits, so the plain story is shown again with a note, and
+**Tell the story** tells it anew. **Game ▸ Copy PGN with story** copies the game's PGN with the
+story you are looking at written into it, each passage a comment on the move it is about, after
+that move's own comment. The story is never in the game's PGN otherwise, so it doesn't mix with your
+own comments.
 
 The summary and the story are saved with the game, so a reviewed game opened later from the Games window
 or a PGN file shows it again. Evaluations that came with a PGN from elsewhere have a graph
