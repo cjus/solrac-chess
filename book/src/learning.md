@@ -42,26 +42,39 @@ Under the graph of a reviewed game, a **summary** says how each side played:
 
 ### The game's story
 
-![A reviewed game's story under its summary, with the chapters marked on the graph](images/game-story.png)
+![A reviewed game's story in its own window, written up with diagrams](images/story-window.png)
 
-Under the summary, **the story** tells the game in a few plain sentences, with no notation:
-who had which side, the shape of the whole game (decided early, a comeback, a see-saw), the
-chapters it fell into, the key moments and why each mattered (a piece it left to be won or
-pinned and when that piece was taken, what the reply did, what it cost, what the better move
-would have done), the themes that lasted (a pin, an open file by a king, a weak pawn), the
-pieces that never moved, the clock when the game has one, and how it
-ended. A game you played here is told to you. The moves it names are links: click "move 17"
-or "Black's move 8" to see the position after that move.
+Under the summary, **Show story** opens **the story** of the game in a window of its own, written up as a chess book or a newspaper's chess column writes up a
+game: the players, the event, the year and the result, then the story as running text with
+no notation: who had which side, the shape of the whole game (decided early, a comeback, a
+see-saw), the chapters it fell into, the key moments and why each mattered (a piece it left to
+be won or pinned and when that piece was taken, what the reply did, what it cost, what the
+better move would have done), the themes that lasted (a pin, an open file by a king, a weak
+pawn), the pieces that never moved, the clock when the game has one, and how it ended. A game
+you played here is told to you.
+
+Under the passage about each key moment, and under the last one, a **diagram** shows the
+position after that move, with the move lit and the move and who is to move written under it,
+as in a book. The diagrams are pictures: read on, and the board stays where it is. The moves
+the story names are links: click "move 17" or "Black's move 8" to see the position after that
+move on the board.
+
+The story's window can be moved by its title bar and resized from its edges. On a Mac,
+Windows or Linux, the icon at the right of the row at its top opens it in a window of its own,
+which you can put on another monitor; the same icon puts it back. On the iPad it is a sheet
+over the board: **Done** closes it.
 
 The chapters are marked on the evaluation graph by faint lines. Point at the graph to see
 which chapter a move is in.
 
-**Tell the story**, under it, has the AI coach retell the story in warmer words, as a coach
+**Tell the story**, beside Show story and at the foot of the story's window, has the AI coach retell
+the story in warmer words, as a coach
 would tell a friend what happened. It keeps to the facts of the plain story and adds none of
 its own: each passage is checked against them, and one that strays is told plainly instead.
 How long it runs follows **Explanation detail**: Short tells the few facts that matter most,
 and only Verbose tells the setting (the themes and the pieces that never moved). The told
-story takes the plain one's place, the moves it names links, as the plain story's are.
+story takes the plain one's place in the story's window, with the same diagrams, the moves it
+names links, as the plain story's are.
 Like a chat message, it goes to the chat's AI: Solrac Coach, paid with your tokens, or your
 own provider under Settings → AI, and the first time it asks you to agree, as the chat does.
 It is kept with the game: open the game again, even after Solrac restarts, and the told story
