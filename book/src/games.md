@@ -67,9 +67,11 @@ Click a game to select it, then use the buttons along the top:
    another chess program.
 5. **Copy FEN** puts the position the game ends at on the clipboard, in FEN, the one line most
    chess programs and sites read to set up a position.
-6. **Delete** removes it after asking again: **Delete** or **Keep**. It can't be undone.
-7. **Import** brings in the games of a PGN file.
-8. **Backups** opens the Backups window, described below.
+6. **Details** edits what the game says about itself: who played White and Black, their
+   ratings, the event, the site, the date and the round (see below).
+7. **Delete** removes it after asking again: **Delete** or **Keep**. It can't be undone.
+8. **Import** brings in the games of a PGN file.
+9. **Backups** opens the Backups window, described below.
 
 Hover a button that is greyed out to see why.
 
@@ -78,6 +80,23 @@ Hover a button that is greyed out to see why.
   choose how to play from there.
 - **Delete** is greyed for the game on the board, and for the game Solrac will carry on with the
   next time it starts.
+- **Details** is greyed while a puzzle is on the board: finish or leave it first.
+
+### A game's details {#details}
+
+**Details** shows the selected game's details in place of the list, one field each: **White**,
+**White's rating**, **Black**, **Black's rating**, **Event**, **Site**, **Date** and **Round**.
+They are the game's PGN tags, so **Copy PGN**, **Save PGN** and the search all use what you
+write. Change what you like and choose **Save**, or **Cancel** to leave them as they were.
+
+- **The date** is written year, month, day with dots, such as `2026.12.14`; use `??` for what
+  isn't known, such as `1858.??.??`. A rating is a whole number, such as `1500`.
+- **An empty field** means the game doesn't say. For a game you are playing, it means Solrac's
+  own: your name from your profile, Solrac's name, "Solrac game" and the day it was saved.
+- **The game on the board** keeps what you give it as you play on, and when you carry on with
+  it later. A game you carry on with keeps the names and the date it had.
+- **The moves, the result and the time control** are the game's own, and aren't edited here.
+- A game whose details you change is listed first, as one just played.
 
 Type in the box at the top to **search**: only games whose players' names or tags (event, site,
 date) have every word you typed are listed, ignoring case. It searches every game, not only the
