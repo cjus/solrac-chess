@@ -44,8 +44,7 @@ Under the graph of a reviewed game, a **summary** says how each side played:
 
 ![A reviewed game's story in its own window, written up with diagrams](images/story-window.png)
 
-Under the summary, a row says what **the story** of the game is, and **Show story** opens it
-in a window of its own, written up as a chess book or a newspaper's chess column writes up a
+Under the summary, **Show story** opens **the story** of the game in a window of its own, written up as a chess book or a newspaper's chess column writes up a
 game: the players, the event, the year and the result, then the story as running text with
 no notation: who had which side, the shape of the whole game (decided early, a comeback, a
 see-saw), the chapters it fell into, the key moments and why each mattered (a piece it left to
@@ -68,7 +67,7 @@ over the board: **Done** closes it.
 The chapters are marked on the evaluation graph by faint lines. Point at the graph to see
 which chapter a move is in.
 
-**Tell the story**, in the row and at the foot of the story's window, has the AI coach retell
+**Tell the story**, beside Show story and at the foot of the story's window, has the AI coach retell
 the story in warmer words, as a coach
 would tell a friend what happened. It keeps to the facts of the plain story and adds none of
 its own: each passage is checked against them, and one that strays is told plainly instead.
