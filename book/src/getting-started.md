@@ -112,7 +112,7 @@ under the evaluation bar, in **Quick actions**: Flip, the side view and Reset Ca
 your seat); the board's labels, the chess clock's two buttons and Analyse; and
 take back, Save PGN, Paste and your games. The draw, resign, Move Now, Copy PGN, Copy FEN and
 Paste Game are in **Actions**, Help is **Solrac Help** in the menus, and Engine Thinking is the inspector's
-**Engine** tab. A greyed button can't be used just now: tap it and the line under the buttons
+**Engine** tab, or the **Engine drawer** above the Rail, which the Rail's brain button opens. A greyed button can't be used just now: tap it and the line under the buttons
 says why, such as "Analyse a game once it is over".
 
 Quick actions, the **Clock** and the **Opening** (at the top of the Moves tab) each open and

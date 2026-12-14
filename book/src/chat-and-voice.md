@@ -15,6 +15,8 @@ The strip under the board is the **Rail**. From left to right:
 - **The field**, "Ask, or say a move": type up to 500 characters and press **Enter**. The field
   takes the whole width between the dial and the buttons. If the chat can't run, the field says
   why, as "The chat is off: ...".
+- **Engine**, on an iPad or an iPhone: the brain, which opens and closes the Engine drawer, a
+  row above the Rail with Solrac's best line (see Learning, "The Engine drawer").
 - **Send**, which turns into **Stop** while Solrac is working out a reply or speaking. Stop ends
   the reply, the speech and any line it is showing on the board.
 - **Talk**, **Hands-free** and **Read aloud**, when the voice is ready (see below).
