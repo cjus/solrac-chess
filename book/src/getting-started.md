@@ -23,6 +23,26 @@ you like, and choose **Activate**. **Lost your key?** is on the same screen.
 - The key is kept in the system's secure storage: the macOS Keychain on a Mac, and a file only
   you can read in Solrac's data folder on Linux.
 
+## The welcome {#welcome}
+
+The first time you start Solrac, and the first time you start each new version, a short
+**Welcome to Solrac** takes you through five steps, with **Back** and **Next**:
+
+1. **Welcome.**
+2. **Tuning Solrac for this computer.** Solrac times your processor and how fast it draws the
+   3D board, at High quality and, if that is too slow, at Low. It takes up to about ten
+   seconds, and **Next** waits for it. Then it sets the **Graphics quality** (Settings →
+   Interface) and the board's **View** (Settings → Scene) to what keeps Solrac smooth: High,
+   Low, or the 2D board on a computer that draws even Low slowly. If you have chosen your own
+   since Solrac last set them, it keeps yours and says what it would have chosen.
+3. **Moving around**: the mouse and keys on a computer, your fingers on an iPad.
+4. **Make it yours**: what Settings holds, with **Open Settings**.
+5. **Help is always here**: this help, with **Open Solrac Help**.
+
+**Start Playing** ends it, and so does **Esc** once your computer has been measured. To see it
+again, choose **Help → Getting Started** (on an iPad, **Getting Started** in the menus on the
+left); its **Measure Again** button times your computer again.
+
 ## The window
 
 ![The Solrac window](images/window.png)
@@ -168,6 +188,7 @@ them.
 
 ## Where to look things up
 
+- **Help → Getting Started** shows [the welcome](#welcome) again.
 - **Help → Solrac Help** (F1, or ⌘? on a Mac) opens the same help inside Solrac. A **?** on a page of Settings
   opens its part of the help. The icon at the top right of its panel opens it in a window of its own, for a
   second monitor: a **?** in Settings and a link in a page show their page there.
