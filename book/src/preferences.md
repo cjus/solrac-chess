@@ -533,6 +533,13 @@ use the left and right arrow keys. Positions are your seat's: turning the camera
 Black, doesn't move a sound. Two speakers can tell left from right, but not in front from
 behind, so a sound behind you is only a little softer and quieter.
 
+Under the picture, the **mute** button turns Solrac's sound off, and on again: the pieces,
+the clock, the music and the room's and outside's sounds (Solrac's voice has its own volume,
+in **Settings → Avatar**). It is lit
+while Solrac is muted. It is the same mute as **Audio → Mute Solrac**, **Mute Solrac** in
+**Actions** and the first of the panel's **Quick actions**, so each shows what the others
+did. It lasts until you unmute or quit: Solrac always starts with its sound on.
+
 While Solrac speaks, and while you hold Talk, the music and the sounds go down, and come back
 after (Settings → Avatar → Voice and music turns it off). With **Hands-free** on and music or a
 sound playing, the soundscape suggests headphones, so the microphone hears you and not the

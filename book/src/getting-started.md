@@ -56,8 +56,9 @@ left); its **Measure Again** button times your computer again.
 - **The panel** is on the right: Solrac's face, under a **Solrac** section whose name you
   click to hide or show it (**Settings → Avatar → Show Solrac in the panel** does the same),
   then **Quick actions**, buttons that run left to right and wrap onto the next line, the same
-  as the iPad's: Flip, the side view, Reset Camera, hide the panel, the board's labels, show
-  the chess clock and Analyse, take back, save the game and paste. Your games are in
+  as the iPad's: Mute (the board's sounds and the soundscape off, lit while they are, and on again), Flip, the
+  side view, Reset Camera, hide the panel, the board's labels, show the chess clock and
+  Analyse, take back, save the game and paste. Your games are in
   **Game → Games Library**. Under them: whose move it is, the
   **Clock** in a game with a clock, how the position looks (the bar; click it for Engine
   Thinking), one line saying how strongly Solrac plays and how long it thinks per move (click it
@@ -129,12 +130,13 @@ workstation:
 To see what Solrac for Mac, Windows and Linux adds, visit solrac-chess.com.
 
 The inspector on the right has the same buttons as the panel on a computer, under the
-evaluation bar, in **Quick actions**: Flip, the side view and Reset Camera (back to your seat),
+evaluation bar, in **Quick actions**: Mute (the board's sounds and the soundscape off, lit while they
+are, and on again), Flip, the side view and Reset Camera (back to your seat),
 hide the inspector and the menus, the board's labels, show the chess clock, Analyse, take back,
 Save PGN and Paste. They run left to right and wrap onto the next line, so a wider inspector
 fits more on each. Hiding leaves the board alone on the screen: the handles at its edges bring
 the menus and the inspector back. Your games are **Games Library** in the menus. The draw, resign, Move Now, Copy PGN, Copy FEN and
-Paste Game are in **Actions**, Help is **Solrac Help** in the menus, and Engine Thinking is the inspector's
+Paste Game are in **Actions**, with **Mute Solrac** (or **Unmute Solrac**), Help is **Solrac Help** in the menus, and Engine Thinking is the inspector's
 **Engine** tab, or the **Engine drawer** above the Rail, which the Rail's brain button opens. A greyed button can't be used just now: tap it and the line under the buttons
 says why, such as "Analyse a game once it is over".
 
