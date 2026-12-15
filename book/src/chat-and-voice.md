@@ -48,8 +48,8 @@ kept. The chat can also have a window of its own (see below).
   think time, lights, environment, sound and voice, and the labels.
 - It can **open, close, detach and attach the windows** over the board: Engine Thinking, the
   Opening Explorer, Game Search, the Games Library, Help (at a topic), Settings (at a page),
-  New Game's form, Chess Puzzles, About, Feedback, the chat's own window, Engine Mind and a
-  reviewed game's story. Say
+  New Game's form, Chess Puzzles, About, Feedback, the chat's own window, Engine Mind, a
+  reviewed game's story and Getting Started, the welcome's steps. Say
   "show me what the engine is thinking", "open Settings at Scene", "close that" or "close all
   the windows": it knows which windows are open, so "that" is the one you were looking at.
 - It can **hide and show the whole interface** (the panel, the menu bar and the chat), as Tab

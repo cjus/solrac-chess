@@ -7,7 +7,13 @@ choose.
 
 ## What Solrac does by itself
 
-When it starts, Solrac asks the graphics card what it is. A **software renderer** (what a
+The first time Solrac starts, and after each update, its welcome measures your computer:
+how fast its processor is, and how fast it draws the 3D board at High quality and at Low. It
+then chooses High quality, Low quality, or the 2D board, and sets them for you, unless you have
+chosen your own since it last did (see [The welcome](getting-started.md#welcome)). **Help →
+Getting Started** shows it again, and its **Measure Again** times your computer again.
+
+Before it has measured, Solrac asks the graphics card what it is. A **software renderer** (what a
 remote desktop session gives you) or an Intel **HD** or **UHD Graphics** chip counts as a weak
 one. Then, unless you have chosen otherwise:
 
