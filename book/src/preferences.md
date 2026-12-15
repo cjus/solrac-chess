@@ -583,7 +583,9 @@ How Solrac itself works, which isn't part of a scene.
     zooms again when the window changes size, or the iPad turns, and when Solrac starts, so the
     board fills the room it has (the angle you left stays). If you zoom yourself, the next
     panel to open or close, or the next change in the window's size, zooms it again; turn
-    Auto-zoom off to keep a view you set. Off, a board you have moved or zoomed stays where you
+    Auto-zoom off to keep a view you set. On the iPad, opening Settings, which puts the
+    inspector and the Rail away, keeps a zoom you set, so you can try a setting on a close
+    view. Off, a board you have moved or zoomed stays where you
     left it, and **Z** still zooms to fit.
   - **Chat bar**, **Bottom** (to start) or **Top**, says which edge of the window the Rail is
     along: under the menu bar on a computer. On an iPad the Rail moves to the top while the
