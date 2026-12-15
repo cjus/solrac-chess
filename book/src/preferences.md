@@ -581,7 +581,9 @@ How Solrac itself works, which isn't part of a scene.
   leaves out the costliest of what the one above draws: **High** draws everything; **Medium**
   keeps the shadows and the glow, with simpler edges, and leaves out the pieces' reflection in
   the board, ambient occlusion and the background blur; **Low** leaves out all of them. A line
-  under it says what the choice draws, or what Automatic is drawing. With **High** chosen, a
+  under it says what the choice draws, or what Automatic is drawing: the level the welcome
+  measured your computer draws smoothly, or before it has measured, the level for its graphics
+  card. With **High** chosen, a
   warning says that High may cause sluggishness and lag on slower hardware. See [On a slower computer](slow-computers.md). Black and white, the
   lens and its effects are in the Scene page's **Camera**.
 - **Board view** (the board's look is the Scene page's: **Main view**, the 2D board, the

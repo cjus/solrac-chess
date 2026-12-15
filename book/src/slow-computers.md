@@ -9,11 +9,13 @@ choose.
 
 The first time Solrac starts, and after each update, its welcome measures your computer:
 how fast its processor is, and how fast it draws the 3D board at High quality, and if that is
-too slow, at Medium and Low. It then chooses High, Medium or Low quality, or the 2D board, and
-sets them for you, unless you have chosen your own since it last did (see [The welcome](getting-started.md#welcome)). **Help →
+too slow, at Medium and Low. It then finds the most your computer draws smoothly: High,
+Medium or Low quality, or the 2D board. **Automatic** quality (Settings → Interface →
+Graphics) draws that level, and on the slowest computers the 2D board is set for you, unless
+you have chosen your own since it last did (see [The welcome](getting-started.md#welcome)). **Help →
 Getting Started** shows it again, and its **Measure Again** times your computer again.
 
-Before it has measured, Solrac asks the graphics card what it is. A **software renderer** (what a
+Before it has measured, Automatic goes by the graphics card instead. A **software renderer** (what a
 remote desktop session gives you) or an Intel **HD** or **UHD Graphics** chip counts as a weak
 one. Then, unless you have chosen otherwise:
 
@@ -23,7 +25,8 @@ one. Then, unless you have chosen otherwise:
 - **Replies and moves are read aloud only in the Rail's Voice mode.** Making speech takes
   several of the processor's cores for ten seconds or more, which also slows the board.
 
-Every other computer gets High quality and everything read aloud. Every computer starts on the
+Until it is measured, every other computer gets High quality; every computer reads
+everything aloud unless its graphics card is a weak one. Every computer starts on the
 3D board.
 
 ## The 2D board
@@ -47,7 +50,9 @@ Solrac doesn't switch to it for you: a scene looks the same on every computer.
   everything, as on a stronger computer; the speaker button turns reading on or off for now.
 
 Your choice is kept, and beats Automatic from then on, even if you later change computers.
-Choosing **Automatic** again hands the decision back.
+Choosing **Automatic** again hands the decision back: for Quality, to the welcome's last
+measurement. If you choose **High** yourself, a warning under it says High may cause
+sluggishness and lag on slower hardware.
 
 | What is drawn | High | Medium | Low |
 |---|---|---|---|
