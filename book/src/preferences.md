@@ -557,7 +557,7 @@ start).
 ![The board as it starts, warmer, cooler, with more contrast, richer and muted](images/camera-colour.png)
 
 Background blur is greyed at Medium and Low quality, and Glow at Low, which leave them out,
-with a line saying so (Interface → Graphics); Warmth, Contrast and Saturation work at any
+with a line saying so and a link, **Interface → Graphics**, to where you change the quality; Warmth, Contrast and Saturation work at any
 quality. **Reset
 camera** puts the lens, blur, exposure, glow, vignette, warmth, contrast and saturation back
 as they start; it leaves Black and white as it is.
@@ -584,7 +584,10 @@ How Solrac itself works, which isn't part of a scene.
   under it says what the choice draws, or what Automatic is drawing: the level the welcome
   measured your computer draws smoothly, or before it has measured, the level for its graphics
   card. With **High** chosen, a
-  warning says that High may cause sluggishness and lag on slower hardware. See [On a slower computer](slow-computers.md). Black and white, the
+  warning says that High may cause sluggishness and lag on slower hardware. **Show frame rate**
+  (off to start) shows how many frames a second Solrac draws, small in the board's upper right
+  corner, so you can see what each setting costs. Solrac draws only while something moves or
+  changes, so the number changes only then: while the board is still it stays as it was. See [On a slower computer](slow-computers.md). Black and white, the
   lens and its effects are in the Scene page's **Camera**.
 - **Board view** (the board's look is the Scene page's: **Main view**, the 2D board, the
   coordinates and the chess clock):
