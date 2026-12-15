@@ -21,19 +21,25 @@ on a computer, the menus on the left on an iPad.
 On a Mac, Windows or Linux, Settings is a window you can move and leave open while you play. On
 an iPad it is a small sheet, about two thirds of the window's height, that opens in the middle of the window's
 height just right of the menus' words (at the left side when they are hidden), over the board.
+It is a quarter wider on the Scene page. While it is open the inspector and the chat bar slide
+away, so more of the board shows behind it, and they come back when you close it (if you had
+hidden them, they stay hidden); the menus on the left stay. The sheet is the panels' glass, as
+see-through as **Panel opacity** makes it (Interface → Panels), and solid where it lies over
+the menus, so their words never show behind its own; **Actions** is the same.
 Its page scrolls (with a finger, or two fingers on a trackpad), and a small arrow in its lower
 right corner shows while there is more below. Dragging the bar along its top moves it anywhere.
 It shows the list of pages first: tap one to open it, and **‹ Settings** to go back to the list.
 An open page's name is in the middle of the row along the sheet's top, between **‹ Settings**
 and **Done**, and its **?** is a round button at the page's upper right. **Done** (or Esc on a
 keyboard) puts it away. The sheet never dims the board, so you can see your changes as you make
-them.
+them, and two fingers on the board beside it zoom and turn the board as they always do, to
+look closer.
 
 Settings shows only what works with the board you are using, and says so, section by section
 and, inside a section, row by row. With the 2D board,
-the Scene page has **View**, **Camera** (with only Black and white in it) and **Audio**. On the
-Floating board and in the Sketch view it has **View**, **Pieces**, **Board**, **Camera** and
-**Audio**, with what that view's camera can't use greyed out and a line saying why. A note at the top of
+the Scene page has **View**, **Audio** and **Camera** (with only Black and white in it). On the
+Floating board and in the Sketch view it has **View**, **Pieces**, **Board**, **Audio** and
+**Camera**, with what that view's camera can't use greyed out and a line saying why. A note at the top of
 the page names the board you are using and what comes back when you switch to the 3D board. The
 View menu leaves out the camera with the 2D board; the Sketch view and the Floating board keep
 it.
@@ -97,10 +103,11 @@ Under **Chess puzzles** (not on an iPad, which has the starter set):
 ![Settings, the Scene page, with saved scenes](images/preferences-scene.png)
 
 How the board looks and sounds, on one page: **View**, **Pieces**, **Board**, **Clock**, **Table
-and floor**, **Background**, **Lights**, **Camera** and **Audio**. Each is a section of its own,
+and floor**, **Background** and **Audio**, and then, under the heading **Advanced**, **Lights**
+and **Camera**. Each is a section of its own,
 with its name at the top. In the window at its usual size the sections are in one column; widen
 the window past about 900 points and they are in two. The chips above them (View, Pieces, Board,
-Clock, Table, Background, Lights, Camera, Audio) scroll a section to the top, and the chip of
+Clock, Table, Background, Audio, Advanced) scroll a section to the top, and the chip of
 the section at the top is lit: its name is brighter and underlined, as a tab's is, and a chip
 you point at is underlined too.
 
@@ -391,6 +398,73 @@ With **Room paint**, the room is a wall of your own colour, and more controls ap
 - **Colour in the light**: from 0 to 100 % (25 % to start), how much of the wall's colour
   reaches the board and the pieces' lacquer.
 
+### Audio {#audio}
+
+![Settings, the Scene page's Audio section: the soundscape's picture and a line for each ring](images/preferences-audio.png)
+
+Everything the scene plays, as a **soundscape**: three rings of sound round the board. The
+section shows its picture and a line for each ring; **Edit soundscape…**, under the picture
+at the left (or a click on the picture), opens it. A scene keeps all of it, so a rainy-night scene can bring its rain back.
+
+![The soundscape: the rings round the board, and the choices for each](images/soundscape.png)
+
+The picture is the board from above, with you at the bottom:
+
+- **Board**: what is on the table, close and clear. **Pieces landing**: **Wood** (to start),
+  wood on wood as each piece reaches its square, heard in the middle, or **Off**. **Clock
+  button**: **On** (to start), a press of the chess clock after each move in a game with a
+  clock, or **Off**; heard in the **Middle** (to start) or **Placed** round the board.
+  **Solrac** is heard across the board. **Effects**: one volume for the pieces and the clock,
+  0 to 100 % (70 % to start). Switching the pieces or the clock on, placing the clock, or
+  letting go of Effects plays it once, so you hear it without waiting for a move.
+- **Room**: inside the room's walls, a little way off.
+  - **Acoustics**: **None** (to start), **Small study room**, **Club room** or **Tournament
+    hall**: the room's echo. A study's books and curtains soak most of it up; a club room
+    less; a tournament hall's bare floor and high ceiling hardly at all, so it rings long and
+    clear. It is heard on the music and the room's sound. The pieces, the clock and
+    Solrac are right in front of you, so they have none, and nor does the outside's sound,
+    beyond the walls. Music shows the room best; a steady sound, such as a fan, hides it. A
+    room is about as loud as none: it changes the space, not the volume.
+  - **Music**: **None** (to start), or one of Solrac's genres of calm, instrumental music made
+    for thinking (until the first genres come with a later version of Solrac, the list has
+    only None); **Random** (to start; never the same track twice running) or **In sequence**;
+    its volume (50 % to start). While a track plays, its name shows with **Pause** and
+    **Next**. Each track fades into the next.
+  - **Sound**: **None** (to start), **Fireplace**, **Café**, **Library**, **Living room**
+    (a fridge's hum and a faint wall clock), **Grandfather clock**, **Cat purring**, **Ceiling
+    fan**, **Air conditioner** or **Fan heater**, and its volume (50 % to start).
+- **Outside**: beyond the walls, heard through them: quieter and softer.
+  - **Sound**: **None** (to start), **Rain**, **Thunderstorm**, **Wind**, **Ocean**,
+    **Forest**, **Stream** or **Summer night**, and its volume (50 % to start).
+  - **Window**: **Closed** (to start) or **Open**, which lets more of the outside in.
+
+The room's sound and the outside's play together, with the music: a fireplace on your left and
+rain outside, say. Each sound plays for as long as it is chosen, looping without a break. The
+list shows only the sounds that are on your computer; when there are more, it ends with a line
+saying they are in **Settings → Add-ons**, where you download, cancel and remove them (about 2
+to 13 MB each). The same goes for the sets, boards, tables, floors, clocks and avatars on the
+Scene page: each list offers what is installed, and **Add-ons** lists everything.
+
+**Where each sound plays**: **Around** (to start) fills its ring, as recorded, all around you.
+**Placed** puts it at one place on its ring, shown as a marker. A sound stays on its own ring:
+drag its marker round it, or click its name, then click where on the picture it should go or
+use the left and right arrow keys. Positions are your seat's: turning the camera, or playing
+Black, doesn't move a sound. Two speakers can tell left from right, but not in front from
+behind, so a sound behind you is only a little softer and quieter.
+
+While Solrac speaks, and while you hold Talk, the music and the sounds go down, and come back
+after (Settings → Avatar → Voice and music turns it off). With **Hands-free** on and music or a
+sound playing, the soundscape suggests headphones, so the microphone hears you and not the
+sound. On an iPad the sound pauses while Solrac is in the background, and comes back where it
+left off.
+
+### Advanced {#advanced}
+
+The last two sections, **Lights** and **Camera**, are under the heading **Advanced**, after
+Audio: the fine tuning of a scene, which most scenes leave as it is. They share one chip,
+**Advanced**, which brings the heading and Lights to the top. In a wide window the two are side
+by side.
+
 ### Lights {#lights}
 
 **Sun** (about 81 to 5200 lux, 650 to start) and **Fill** (12.5 to 800 %,
@@ -398,15 +472,21 @@ With **Room paint**, the room is a wall of your own colour, and more controls ap
 Under **Board**, **Shine** (0 to 100 %, 10 % to start) is the sun's and the room's highlights
 in the board's lacquer, and **Reflection** (0 to 200 %, 50 % to start) is how much the board
 mirrors the pieces, where 100 % is what real lacquer reflects. Under **Pieces**, **Clearcoat**
-(0 to 100 %, 100 % to start) is the glossy shine on the pieces, and **Reflect the board** (off
-to start) lights the pieces by the board as well as the room: metal pieces reflect the board's
-colour, and wooden ones pick up its warmth. **Strength** (25 to 250 %, 100 % to start) is how
-strongly: 100 % is the board's true light. Both show on the 3D board, and are greyed at Low
+(0 to 100 %, 100 % to start) is the glossy shine on the pieces.
+
+Under **Environment reflections** you choose what the pieces reflect of what is round them.
+**Board** (off to start) lights the pieces by the board as well as the room: metal pieces
+reflect the board's colour, and wooden ones pick up its warmth. With it on, **Table**, **Floor**
+and **Background** (each off to start, so a new scene reflects none of them) add the table the board stands on, the floor under it,
+and the sky or the wall behind: untick one and the pieces no longer show it. With all three
+off, the pieces reflect the board and the room's plain light, and take no colour from a painted
+wall or a bright floor. **Strength** (25 to 250 %, 100 % to start) is how
+strongly: 100 % is their true light. All of these show on the 3D board, and are greyed at Low
 quality, which leaves them out (Interface → Graphics). **Reset**, beside **Adjust on
 the board…** under the sliders, puts the light back as it starts. You can also ask Solrac in
 the chat to change the lights.
 
-![Metal pieces without and with Reflect the board](images/reflect-board.png)
+![Metal pieces without and with Environment reflections' Board](images/reflect-board.png)
 
 **Adjust on the board…** puts Settings away and shows the five sliders in a small panel over
 the board, so you can judge the light on the board itself: at the board's left on a computer
@@ -479,66 +559,6 @@ so (Interface → Graphics); Warmth, Contrast and Saturation work at either qual
 camera** puts the lens, blur, exposure, glow, vignette, warmth, contrast and saturation back
 as they start; it leaves Black and white as it is.
 
-### Audio {#audio}
-
-![Settings, the Scene page's Audio section: the soundscape's picture and a line for each ring](images/preferences-audio.png)
-
-Everything the scene plays, as a **soundscape**: three rings of sound round the board. The
-section shows its picture and a line for each ring; **Edit soundscape…**, under the picture
-at the left (or a click on the picture), opens it. A scene keeps all of it, so a rainy-night scene can bring its rain back.
-
-![The soundscape: the rings round the board, and the choices for each](images/soundscape.png)
-
-The picture is the board from above, with you at the bottom:
-
-- **Board**: what is on the table, close and clear. **Pieces landing**: **Wood** (to start),
-  wood on wood as each piece reaches its square, heard in the middle, or **Off**. **Clock
-  button**: **On** (to start), a press of the chess clock after each move in a game with a
-  clock, or **Off**; heard in the **Middle** (to start) or **Placed** round the board.
-  **Solrac** is heard across the board. **Effects**: one volume for the pieces and the clock,
-  0 to 100 % (70 % to start). Switching the pieces or the clock on, placing the clock, or
-  letting go of Effects plays it once, so you hear it without waiting for a move.
-- **Room**: inside the room's walls, a little way off.
-  - **Acoustics**: **None** (to start), **Small study room**, **Club room** or **Tournament
-    hall**: the room's echo. A study's books and curtains soak most of it up; a club room
-    less; a tournament hall's bare floor and high ceiling hardly at all, so it rings long and
-    clear. It is heard on the music and the room's sound. The pieces, the clock and
-    Solrac are right in front of you, so they have none, and nor does the outside's sound,
-    beyond the walls. Music shows the room best; a steady sound, such as a fan, hides it. A
-    room is about as loud as none: it changes the space, not the volume.
-  - **Music**: **None** (to start), or one of Solrac's genres of calm, instrumental music made
-    for thinking (until the first genres come with a later version of Solrac, the list has
-    only None); **Random** (to start; never the same track twice running) or **In sequence**;
-    its volume (50 % to start). While a track plays, its name shows with **Pause** and
-    **Next**. Each track fades into the next.
-  - **Sound**: **None** (to start), **Fireplace**, **Café**, **Library**, **Living room**
-    (a fridge's hum and a faint wall clock), **Grandfather clock**, **Cat purring**, **Ceiling
-    fan**, **Air conditioner** or **Fan heater**, and its volume (50 % to start).
-- **Outside**: beyond the walls, heard through them: quieter and softer.
-  - **Sound**: **None** (to start), **Rain**, **Thunderstorm**, **Wind**, **Ocean**,
-    **Forest**, **Stream** or **Summer night**, and its volume (50 % to start).
-  - **Window**: **Closed** (to start) or **Open**, which lets more of the outside in.
-
-The room's sound and the outside's play together, with the music: a fireplace on your left and
-rain outside, say. Each sound plays for as long as it is chosen, looping without a break. The
-list shows only the sounds that are on your computer; when there are more, it ends with a line
-saying they are in **Settings → Add-ons**, where you download, cancel and remove them (about 2
-to 13 MB each). The same goes for the sets, boards, tables, floors, clocks and avatars on the
-Scene page: each list offers what is installed, and **Add-ons** lists everything.
-
-**Where each sound plays**: **Around** (to start) fills its ring, as recorded, all around you.
-**Placed** puts it at one place on its ring, shown as a marker. A sound stays on its own ring:
-drag its marker round it, or click its name, then click where on the picture it should go or
-use the left and right arrow keys. Positions are your seat's: turning the camera, or playing
-Black, doesn't move a sound. Two speakers can tell left from right, but not in front from
-behind, so a sound behind you is only a little softer and quieter.
-
-While Solrac speaks, and while you hold Talk, the music and the sounds go down, and come back
-after (Settings → Avatar → Voice and music turns it off). With **Hands-free** on and music or a
-sound playing, the soundscape suggests headphones, so the microphone hears you and not the
-sound. On an iPad the sound pauses while Solrac is in the background, and comes back where it
-left off.
-
 ## Interface {#interface}
 
 ![Settings, the Interface page](images/preferences-interface.png)
@@ -564,7 +584,9 @@ How Solrac itself works, which isn't part of a scene.
     zooms again when the window changes size, or the iPad turns, and when Solrac starts, so the
     board fills the room it has (the angle you left stays). If you zoom yourself, the next
     panel to open or close, or the next change in the window's size, zooms it again; turn
-    Auto-zoom off to keep a view you set. Off, a board you have moved or zoomed stays where you
+    Auto-zoom off to keep a view you set. On the iPad, opening Settings, which puts the
+    inspector and the Rail away, keeps a zoom you set, so you can try a setting on a close
+    view. Off, a board you have moved or zoomed stays where you
     left it, and **Z** still zooms to fit.
   - **Chat bar**, **Bottom** (to start) or **Top**, says which edge of the window the Rail is
     along: under the menu bar on a computer. On an iPad the Rail moves to the top while the
@@ -572,8 +594,10 @@ How Solrac itself works, which isn't part of a scene.
     back when the keyboard goes away. The board shrinks to make room and is never covered.
 - **Move List**: **Figurines for the pieces** (♞f3 instead of Nf3), and **Layout**, **table**
   (a row a move) or **book** (the moves in flowing text, as a book prints them).
-- **Panels**: **Panel opacity** of the smoked glass, 50 to 100 % (98 % to start), **Panel
-  colour**, and **Engine Mind colour** for the Engine Mind view's panels. Each colour has a
+- **Panels**: **Panel opacity** of the smoked glass, 50 to 100 % (98 % to start; 100 % is
+  solid), which the iPad's Settings and Actions sheets follow too, **Panel
+  colour**, and, on a computer, **Engine Mind colour** for the Engine Mind view's panels
+  (Solrac for iPad has no Engine Mind, so no colour for it). Each colour has a
   **Reset**. A colour too bright for the text is dimmed to the same hue.
 
 ## Avatar {#avatar}
