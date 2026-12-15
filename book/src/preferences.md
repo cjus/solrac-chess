@@ -81,7 +81,8 @@ The heading is **Solrac**. You choose a game's time control in the New Game shee
 - **Cores for Solrac**: how many of your computer's processor cores Solrac thinks with, from 1
   to all of them. It starts at 1. More cores search deeper in the same time but leave less for
   everything else. Changing it restarts Solrac's engine, and the game carries on. On a computer
-  with one core the slider is greyed out.
+  with one core the slider is greyed out. The iPad has no such slider: Solrac always thinks
+  with one core there, which keeps the iPad cool and its battery longer.
 
 Under **Chess puzzles** (not on an iPad, which has the starter set):
 
