@@ -477,7 +477,7 @@ mirrors the pieces, where 100 % is what real lacquer reflects. Under **Pieces**,
 Under **Environment reflections** you choose what the pieces reflect of what is round them.
 **Board** (off to start) lights the pieces by the board as well as the room: metal pieces
 reflect the board's colour, and wooden ones pick up its warmth. With it on, **Table**, **Floor**
-and **Background** (each on to start) add the table the board stands on, the floor under it,
+and **Background** (each off to start, so a new scene reflects none of them) add the table the board stands on, the floor under it,
 and the sky or the wall behind: untick one and the pieces no longer show it. With all three
 off, the pieces reflect the board and the room's plain light, and take no colour from a painted
 wall or a bright floor. **Strength** (25 to 250 %, 100 % to start) is how
