@@ -30,10 +30,10 @@ The first time you start Solrac, and the first time you start each new version, 
 
 1. **Welcome.**
 2. **Tuning Solrac for this computer.** Solrac times your processor and how fast it draws the
-   3D board, at High quality and, if that is too slow, at Low. It takes up to about ten
-   seconds, and **Next** waits for it. Then it sets the **Graphics quality** (Settings →
+   3D board, at High quality and, if that is too slow, at Medium and then Low. It takes about
+   ten seconds, and **Next** waits for it. Then it sets the **Graphics quality** (Settings →
    Interface) and the board's **View** (Settings → Scene) to what keeps Solrac smooth: High,
-   Low, or the 2D board on a computer that draws even Low slowly. If you have chosen your own
+   Medium, Low, or the 2D board on a computer that draws even Low slowly. If you have chosen your own
    since Solrac last set them, it keeps yours and says what it would have chosen.
 3. **Moving around**: the mouse and keys on a computer, your fingers on an iPad.
 4. **Make it yours**: what Settings holds, with **Open Settings**.

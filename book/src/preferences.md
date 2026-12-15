@@ -218,7 +218,8 @@ one you aren't using shows.
   sets off, until it is set down beside the board. Their board's lights pulse slowly while
   a game waits for its first move, are still once it is under way, and turn red when the
   game is over. The pulse rests when you leave Solrac alone for twenty seconds, and comes
-  back when you move the pointer; with **Quality** at **Low** (**Interface**) it is off.
+  back when you move the pointer; with **Quality** at **Medium** or **Low** (**Interface**) it
+  is off.
   The **Frosted + smoked glass** board's lights do the same, from a very light grey
   instead of cyan, and so do the **Circuit** table's and the **Edge-lit** clock's beside it.
 
@@ -481,8 +482,8 @@ and **Background** (each on to start) add the table the board stands on, the flo
 and the sky or the wall behind: untick one and the pieces no longer show it. With all three
 off, the pieces reflect the board and the room's plain light, and take no colour from a painted
 wall or a bright floor. **Strength** (25 to 250 %, 100 % to start) is how
-strongly: 100 % is their true light. All of these show on the 3D board, and are greyed at Low
-quality, which leaves them out (Interface → Graphics). **Reset**, beside **Adjust on
+strongly: 100 % is their true light. All of these show on the 3D board, and are greyed at
+Medium and Low quality, which leave them out (Interface → Graphics). **Reset**, beside **Adjust on
 the board…** under the sliders, puts the light back as it starts. You can also ask Solrac in
 the chat to change the lights.
 
@@ -508,7 +509,7 @@ what fits them; the rest is greyed out, with a line saying why:
   and white: the Sketch view keeps its own ink and paper.
 - **2D board**: Black and white only, with a line saying where the rest are.
 
-**Black and white** draws the board in black and white: the 3D board at either quality, and the
+**Black and white** draws the board in black and white: the 3D board at any quality, and the
 2D board with its background and pieces. **Off** (to
 start) keeps it in colour. **Mono** is plain black and white: the brightness your eye already
 sees in the colours. **Grit** is punchy, with deep blacks, bright whites and coarse grain, like
@@ -554,8 +555,9 @@ start).
 
 ![The board as it starts, warmer, cooler, with more contrast, richer and muted](images/camera-colour.png)
 
-Background blur and Glow are greyed at Low quality, which leaves them out, with a line saying
-so (Interface → Graphics); Warmth, Contrast and Saturation work at either quality. **Reset
+Background blur is greyed at Medium and Low quality, and Glow at Low, which leave them out,
+with a line saying so (Interface → Graphics); Warmth, Contrast and Saturation work at any
+quality. **Reset
 camera** puts the lens, blur, exposure, glow, vignette, warmth, contrast and saturation back
 as they start; it leaves Black and white as it is.
 
@@ -574,8 +576,11 @@ How Solrac itself works, which isn't part of a scene.
   Solrac (see [The iPad layout on a computer](getting-started.md)), and
   Layout stays on this page in either one, so you can switch back. An iPad always shows its own
   layout, and has no Layout choice.
-- **Graphics**: **Quality**, **Automatic**, **High** or **Low**. A line under it says what
-  Automatic is drawing. See [On a slower computer](slow-computers.md). Black and white, the
+- **Graphics**: **Quality**, a list: **Automatic**, **High**, **Medium** or **Low**. Each
+  leaves out the costliest of what the one above draws: **High** draws everything; **Medium**
+  keeps the shadows and the glow, with simpler edges, and leaves out the pieces' reflection in
+  the board, ambient occlusion and the background blur; **Low** leaves out all of them. A line
+  under it says what the choice draws, or what Automatic is drawing. See [On a slower computer](slow-computers.md). Black and white, the
   lens and its effects are in the Scene page's **Camera**.
 - **Board view** (the board's look is the Scene page's: **Main view**, the 2D board, the
   coordinates and the chess clock):

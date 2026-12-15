@@ -8,9 +8,9 @@ choose.
 ## What Solrac does by itself
 
 The first time Solrac starts, and after each update, its welcome measures your computer:
-how fast its processor is, and how fast it draws the 3D board at High quality and at Low. It
-then chooses High quality, Low quality, or the 2D board, and sets them for you, unless you have
-chosen your own since it last did (see [The welcome](getting-started.md#welcome)). **Help →
+how fast its processor is, and how fast it draws the 3D board at High quality, and if that is
+too slow, at Medium and Low. It then chooses High, Medium or Low quality, or the 2D board, and
+sets them for you, unless you have chosen your own since it last did (see [The welcome](getting-started.md#welcome)). **Help →
 Getting Started** shows it again, and its **Measure Again** times your computer again.
 
 Before it has measured, Solrac asks the graphics card what it is. A **software renderer** (what a
@@ -39,13 +39,22 @@ Solrac doesn't switch to it for you: a scene looks the same on every computer.
 
 - **Main view** (Settings → Scene → View): **3D board**, **2D board**, **Sketch** or
   **Floating board**. It starts at **3D board**. See [the 2D board](playing.md#the-2d-board).
-- **Quality** (Settings → Interface → Graphics): **Automatic**, **High** or **Low**.
+- **Quality** (Settings → Interface → Graphics): **Automatic**, **High**, **Medium** or
+  **Low**. Each level leaves out the costliest of what the one above draws (the table below).
+  Try **Medium** first: it keeps the shadows, which most of the 3D look rests on.
 - **Read replies aloud** (Settings → Avatar → Voice, and the speaker button in the Rail):
   **Automatic**, **Always**, **In voice mode** or **Never**. Choosing **Always** reads
   everything, as on a stronger computer; the speaker button turns reading on or off for now.
 
 Your choice is kept, and beats Automatic from then on, even if you later change computers.
 Choosing **Automatic** again hands the decision back.
+
+| What is drawn | High | Medium | Low |
+|---|---|---|---|
+| The pieces' reflection in the board, ambient occlusion, depth of field | yes | no | no |
+| Smooth edges | the smoothest | simpler | no |
+| Shadows and glow | yes | yes | no |
+| The board, of the window's size | all of it | 85 % | two thirds |
 
 ## If it is still slow
 
