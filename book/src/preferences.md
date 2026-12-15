@@ -483,7 +483,8 @@ and the sky or the wall behind: untick one and the pieces no longer show it. Wit
 off, the pieces reflect the board and the room's plain light, and take no colour from a painted
 wall or a bright floor. **Strength** (25 to 250 %, 100 % to start) is how
 strongly: 100 % is their true light. All of these show on the 3D board, and are greyed at
-Medium and Low quality, which leave them out (Interface → Graphics). **Reset**, beside **Adjust on
+Medium and Low quality, which leave them out: a note under the heading says so, and its link,
+**Interface → Graphics**, opens the page where you change **Quality** to **High**. **Reset**, beside **Adjust on
 the board…** under the sliders, puts the light back as it starts. You can also ask Solrac in
 the chat to change the lights.
 
@@ -580,7 +581,8 @@ How Solrac itself works, which isn't part of a scene.
   leaves out the costliest of what the one above draws: **High** draws everything; **Medium**
   keeps the shadows and the glow, with simpler edges, and leaves out the pieces' reflection in
   the board, ambient occlusion and the background blur; **Low** leaves out all of them. A line
-  under it says what the choice draws, or what Automatic is drawing. See [On a slower computer](slow-computers.md). Black and white, the
+  under it says what the choice draws, or what Automatic is drawing. With **High** chosen, a
+  warning says that High may cause sluggishness and lag on slower hardware. See [On a slower computer](slow-computers.md). Black and white, the
   lens and its effects are in the Scene page's **Camera**.
 - **Board view** (the board's look is the Scene page's: **Main view**, the 2D board, the
   coordinates and the chess clock):
