@@ -32,7 +32,8 @@ It shows the list of pages first: tap one to open it, and **‹ Settings** to go
 An open page's name is in the middle of the row along the sheet's top, between **‹ Settings**
 and **Done**, and its **?** is a round button at the page's upper right. **Done** (or Esc on a
 keyboard) puts it away. The sheet never dims the board, so you can see your changes as you make
-them.
+them, and two fingers on the board beside it zoom and turn the board as they always do, to
+look closer.
 
 Settings shows only what works with the board you are using, and says so, section by section
 and, inside a section, row by row. With the 2D board,
