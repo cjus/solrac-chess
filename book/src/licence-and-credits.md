@@ -15,9 +15,9 @@ Solrac talks to separate open-source programs through an open protocol:
 - **The voice** (speech and transcription on your Mac) is its own program, GPL-3.0 as a whole
   because it links eSpeak NG.
 
-## The Solrac collection
+## The Solrac Database and puzzles
 
-The Solrac collection of games, which the Opening Explorer and Game Search show, and the Solrac collection of
+The Solrac Database of games, which the Opening Explorer and the Games window show, and the Solrac collection of
 puzzles, which the puzzle trainer uses, come from these sources:
 
 - **Ana Schaigorodsky (2016). Chess Database. figshare.**
