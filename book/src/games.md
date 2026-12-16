@@ -57,6 +57,9 @@ unfinished), how many moves it had and when it was last played; a game you loade
 "added" and the date instead. The game on the board is marked **On the board**. A long list fills
 in as you scroll. If you have no games, the window says so.
 
+On an iPad, Games is a sheet beside the menus, with **Done** at its top right to put it away; the
+board stays undimmed beside it.
+
 Click a game to select it, then use the buttons along the top:
 
 1. **Replay** loads it to step through from the start. A double click on the row does the same.
@@ -69,7 +72,8 @@ Click a game to select it, then use the buttons along the top:
    chess programs and sites read to set up a position.
 6. **Details** edits what the game says about itself: who played White and Black, their
    ratings, the event, the site, the date and the round (see below).
-7. **Delete** removes it after asking again: **Delete** or **Keep**. It can't be undone.
+7. **Delete** removes it after asking again, **Delete this game?**: **Delete** or **Cancel**. It
+   can't be undone.
 8. **Import** brings in the games of a PGN file.
 9. **Backups** opens the Backups window, described below.
 
@@ -84,10 +88,11 @@ Hover a button that is greyed out to see why.
 
 ### A game's details {#details}
 
-**Details** shows the selected game's details in place of the list, one field each: **White**,
+**Details** shows the selected game's details in a sheet over the window, one field each: **White**,
 **White's rating**, **Black**, **Black's rating**, **Event**, **Site**, **Date** and **Round**.
 They are the game's PGN tags, so **Copy PGN**, **Save PGN** and the search all use what you
-write. Change what you like and choose **Save**, or **Cancel** to leave them as they were.
+write. Change what you like and choose **Save** (or press Return), or **Cancel** (or Esc) to
+leave them as they were. **Save** is greyed until something has changed.
 
 - **The date** is written year, month, day with dots, such as `2026.12.14`; use `??` for what
   isn't known, such as `1858.??.??`. A rating is a whole number, such as `1500`.
@@ -182,7 +187,7 @@ few seconds after Solrac starts.
 - **Show in Finder** opens the folder the backups are kept in. On Windows the button says **Show
   in Explorer**, and on Linux **Show folder**.
 - **Restore...** puts the selected backup's games and settings back. It asks again, with
-  **Restore** or **Keep what I have**. Before it restores, Solrac backs up what you have ("before
+  **Restore** or **Cancel**. Before it restores, Solrac backs up what you have ("before
   a restore"), so a restore can itself be undone by restoring that one. The game on the board
   stays on the board.
 

@@ -17,7 +17,8 @@ The board marks what matters. The square you picked is lit, a dot shows each qui
 piece can make and a ring shows each capture. The last move is lit, and so is a king in check.
 
 When a pawn reaches the last rank, a **Promote to** window offers **Queen**, **Rook**, **Bishop**
-and **Knight**. **Cancel** puts the pawn back so you can move something else.
+and **Knight**. **Cancel** puts the pawn back so you can move something else. On an iPad the four
+pieces themselves stand by the square: tap one, or tap anywhere else to put the pawn back.
 
 ![The Promote to window](images/promote.png)
 
@@ -180,7 +181,8 @@ Make your move to carry on: your opponent's clock starts as usual. On Solrac's t
 **Pause Game** again to untick it, and Solrac carries on thinking with the time it had.
 
 A paused game stays paused if you quit Solrac or leave the iPad. When Solrac next starts, a
-message says "Game paused - make a move to resume your game." Pause Game is greyed when there
+message says "Game paused" with **Resume**, which carries the game on; a move does too. Pause
+Game is greyed when there
 is no game to pause: a game that is over, a game loaded to look at, or a puzzle.
 
 ## Draws, resigning and the end
@@ -209,6 +211,9 @@ material, time, resignation or an agreed draw. A **Game over** window then says 
 - **Analyse** and **Review**: go through the game you just played, as [Learning from the engine](learning.md)
   describes. The same Analyse button is in the panel.
 - **Close**: put the window away. It comes back if a takeback reopens the game and it ends again.
+
+On an iPad it is a card over the board, its buttons one under another: **Play again** on top,
+**Replay** and **Review this game**, and **Done**, which puts it away, at the bottom.
 
 ## The move list
 
