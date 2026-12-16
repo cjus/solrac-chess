@@ -121,7 +121,8 @@ can change your answer under **Settings → AI**.
   counts the seconds ("Listening: let go to send"). What you say is turned into text **on your
   Mac**, never sent and never saved. Until the voice has downloaded (once), Talk is greyed out,
   and its tooltip says why. The first time you hold Talk, Solrac asks first whether to download it
-  (about 500 MB, once). If the voice couldn't download or load, the notice above the Rail says so,
+  (about 500 MB, once). While it downloads, the notice above the Rail says how far it has got,
+  with **Stop**. If the voice couldn't download or load, the notice above the Rail says so,
   with **Try again** (also under **Settings → Avatar**): a download carries on from where it
   stopped, so a dropped connection doesn't start it over.
 - **Hands-free** keeps the microphone open without a wake word. It waits for you to pause,
@@ -142,11 +143,14 @@ can change your answer under **Settings → AI**.
   Automatic reads everything, except on a computer with a weak graphics card, where it reads
   only in voice mode ([On a slower computer](slow-computers.md)).
 - The voice models (more than 800 MB) download once, each when it is first needed. Nothing
-  downloads until you say yes: Solrac asks first, on the title screen for the voice that reads
-  replies and at your first Talk or Hands-free for the voice that hears you, saying how big it
-  is and how much free space it needs: **Download**, or **Not now** to type instead. Solrac remembers Not now, and
-  **Settings → Avatar** has **Download** for later. Until then, replies aren't read
-  aloud and Talk and Hands-free say why they wait.
+  downloads until you say yes: Solrac asks first, a few seconds after the welcome has closed
+  for the voice that reads replies, and at your first Talk or Hands-free for the voice that
+  hears you, saying how big it is and how much free space it needs: **Download**, or **Not
+  now** to type instead. While it downloads, the notice above the Rail says how far it has got
+  (beside the board on an iPhone with the Rail hidden), with **Stop**. Solrac remembers Not
+  now and Stop, and **Settings → Avatar** has **Download** for later, which carries on from
+  where a stopped download ended. Until then, replies aren't read aloud and Talk and
+  Hands-free say why they wait.
 
 ## Detail and pace
 

@@ -16,8 +16,9 @@ tokens to pay with. Check Settings → Account.
 **It doesn't hear me.** Hold Space or the Talk button and speak for at least a moment (up to 30 seconds). macOS must have
 allowed Solrac to use the microphone (System Settings → Privacy & Security → Microphone).
 The voice models download once, after Solrac has asked you: until then Talk is greyed out, and
-its tooltip says why. If a download stops, choose **Try again**: it carries on from where it
-stopped.
+its tooltip says why. While they download, the notice above the Rail says how far they have
+got. If a download stops, choose **Try again** (or **Download** under **Settings → Avatar**,
+if you stopped it yourself): it carries on from where it stopped.
 
 **Solrac stopped moving.** If the status line says there is an engine error, choose **Restart Solrac**, the button under it in the panel: it starts the engine again and the game carries on. If you are playing on another computer's engine, see [that chapter's troubleshooting](network-play.md#when-something-goes-wrong).
 

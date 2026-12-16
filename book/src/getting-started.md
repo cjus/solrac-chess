@@ -179,11 +179,17 @@ keyboard as before. To go back, choose **Computer** under **Layout**.
 
 ## The voice's download
 
-On a computer or an iPad, the first time you start Solrac it asks whether to download its voice (about
-830 MB, once), which reads replies aloud and hears what you say. It needs about 2 GB of free
-space while it unpacks. Choose **Download** and it shows on the loading screen with the usual
-**Continue** button; if the connection drops, **Try again** carries on from where it stopped. Choose **Not now** to type instead: Solrac doesn't ask again, and
-**Settings → Avatar** has **Download** when you want it. See
+On a computer, an iPad or an iPhone, Solrac asks whether to download its voice (about 830 MB,
+once), which reads replies aloud and hears what you say. It asks once you are on the board, a
+few seconds after the welcome has closed, never on the loading screen or on top of the welcome.
+It needs about 2 GB of free space while it unpacks.
+
+Choose **Download** and, for as long as it runs, the notice above the Rail says how far it
+has got ("Downloading Solrac's voice: 212 MB of 827 MB"), wherever you are in Solrac, so you
+can play meanwhile. **Stop** ends it and keeps what has come: it counts as **Not now**, and
+**Download** under **Settings → Avatar** carries on from where it stopped. If the connection
+drops, **Try again** carries on too. Choose **Not now** to type instead: Solrac doesn't ask
+again, and **Settings → Avatar** has **Download** when you want it. See
 [The chat and voice](chat-and-voice.md).
 
 ## Chess puzzles
