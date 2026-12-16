@@ -10,3 +10,8 @@ git-repository-url = "https://github.com/cjus/solrac-chess"
 edit-url-template = "https://github.com/cjus/solrac-chess/edit/main/book/{path}"
 # Where GitHub Pages serves it, so the 404 page finds the book's styles.
 site-url = "/"
+
+# Pages that moved, so old links still land (cjus/chessgui#1570: Game Search became the Games
+# window's Solrac Database tab).
+[output.html.redirect]
+"/game-search.html" = "games.html#database"

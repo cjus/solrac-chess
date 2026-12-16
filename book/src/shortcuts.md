@@ -18,7 +18,7 @@ Every key Solrac answers to. Press **F1** in Solrac for the same list. Keys are 
 ## View
 
 - **⌘E (Ctrl+E)**: Engine Thinking
-- **⌘F (Ctrl+F)**: Game Search
+- **⌘F (Ctrl+F)**: the Games window's Solrac Database, ready to type a name
 - **⌘↑ (Ctrl+↑)**: Engine Mind behind the board
 - **⌘↓ (Ctrl+↓)**: Back to the board
 - **⌘+ (Ctrl++)**: Larger Text
