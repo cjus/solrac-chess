@@ -115,6 +115,20 @@ Type in the box at the top to **search**: only games whose players' names or tag
 date) have every word you typed are listed, ignoring case. It searches every game, not only the
 ones on screen. **Clear** empties the box.
 
+Under the search, the Solrac Database's filters ([below](#narrowing-the-list)) narrow your games
+too: **Either, White, Black**, the side you had; **Any, Won, Drawn, Lost**, how the game went for
+you; **Years**; **Opening**, an ECO code or its start ("B90", "B9") or words of its name
+("najdorf"); and **Opponent ≥**, your opponent's lowest rating. Each change lists your games again,
+and they work with the search. **Clear the filters** sets them all back.
+
+- **The side, the result and the opponent's rating** need to know which side was yours, so an
+  imported game, which doesn't say, is left out once you choose one of them.
+- **The years, the opening and the ratings** come from the game's tags. A game you play in Solrac
+  has the date it was saved, but no opening or ratings: give them in **Details**. Imported games
+  have whatever their file gave them.
+- A game you play or save while the list is filtered is listed once you change the filters, if
+  they keep it.
+
 The window moves by its title and resizes from its edges. It opens in the middle of the board each
 time; if you move it, it stays where you put it until you close it. It closes with its **X**.
 
