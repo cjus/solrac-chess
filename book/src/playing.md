@@ -181,7 +181,8 @@ Make your move to carry on: your opponent's clock starts as usual. On Solrac's t
 **Pause Game** again to untick it, and Solrac carries on thinking with the time it had.
 
 A paused game stays paused if you quit Solrac or leave the iPad. When Solrac next starts, a
-message says "Game paused - make a move to resume your game." Pause Game is greyed when there
+message says "Game paused" with **Resume**, which carries the game on; a move does too. Pause
+Game is greyed when there
 is no game to pause: a game that is over, a game loaded to look at, or a puzzle.
 
 ## Draws, resigning and the end
