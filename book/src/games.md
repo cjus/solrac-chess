@@ -2,6 +2,13 @@
 
 ![The Games window over the board](images/games-library.png)
 
+The **Games** window has two tabs: **My Games**, every game you have played, loaded or imported,
+kept on your computer; and the **Solrac Database**, over ten million games online, from today's
+strongest online players to the historical games of the great tournaments and matches
+([below](#database)). Open it with **⌘L** (Ctrl+L) or **Game ▸ Games Library**, which show the
+tab you used last, or with **⌘F** (Ctrl+F) or **Game ▸ Search the Solrac Database**, which show
+the Solrac Database ready to type a name.
+
 Every game you play in Solrac is saved as you play it: after each move, each takeback and each
 new game, and when you quit. Every game you load or import is kept too. They are kept on your
 computer, by Solrac's database, and **nothing is sent anywhere**.
@@ -52,7 +59,7 @@ comments, symbols and variations are kept as they were read.
 
 ## The Games window {#games}
 
-The games are listed newest first. Each row shows who played, its result (or that it is
+On **My Games**, the games are listed newest first. Each row shows who played, its result (or that it is
 unfinished), how many moves it had and when it was last played; a game you loaded or imported says
 "added" and the date instead. The game on the board is marked **On the board**. A long list fills
 in as you scroll. If you have no games, the window says so.
@@ -60,7 +67,8 @@ in as you scroll. If you have no games, the window says so.
 On an iPad, Games is a sheet beside the menus, with **Done** at its top right to put it away; the
 board stays undimmed beside it.
 
-Click a game to select it, then use the buttons along the top:
+Click a game to select it, then use the buttons along the top. They are the same on both tabs:
+on the Solrac Database the ones for your own games (Carry on, Details, Delete) are greyed.
 
 1. **Replay** loads it to step through from the start. A double click on the row does the same.
 2. **Carry on** plays on from where an unfinished game was left, with who plays each side and the
@@ -109,6 +117,70 @@ ones on screen. **Clear** empties the box.
 
 The window moves by its title and resizes from its edges. It opens in the middle of the board each
 time; if you move it, it stays where you put it until you close it. It closes with its **X**.
+
+## The Solrac Database {#database}
+
+![The Games window's Solrac Database, listing a player's games](images/games-database.png)
+
+The **Solrac Database** tab finds games in the Solrac Database: over ten million games, from
+today's strongest online players to the historical games of the great tournaments and matches.
+
+It needs Solrac's licence and a connection. Whatever you have searched before is kept on your
+computer, so it can be found again without a connection.
+
+### Finding a player
+
+Under **Players**, type a name, or part of one: "kasp" finds Kasparov, and "garry kasp" finds only
+the Kasparovs called Garry. The players are listed with the most games first, each with how many
+games they have and the highest rating they played at. Click one to list their games, newest
+first.
+
+- **Type at least two letters of a word.** A single letter (an initial) finds no one on its own:
+  add the surname.
+- **A player can be listed more than once.** The database keeps each spelling of a name apart
+  ("Kasparov, Garry" and "Kasparov, G"), and an online player's handle apart from their name, so
+  the same person can appear under each. Solrac never joins them, since two people can share a
+  name: choose the one you mean.
+
+### Finding an event
+
+Under **Events**, type part of a tournament's or match's name ("linares", "wch") to list the
+events of the historical games, each with how many games it has and its years. Click one to list
+its games, oldest first.
+
+### Narrowing the list
+
+Above a player's or an event's games:
+
+- **Either, White, Black**: the side the player had (a player's games only).
+- **Any, Won, Drawn, Lost**: how the game went for the player. For an event, **1-0** and **0-1**
+  are White's win and Black's.
+- **Years**: from one year to another; leave either empty for no limit. Games whose year isn't
+  known are left out once you set one.
+- **Opening**: an ECO code, or its start ("B90", "B9", "C"), or words of the opening's name
+  ("najdorf"). On a computer, point at a game's ECO code to see its opening's name, when the
+  database has one.
+- **Opponent ≥** (or **Rating ≥** for an event): the lowest rating.
+
+The line above the games says how many the filters keep. Dates show as far as they are known:
+"1996" for a game known only by its year.
+
+### Opening a game
+
+Click a game to select it, as on My Games, and double click it to open it on the board, to step
+through, review, or play on from any move, as a pasted game opens. **Replay** opens the selected
+game too, and **Save PGN**, **Copy PGN** and **Copy FEN** act on it as they do on your own games.
+On an iPad, tap a game to open it; the sheet stays open, so you can try the next one. A game takes
+two lines there: its date, result and opening, then the other player and the event.
+
+A game you open replaces the game on the board, which is already saved in **My Games**. The game
+you open is kept there too, so it opens without a connection from then on, with the credit its
+source asks for written in it as PGN tags, which Save PGN and Copy PGN keep.
+
+The Opening Explorer's strongest games open the same way: click a game's players there.
+
+If the search, or the lookup that opens a game, stops unexpectedly, Solrac says so. Click the
+game again, or close the Games window and open it again, to try again.
 
 ## Putting games in {#importing}
 

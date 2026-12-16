@@ -47,7 +47,7 @@ kept. The chat can also have a window of its own (see below).
 - It can turn, tilt, zoom and fit the camera or face a side, and change the clock, strength,
   think time, lights, environment, sound and voice, and the labels.
 - It can **open, close, detach and attach the windows** over the board: Engine Thinking, the
-  Opening Explorer, Game Search, the Games Library, Help (at a topic), Settings (at a page),
+  Opening Explorer, the Games Library (and its Solrac Database), Help (at a topic), Settings (at a page),
   New Game's form, Chess Puzzles, About, Feedback, the chat's own window, Engine Mind, a
   reviewed game's story and Getting Started, the welcome's steps. Say
   "show me what the engine is thinking", "open Settings at Scene", "close that" or "close all
