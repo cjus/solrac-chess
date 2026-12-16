@@ -78,7 +78,7 @@ under **Or type its address** instead, in the form `192.168.1.20:4026`, and clic
 
 Solrac connects and shows the fingerprint **the engine really presents**. Compare it with the
 one `cb2026 --pair` printed on the engine computer. If they are exactly the same, click
-**Yes, they match**. If they differ, click **No, cancel**: something else may be answering at
+**They match**. If they differ, click **Cancel**: something else may be answering at
 that address.
 
 This step is what makes the connection safe. Solrac sends nothing, and asks for no code, until

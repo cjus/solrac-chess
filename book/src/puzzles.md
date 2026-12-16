@@ -44,7 +44,8 @@ Without a licence, or offline, you train with the starter set.
 ## Choosing a puzzle
 
 Choose **Game → Chess Puzzles…** to open the picker over the board. Drag it by its title to move
-it, or by an edge to make it larger: a taller picker shows more of the theme list.
+it, or by an edge to make it larger: a taller picker shows more of the theme list. On an iPad the picker is a sheet beside
+the menus, with **Done** at its top right in place of **Close**.
 
 - **Today's puzzle** is a puzzle of the day from the Solrac collection, the same for everyone on
   a date.

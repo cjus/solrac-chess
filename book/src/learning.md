@@ -92,7 +92,7 @@ but no summary, since Solrac didn't judge their moves.
 ## After a game
 
 When a game ends, a **Game over** notice offers **Play again**, **Analyse**, **Review this
-game** and **Close**. **Review this game** analyses the game first, then reviews it, and its
+game** and **Close** (**Done** on an iPad). **Review this game** analyses the game first, then reviews it, and its
 summary and story appear under the graph when the review is done. The progress bar says
 when Solrac is taking a closer look at the key moments. On an iPad, **Analyse** is
 **Replay**: it steps through the game and edits nothing. Review there uses the game's own
