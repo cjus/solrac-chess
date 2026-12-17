@@ -10,7 +10,12 @@ Solrac and this guide are © 2026 PNXStudios LLC, all rights reserved. One licen
 Solrac talks to separate open-source programs through an open protocol:
 
 - **cb2026**, the chess engine and its rules library, `MIT OR Apache-2.0`:
-  [cjus/chessengine](https://github.com/cjus/chessengine).
+  [cjus/chessengine](https://github.com/cjus/chessengine). The engine program that comes with
+  Solrac from solrac-chess.com is built with Syzygy endgame tablebase support, which uses
+  shakmaty-syzygy (GPL-3.0-or-later), so that program as a whole is GPL-3.0 or later. Its
+  source is at the address above, and its licences are in Solrac's `Licences` folder. The
+  engine in the App Store and Microsoft Store versions is built without Syzygy and is
+  `MIT OR Apache-2.0` throughout.
 - **The Chess Node Protocol** they speak: specification CC-BY-4.0, code `MIT OR Apache-2.0`.
 - **The voice** (speech and transcription on your Mac) is its own program, GPL-3.0 as a whole
   because it links eSpeak NG.
