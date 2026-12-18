@@ -19,8 +19,10 @@ the keyboard shortcuts, Feedback and About are in the menus: the **Help** and **
 on a computer, the menus on the left on an iPad.
 
 On a Mac, Windows or Linux, Settings is a window you can move and leave open while you play. On
-an iPad it is a small sheet, about two thirds of the window's height, that opens level with the top of the
+an iPad it is a narrow sheet, as tall as the menus, that opens level with the top of the
 menus, just right of them with a small gap (at the left side when they are hidden), over the board.
+The Games Library, Chess Puzzles and Solrac Help open the same way, and stop just above the chat
+bar when it shows.
 It is a quarter wider on the Scene page. While it is open the inspector and the chat bar slide
 away, so more of the board shows behind it, and they come back when you close it (if you had
 hidden them, they stay hidden); the menus on the left stay. The sheet is the panels' glass, as
