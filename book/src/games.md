@@ -2,10 +2,12 @@
 
 ![The Games window over the board](images/games-library.png)
 
-The **Games** window has two tabs: **My Games**, every game you have played, loaded or imported,
-kept on your computer; and the **Solrac Database**, over ten million games online, from today's
+The **Games** window has three tabs: **My Games**, every game you have played, loaded or imported,
+kept on your computer; the **Solrac Database**, over ten million games online, from today's
 strongest online players to the historical games of the great tournaments and matches
-([below](#database)). Open it with **⌘L** (Ctrl+L) or **Game ▸ Games Library**, which show the
+([below](#database)); and **Insights**, the mistakes you make most, worked out from your own
+games (see [Insights: what your games say](insights.md)). **View → Insights**, or **Insights**
+beside the import buttons, opens it. Open it with **⌘L** (Ctrl+L) or **Game ▸ Games Library**, which show the
 tab you used last, or with **⌘F** (Ctrl+F) or **Game ▸ Search the Solrac Database**, which show
 the Solrac Database ready to type a name.
 
@@ -81,7 +83,9 @@ on the Solrac Database the ones for your own games (Carry on, Details, Delete) a
    ratings, the event, the site, the date and the round (see below).
 7. **Delete** removes it after asking again, **Delete this game?**: **Delete** or **Cancel**. It
    can't be undone.
-8. **Import** brings in the games of a PGN file.
+8. **Import** brings in the games of a PGN file. Under the filters, **Import from Lichess** and
+   **Import from Chess.com** bring in your own last games from those sites (see
+   [Your games from Lichess and Chess.com](#sites), below).
 9. **Backups** opens the Backups window, described below.
 
 Hover a button that is greyed out to see why.
@@ -121,7 +125,8 @@ you; **Years**; **Opening**, an ECO code or its start ("B90", "B9") or words of 
 and they work with the search. **Clear the filters** sets them all back.
 
 - **The side, the result and the opponent's rating** need to know which side was yours, so an
-  imported game, which doesn't say, is left out once you choose one of them.
+  imported game, which doesn't say, is left out once you choose one of them. That includes the
+  games imported from Lichess or Chess.com, for now.
 - **The years, the opening and the ratings** come from the game's tags. A game you play in Solrac
   has the date it was saved, but no opening or ratings: give them in **Details**. Imported games
   have whatever their file gave them.
@@ -197,8 +202,10 @@ game again, or close the Games window and open it again, to try again.
 
 ## Putting games in {#importing}
 
-Importing is in Solrac for Mac, Windows and Linux, not on the iPad. On an iPad, your games are
-the ones you play there.
+Importing PGN files is in Solrac for Mac, Windows and Linux, not on the iPad. On an iPad, your
+games are the ones you play there and your own games from Lichess and Chess.com, which
+**Import from Lichess** and **Import from Chess.com** bring in on an iPad too (see
+[Your games from Lichess and Chess.com](#sites), below).
 
 The same rule decides what happens to the text or file you give Solrac:
 
@@ -215,6 +222,8 @@ How to give it:
 - **Paste** with **Game → Paste Game** (**Actions → Paste Game** on an iPad).
 - **Import**, in the Games window, opens a file dialog for a PGN file, up to 256 MB. It always
   imports, however many games the file holds.
+- **Import from Lichess** or **Import from Chess.com**, under the filters in the Games window,
+  brings in your own games from that site (below).
 
 A file of thousands of games goes in within seconds. When it is done the window says what it did,
 for example "Imported games.pgn: 11,000 added, 3 in your games already, 12 couldn't be read". It
@@ -233,6 +242,31 @@ game are kept as they were read, so a game you open to analyse keeps its notes.
 
 If the local database is unavailable (see above), only a single game can be loaded: a file larger than
 1 MB says "Not loaded", and a file of several games loads its first game.
+
+### Your games from Lichess and Chess.com {#sites}
+
+Give your username for a site in Settings → Profile (see [Settings](preferences.md#profile)),
+and **Import from Lichess** or **Import from Chess.com** works in the Games window (hover one
+that is greyed out to see why). Solrac fetches your last 100 finished games there, newest
+first, and imports them as it imports a file: the window says how far it has got, **Stop**
+stops it, and at the end it says what it did, for example "Imported your Lichess games: 37
+games added, 63 in your games already". Importing again adds only the games you have played
+since: the ones you have are counted as in your games already.
+
+- **Only public games are read**, through each site's public data. Solrac sends the site your
+  username and nothing else: no password, no account, no sign-in.
+- **Only standard chess**: variants such as Chess960 are left out. Each game keeps what the site
+  wrote in it: the players, ratings, time control, opening (from Lichess) and each move's clock.
+- **Lichess** sends the games in one go, at about 25 a second, so 100 take a few seconds.
+- **Chess.com** keeps games by month: Solrac reads your months newest first until it has 100
+  games, going back at most five years. Chess.com updates these files up to once or twice a
+  day, so a game you have just played may not be there yet.
+- **When something goes wrong**, the window says so: "Not imported: Lichess has no player named
+  …" (check the username in Settings → Profile); "… is busy: try again in a minute" (the site
+  asked Solrac to wait, and Solrac doesn't ask it again for a minute); "… couldn't be reached"
+  (no network, or the site is down).
+
+Solrac is not affiliated with Chess.com.
 
 ## Carrying on after you quit {#resume}
 

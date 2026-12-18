@@ -14,6 +14,7 @@ Every key Solrac answers to. Press **F1** in Solrac for the same list. Keys are 
 
 - **⌘N (Ctrl+N)**: New Game, with Settings → Game's choices (it asks first if a game is in progress)
 - **⌘L (Ctrl+L)**: Games Library
+- **H**: Hint, on your turn in a coached game: the idea, then the piece, then the move (not while you are typing)
 
 ## View
 
