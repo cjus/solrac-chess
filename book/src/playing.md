@@ -30,32 +30,39 @@ square and pulls back. Turning the camera yourself, or **Flip**, ends it.
 
 ## Starting a game
 
-![The New Game sheet](images/new-game.png)
+![Settings → Game's New games section: Play, then the time controls](images/preferences-game.png)
 
 Choose **Game → New Game** (⌘N, Ctrl+N on Windows and Linux; on an iPad, tap **Actions** at the
-top of the menus on the left, then **New Game…**). A sheet opens over the board,
-which dims until you answer it. It asks four things, then **Start** (or Enter) begins the game.
-**Cancel** or Esc leaves it, and nothing you chose there changes. On a Mac, Cancel and Start are
-at the bottom right; on Windows and Linux, Start comes before Cancel, as Windows dialogs have
-them.
+top of the menus on the left, then **New Game**), or the **New Game** button in Quick actions
+(a square with a plus). A new game starts at once, as **Settings → Game** says under **New
+games**:
 
 - **Play**: **White** or **Black** (you against Solrac), **Two players** (two people at one
   board), or **Watch** (Solrac plays both sides while you look on). The camera sits behind the
   side you play.
 - **Time control**: fourteen choices in five groups, or **None** for no clock (see below).
-- **Solrac's strength**: how strongly Solrac plays you, or with **Watch** a slider for each side,
-  so a weaker side can play a stronger one. The figure beside a slider is the rating Solrac
-  plays at, or **Full** at full strength. A game of two players has none.
-- **Clock stands on**: **Left** or **Right**, as seen from White's side of the board.
+- **Solrac's strength**: with **Watch**, a slider for each side, so a weaker side can play a
+  stronger one. The figure beside a slider is the rating Solrac plays at, or **Full** at full
+  strength. Against you, it is **Strength against you**, under it in the same page (see
+  Strength, below).
 
-Solrac remembers the kind of game you chose, and the clock and strength become the ones new
-games start with. A game you leave unfinished comes back as it was
+Choose them before you start: Solrac keeps them until you change them, even after you quit.
+The clock stands on the side **Settings → Scene → Clock** says.
+
+![The question before New Game replaces a game in progress](images/new-game.png)
+
+If a game is in progress (a move has been played and it isn't over), New Game first asks
+**Would you like to abort the current game?** **New Game** starts the new one, and the game you
+leave stays in the Games Library as it was, unfinished: it is not resigned. **Cancel** keeps
+playing it.
+
+A game you leave unfinished comes back as it was
 the next time you start Solrac, with its clock running again after the next move. A finished game
 does not come back: you start a new one of the same kind.
 
 ## Clocks
 
-The New Game sheet's **Time control** lists these, fastest first:
+**Settings → Game**'s **Time control** lists these, fastest first:
 
 - **Bullet**: 1+0, 2+1
 - **Blitz**: 3+0, 3+2, 5+0, 5+3
@@ -133,7 +140,7 @@ draw.
 
 ## Strength
 
-You set Solrac's strength in the New Game sheet, and you can change it during a game: under the
+You set Solrac's strength in **Settings → Game**, and you can change it during a game: under the
 clock, the panel has a **Strength** row for the side Solrac plays. Both set the same thing.
 
 The panel's row starts closed, as one line that says how Solrac plays and thinks, such as
