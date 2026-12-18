@@ -238,7 +238,7 @@ and paste:
 
 - **Game ▸ Copy FEN** copies the position on the board.
 - **Game ▸ Copy PGN** copies the game.
-- **Game ▸ Paste Game**, or the panel's **Paste** button, loads what is on the clipboard: a game
+- **Game ▸ Paste Game** (**Actions ▸ Paste Game** on an iPad) loads what is on the clipboard: a game
   (PGN) or a position (FEN). If it holds several games, they go to your library instead. A line
   under the panel's buttons says what was loaded, or why nothing was, such as an empty clipboard.
 - **Save PGN** saves the game as a file in the Solrac folder of your Documents folder. A line
