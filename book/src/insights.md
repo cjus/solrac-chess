@@ -46,11 +46,9 @@ nothing leaves your computer: the judged moves are kept by Solrac's database wit
 Solrac judges:
 
 - **The games you play in Solrac** against its engine, once they are over.
-- **The games you import from [Lichess or Chess.com](games.md#sites)**, when your usernames are in [**Settings →
-  Profile**](preferences.md#profile): your side is the one with your username.
+- **The games you import from [Lichess](games.md#sites)**, when your username is in
+  [**Settings → Profile**](preferences.md#profile): your side is the one with your username.
 - **Other games you load or import**, when your name in the profile is one of the players'.
-
-Solrac is not affiliated with Chess.com.
 
 A game shorter than eight moves each, or one not finished, isn't judged. A game is judged once.
 

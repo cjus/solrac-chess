@@ -70,13 +70,11 @@ reset all settings.
   explains only the rarer tactics, from 1600 it explains none and adds the evaluation in pawns,
   and from 2000 it gives the evaluation in pawns alone. It is also the level Solrac suggests
   when you play a position out ([Play this out](learning.md#play-this-out), thematic starts).
-- **Lichess username** and **Chess.com username**: your names on those sites, if you play
-  there. With one, **Import from Lichess** or **Import from Chess.com** in the Games window
-  brings in your last public games from that site (see
-  [Your games from Lichess and Chess.com](games.md#sites)). Only the username is sent: no
-  password, and nothing else of yours. A username is letters, digits, `_` and `-`, with no
-  spaces; while what you type isn't one, a line under the field says so, and it isn't kept.
-  Under the Chess.com field: "Solrac is not affiliated with Chess.com."
+- **Lichess username**: your name on Lichess, if you play there. With it, **Import from
+  Lichess** in the Games window brings in your last public games (see
+  [Your games from Lichess](games.md#sites)). Only the username is sent: no password, and
+  nothing else of yours. A username is letters, digits, `_` and `-`, with no spaces; while
+  what you type isn't one, a line under the field says so, and it isn't kept.
 
 ## Game {#game}
 

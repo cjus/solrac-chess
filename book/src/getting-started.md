@@ -121,9 +121,8 @@ there: all four kinds of game and every time control, the coaching chat with Tal
 Hands-free, the starter set of chess puzzles, Review, and every chess set, environment and room
 paint. So is the coach without tokens: a [coached game](playing.md#a-coached-game),
 [**Explain**](learning.md#explain) in the inspector's Moves tab with **Retry** and **Play this
-out**, [**Insights**](insights.md) (when you ask), and importing your own games from Lichess and
-Chess.com (see [Your games from Lichess and Chess.com](games.md#sites); Solrac is not
-affiliated with Chess.com). These use the iPad's one Solrac engine, the one you play, while no
+out**, [**Insights**](insights.md) (when you ask), and importing your own games from Lichess
+(see [Your games from Lichess](games.md#sites)). These use the iPad's one Solrac engine, the one you play, while no
 game needs it, and say why when they have to wait. Some of the deep study tools are only in
 Solrac for Mac, Windows and Linux, the full study workstation:
 
@@ -133,7 +132,7 @@ Solrac for Mac, Windows and Linux, the full study workstation:
 - **Editing a game in Analyse**: comments, symbols and variations. On an iPad, **Replay** steps
   through a finished game and shows a review's marks and better lines.
 - **Importing PGN files.** Copying and sharing a game's PGN or FEN works on both, and so does
-  importing your games from Lichess and Chess.com.
+  importing your games from Lichess.
 - **Playing on another computer**, and the Backups window.
 
 To see what Solrac for Mac, Windows and Linux adds, visit solrac-chess.com.

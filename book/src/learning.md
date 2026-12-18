@@ -138,7 +138,7 @@ during a puzzle: it says why.
 
 When the move on the board is one of your own mistakes (`?`) or blunders (`??`) in a game
 Solrac reviewed, Explain shows **Retry**. Your side is the one you played in Solrac, or, for a
-game imported from Lichess or Chess.com, the one your username in Settings → Profile played.
+game imported from Lichess, the one your username in Settings → Profile played.
 
 Retry puts the position before your mistake on the board as an exercise, on the puzzle card.
 The opponent's move before it plays first, and the card asks **"What would you play?"** (said
