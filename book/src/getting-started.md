@@ -51,15 +51,16 @@ left); its **Measure Again** button times your computer again.
 
 - **The board** fills the middle. Click a piece and then a square, or drag it.
 - **The menu bar** is along the top of the window (the next picture shows it): **Solrac** (About, Settings, Quit), **Game** (New Game,
-  Games Library, Take Back, Chess Puzzles, Copy FEN, Copy PGN, Paste Game and more), **View**, **Audio** (the track
+  Games Library, Take Back, Chess Puzzles, Copy FEN, Copy PGN, Paste Game, Save Game and more), **View**, **Audio** (the track
   playing, Pause, Next Track, Mute Solrac and Audio Settings…) and **Help**.
 
 ![The menu bar, with the Game menu open](images/menu-game.png)
 - **The panel** is on the right: Solrac's face, under a **Solrac** section whose name you
   click to hide or show it (**Settings → Avatar → Show Solrac in the panel** does the same),
   then **Quick actions**, buttons that run left to right and wrap onto the next line, the same
-  as the iPad's: Flip, the side view, Reset Camera, hide the panel, the board's labels, show
-  the chess clock and Analyse, take back, save the game and paste. Your games are in
+  as the iPad's: Flip, the side view, Reset Camera, hide the panel, show the chess clock,
+  Analyse and take back. Saving and pasting a game are in the **Game** menu, the board's labels
+  in **View**. Your games are in
   **Game → Games Library**. Under them: whose move it is, the
   **Clock** in a game with a clock, how the position looks (the bar; click it for Engine
   Thinking), one line saying how strongly Solrac plays and how long it thinks per move (click it
@@ -132,11 +133,10 @@ To see what Solrac for Mac, Windows and Linux adds, visit solrac-chess.com.
 
 The inspector on the right has the same buttons as the panel on a computer, under the
 evaluation bar, in **Quick actions**: Flip, the side view and Reset Camera (back to your seat),
-hide the inspector and the menus, the board's labels, show the chess clock, Analyse, take back,
-Save PGN and Paste. They run left to right and wrap onto the next line, so a wider inspector
+hide the inspector and the menus, show the chess clock, Analyse and take back. They run left to right and wrap onto the next line, so a wider inspector
 fits more on each. Hiding leaves the board alone on the screen: the handles at its edges bring
-the menus, the inspector and the chat bar back. Your games are **Games Library** in the menus. The draw, resign, Move Now, Copy PGN, Copy FEN and
-Paste Game are in **Actions**, Help is **Solrac Help** in the menus, and Engine Thinking is the inspector's
+the menus, the inspector and the chat bar back. Your games are **Games Library** in the menus. The draw, resign, Move Now, Copy PGN, Copy FEN,
+Paste Game and Save Game are in **Actions**, Help is **Solrac Help** in the menus, and Engine Thinking is the inspector's
 **Engine** tab, or the **Engine drawer** above the Rail, which the Rail's brain button opens. A greyed button can't be used just now: tap it and the line under the buttons
 says why, such as "Analyse a game once it is over".
 
@@ -175,8 +175,9 @@ and your keyboard shortcuts all work. It only moves the menu bar's commands:
 - **Actions**, at the top of the menus on the left, has the Game menu's commands and the View
   menu's: Reset Camera and Zoom to Fit, Show Labels, Show Panel, Larger Text and
   Smaller Text, and the Scene list.
-- The menus have the Opening Explorer, **Documentation** (cb2026's book, in your browser) under
-  Solrac Help, and **Quit Solrac** at the bottom.
+- The menus have the Opening Explorer. Solrac's documentation and Quit Solrac stay in the Mac's
+  menu bar (**Help → Solrac Documentation**, **⌘Q**); on Windows and Linux, close the window to
+  quit.
 - Engine Thinking and Engine Mind are on the inspector's **Engine** tab, and **Settings…** is
   in the menus, as on an iPad.
 

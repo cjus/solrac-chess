@@ -37,21 +37,20 @@ Nothing is deleted. Before a restore or an empty start, the old database is move
 a folder beside it named with the date, such as `chessdb-damaged-2026-11-19-091405`, and your
 puzzles stay where they are.
 
-## The panel's file buttons {#files}
+## Saving and pasting games {#files}
 
-The panel's last row of buttons has the files', after take back, in this order:
+**Game → Save Game** (on an iPad, and in the iPad layout, **Actions → Save Game**) writes the
+game to the **Solrac** folder in your Documents folder, in a file named for the date, the time
+and the players, such as `2026-10-22 15.04 Player vs cb2026 0.1.0.pgn` (the engine's name and
+version). There is no dialog. A second game saved in the same minute with the same players gets
+"(2)" after its name. A line under the panel's buttons says where it went ("Saved as
+~/Documents/Solrac/...") or why it couldn't be saved.
 
-1. **Save the game (PGN)** writes it to the **Solrac** folder in your Documents folder, in a file
-   named for the date, the time and the players, such as
-   `2026-10-22 15.04 Player vs cb2026 0.1.0.pgn` (the engine's name and version). There is no
-   dialog. A second game saved in the same minute with the same players gets "(2)" after its
-   name. A line under the row says where it went ("Saved as ~/Documents/Solrac/...") or why it
-   couldn't be saved.
-2. **Paste** loads what is on the clipboard: a game (PGN) or a position (FEN) to step through, or,
-   if it holds several games, imports them (see below). **Game → Paste Game** does the same.
-3. **Games** opens the Games window, and closes it again when it is lit. You can also use
-   **Game → Games Library** or **⌘L** (**Ctrl+L**).
-**Analyse**, which reviews a game once it is over, ends the row above.
+**Game → Paste Game** (**Actions → Paste Game**) loads what is on the clipboard: a game (PGN) or
+a position (FEN) to step through, or, if it holds several games, imports them (see below).
+
+**Game → Games Library**, **⌘L** (**Ctrl+L**), opens the Games Library. **Analyse**, in the
+panel's Quick actions, reviews a game once it is over.
 
 **Game → Copy FEN** puts the position on the clipboard, and **Game → Copy PGN** the whole game;
 **Game → Paste Game** loads them back (on an iPad, all three are in **Actions**). Tags,
@@ -213,7 +212,7 @@ The same rule decides what happens to the text or file you give Solrac:
 How to give it:
 
 - **Drop** a `.pgn` or `.fen` file on the window.
-- **Paste** with **Game → Paste Game** or the panel's paste button.
+- **Paste** with **Game → Paste Game** (**Actions → Paste Game** on an iPad).
 - **Import**, in the Games window, opens a file dialog for a PGN file, up to 256 MB. It always
   imports, however many games the file holds.
 
