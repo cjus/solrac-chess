@@ -68,12 +68,20 @@ reset all settings.
 
 ![Settings, the Game page](images/preferences-game.png)
 
-The heading is **Solrac**. You choose a game's time control in the New Game sheet (see
-[Playing a game](playing.md)). Here are the settings that stay the same from game to game:
+**New games** comes first: what **Game → New Game** starts (see
+[Playing a game](playing.md)), kept until you change it.
+
+- **Play**: **White** or **Black** (you against Solrac), **Two players**, or **Watch** (Solrac
+  plays itself).
+- **Time control**: fourteen choices, fastest first, or **None** for no clock. A line under them
+  says the choice in words.
+- **Solrac's strength**, with **Watch** only: a slider for each side.
+
+Under the heading **Solrac** are the settings that stay the same from game to game:
 
 - **Strength against you**: a list of Solrac's levels, each with the rating it plays at, then
-  full strength. It is the same setting as the New Game sheet's strength and the panel's
-  strength row, so a change in any one of them shows in the others. A rating chosen in the
+  full strength. It is the same setting as the panel's strength row, so a change in either
+  shows in the other. A rating chosen in the
   panel shows here as that rating until you pick a level.
 - **Think time per move**: from 0.1 to 10 seconds, 1 second to start. It is for games without a
   clock; when a clock is running, the clock decides how long Solrac thinks, and the slider is
