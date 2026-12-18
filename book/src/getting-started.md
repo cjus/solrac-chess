@@ -159,8 +159,9 @@ Touch and hold again to bring them back. A finger on a piece, or with a piece pi
 pieces as always and never hides anything. The handle at the middle of each side still shows
 or hides that side alone, and with a keyboard, **Tab** does what the long press does.
 
-The chat bar has a handle of its own: a short bar against its outer edge (above it along the
-bottom, below it along the top). Tap it, or swipe it toward the edge to hide the bar and toward
+The chat bar has a handle of its own: a short bar just above it, along the bottom and
+along the top alike. The chat bar floats a small margin in from the window's edge, as the menus
+and the inspector do. Tap the bar, or swipe it toward the edge to hide the bar and toward
 the middle of the window to show it, and the menus and the inspector stay where they are. The
 inspector's handle likewise hides only the inspector. Hidden, the chat bar's handle waits at
 the window's edge, clear of the home indicator, and dims after a moment as the others do.
