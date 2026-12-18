@@ -150,7 +150,7 @@ still shows both times, small, and the Opening its code and name on one line. So
 remembers which are open; at first only the Clock is. While Quick actions is closed, the button
 that hides the inspector is at the right of its name. With them all open, drag the inspector
 to scroll it; the step buttons stay along its bottom. A small arrow in its lower right corner
-says there is more below.
+says there is more below, as it does on every list in Solrac that scrolls, on a computer too.
 
 To make the inspector wider, drag the short bar on its left edge toward the board; drag it back
 to narrow it. The board and the chat bar make room. It never gets narrower than its buttons
