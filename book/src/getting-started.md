@@ -59,7 +59,7 @@ left); its **Measure Again** button times your computer again.
   click to hide or show it (**Settings → Avatar → Show Solrac in the panel** does the same),
   then **Quick actions**, buttons that run left to right and wrap onto the next line, the same
   as the iPad's: Flip, the side view, Reset Camera, hide the panel, show the chess clock,
-  Analyse and take back. Saving and pasting a game are in the **Game** menu, the board's labels
+  New Game, Analyse and take back. Saving and pasting a game are in the **Game** menu, the board's labels
   in **View**. Your games are in
   **Game → Games Library**. Under them: whose move it is, the
   **Clock** in a game with a clock, how the position looks (the bar; click it for Engine
@@ -83,12 +83,13 @@ Solrac spells the way your computer's language does: the British way when it is 
 
 ## Your first game
 
-1. Choose **Game → New Game** (⌘N, Ctrl+N elsewhere).
-2. Under **Play**, pick **White**, **Black**, **Two players** (one board, two people) or
-   **Watch** (Solrac plays itself).
+1. Open **Settings → Game** (⌘, then Game).
+2. Under **New games**, pick what to **Play**: **White**, **Black**, **Two players** (one board,
+   two people) or **Watch** (Solrac plays itself).
 3. Pick a **Time control**, or **None** for no clock.
-4. Set **Solrac's strength** with its slider.
-5. Choose **Start**, or press Enter.
+4. Set **Strength against you** under **Solrac**.
+5. Choose **Game → New Game** (⌘N, Ctrl+N elsewhere). If a game is in progress, Solrac asks
+   first whether to abort it; it stays in the Games Library, unfinished.
 
 You can change Solrac's strength during the game too, with the strength slider in the panel (click the line under the evaluation to open it). The game in progress is
 saved as you play, so quitting and starting again carries on where you were; a finished game
@@ -133,7 +134,7 @@ To see what Solrac for Mac, Windows and Linux adds, visit solrac-chess.com.
 
 The inspector on the right has the same buttons as the panel on a computer, under the
 evaluation bar, in **Quick actions**: Flip, the side view and Reset Camera (back to your seat),
-hide the inspector and the menus, show the chess clock, Analyse and take back. They run left to right and wrap onto the next line, so a wider inspector
+hide the inspector and the menus, show the chess clock, New Game, Analyse and take back. They run left to right and wrap onto the next line, so a wider inspector
 fits more on each. Hiding leaves the board alone on the screen: the handles at its edges bring
 the menus, the inspector and the chat bar back. Your games are **Games Library** in the menus. The draw, resign, Move Now, Copy PGN, Copy FEN,
 Paste Game and Save Game are in **Actions**, Help is **Solrac Help** in the menus, and Engine Thinking is the inspector's
