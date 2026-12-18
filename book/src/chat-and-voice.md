@@ -26,6 +26,10 @@ You can keep the Rail along the top of the window instead (Settings ▸ Interfac
 iPad it moves to the top by itself while the on-screen keyboard is up, so the text you type
 stays in sight.
 
+In the iPad layout the Rail has a handle of its own, a short bar against its outer edge: tap it,
+or swipe it toward the window's edge, and the Rail slides away alone, and back the same way. The
+menus and the inspector keep their own handles.
+
 **Tab** hides the panel and the Rail together, and shows them again. What you were typing is
 kept. The chat can also have a window of its own (see below).
 

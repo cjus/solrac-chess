@@ -135,7 +135,7 @@ evaluation bar, in **Quick actions**: Flip, the side view and Reset Camera (back
 hide the inspector and the menus, the board's labels, show the chess clock, Analyse, take back,
 Save PGN and Paste. They run left to right and wrap onto the next line, so a wider inspector
 fits more on each. Hiding leaves the board alone on the screen: the handles at its edges bring
-the menus and the inspector back. Your games are **Games Library** in the menus. The draw, resign, Move Now, Copy PGN, Copy FEN and
+the menus, the inspector and the chat bar back. Your games are **Games Library** in the menus. The draw, resign, Move Now, Copy PGN, Copy FEN and
 Paste Game are in **Actions**, Help is **Solrac Help** in the menus, and Engine Thinking is the inspector's
 **Engine** tab, or the **Engine drawer** above the Rail, which the Rail's brain button opens. A greyed button can't be used just now: tap it and the line under the buttons
 says why, such as "Analyse a game once it is over".
@@ -158,6 +158,12 @@ ring round your finger fills: the menus, the inspector and the chat slide away t
 Touch and hold again to bring them back. A finger on a piece, or with a piece picked up, moves
 pieces as always and never hides anything. The handle at the middle of each side still shows
 or hides that side alone, and with a keyboard, **Tab** does what the long press does.
+
+The chat bar has a handle of its own: a short bar against its outer edge (above it along the
+bottom, below it along the top). Tap it, or swipe it toward the edge to hide the bar and toward
+the middle of the window to show it, and the menus and the inspector stay where they are. The
+inspector's handle likewise hides only the inspector. Hidden, the chat bar's handle waits at
+the window's edge, clear of the home indicator, and dims after a moment as the others do.
 
 ### The iPad layout on a computer {#ipad-layout}
 
