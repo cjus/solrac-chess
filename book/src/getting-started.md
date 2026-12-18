@@ -131,6 +131,9 @@ workstation:
 
 To see what Solrac for Mac, Windows and Linux adds, visit solrac-chess.com.
 
+The menus on the left open one sheet at a time: tapping another of them, such as **About
+Solrac** while the Games Library is open, closes the open sheet first.
+
 The inspector on the right has the same buttons as the panel on a computer, under the
 evaluation bar, in **Quick actions**: Flip, the side view and Reset Camera (back to your seat),
 hide the inspector and the menus, show the chess clock, Analyse and take back. They run left to right and wrap onto the next line, so a wider inspector
