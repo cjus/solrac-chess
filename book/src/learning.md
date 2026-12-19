@@ -12,7 +12,8 @@ Thinking window.
 The panel's **Review** button has Solrac search every position of your game's main line. It
 marks inaccuracies (`?!`), mistakes (`?`) and blunders (`??`), adds a better line after
 mistakes and blunders, and writes each move's evaluation into the game, along with which
-engine and depth it used. A progress bar shows "Reviewing: N of M positions", and you can
+engine and depth it used. Beside the Review button, "Reviewing N of M" says how far it has got
+(then "Key moments N of M" while it looks closer at them), with a progress bar under it, and you can
 cancel. Nothing is written unless the review finishes. The same position always gets the same
 review. The button is greyed, with the reason on hover, while a review is under way, when a
 position has no moves, or when the Games window has a newer version of the game (replay it from
