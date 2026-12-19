@@ -12,7 +12,8 @@ Thinking window.
 The panel's **Review** button has Solrac search every position of your game's main line. It
 marks inaccuracies (`?!`), mistakes (`?`) and blunders (`??`), adds a better line after
 mistakes and blunders, and writes each move's evaluation into the game, along with which
-engine and depth it used. A progress bar shows "Reviewing: N of M positions", and you can
+engine and depth it used. Beside the Review button, "Reviewing N of M" says how far it has got
+(then "Key moments N of M" while it looks closer at them), with a progress bar under it, and you can
 cancel. Nothing is written unless the review finishes. The same position always gets the same
 review. The button is greyed, with the reason on hover, while a review is under way, when a
 position has no moves, or when the Games window has a newer version of the game (replay it from
@@ -38,7 +39,9 @@ Under the graph of a reviewed game, a **summary** says how each side played:
 - **Key moments**: the move that decided the game, chances that were missed (a mistake
   answered by another), the largest swings, and the only moves (a reply that alone kept the
   game in hand). Click one to see the position after it. Solrac looks at each moment again,
-  more deeply, before it calls it one, and leaves out a moment that doesn't hold up.
+  more deeply, before it calls it one, and leaves out a moment that doesn't hold up. **play
+  out** beside a moment plays the position out against Solrac (see [Play this out](#play-this-out)
+  below).
 
 ### The game's story
 
@@ -89,6 +92,96 @@ The summary and the story are saved with the game, so a reviewed game opened lat
 or a PGN file shows it again. Evaluations that came with a PGN from elsewhere have a graph
 but no summary, since Solrac didn't judge their moves.
 
+## Explain
+
+**Explain**, in the panel above the moves, says why the move on the board was good or bad.
+Click its header to open it. It explains whichever move the board shows, in a game you step
+through or analyse, a reviewed game, or a game that is over: step to another move and it
+explains that one.
+
+It says, in a few sentences:
+
+- how good the move was: Solrac's best, good, an inaccuracy, a mistake or a blunder, and
+  how the game stood with the best move and after this one;
+- what the move left or allowed: a piece the other side then takes, a pin, a fork or another
+  tactic in the reply, a mate, or the material it costs;
+- the better move, and what it wins or keeps safe;
+- whether it was a tempting move for a player at your rating, the one in Settings → Profile or
+  the level you play against, a trap at that level;
+- for a good move, the tactic it plays or the piece it saves, and what Solrac expects next.
+
+How much it says follows **Explanation detail** in Settings: Short is the verdict and one
+reason. How it says it follows your rating (Settings → Profile, or the level you play against):
+below 1000 it explains each tactic it names in a sentence ("A fork is one piece attacking two
+at once") and shows short lines; from 1000 it explains the rarer ones, such as a skewer; from
+1600 it explains none and adds the evaluation in pawns ("White is better (+1.40)"); from 2000 it
+gives the evaluation in pawns alone. The facts are the same at every rating. It names only
+tactics Solrac recognises reliably, and says less rather than guess: "Solrac couldn't judge"
+when its search gave no score.
+
+Click a move it names to see its line on the board: the better move plays from the position
+before the move, the reply from the position shown. Esc or a click on the board stops it.
+**Mark the board** puts its arrows and rings on the position.
+
+While it looks, it says "Looking at the move…". Solrac works it out with its own engine,
+not the one you play, so it spends **no tokens** and works offline. On an iPad or an iPhone,
+which have room for one engine, Explain is in the inspector's **Moves** tab and uses the engine
+you play, which is free whenever no game is being played. While a review or something else has
+that engine, Explain says "Explain waits:" and why, and carries on by itself when it is free. A
+move it has already explained comes back at once. **Ask Solrac** sends the chat a question
+about the same move, which, like any message, spends tokens and asks you to agree first the
+first time.
+
+Explain isn't available while you play a game, since Solrac gives no hints on your turn, or
+during a puzzle: it says why.
+
+### Retry a mistake
+
+When the move on the board is one of your own mistakes (`?`) or blunders (`??`) in a game
+Solrac reviewed, Explain shows **Retry**. Your side is the one you played in Solrac, or, for a
+game imported from Lichess, the one your username in Settings → Profile played.
+
+Retry puts the position before your mistake on the board as an exercise, on the puzzle card.
+The opponent's move before it plays first, and the card asks **"What would you play?"** (said
+aloud too when replies are read aloud). Make your move on the board:
+
+- The review's better move, or any move that mates, solves it.
+- Any other move is checked by Solrac's own engine, not the one you play, in a quick search
+  (on an iPad or an iPhone, by the one engine there, which no game needs while you retry).
+  A move that loses less than an inaccuracy's worth against the best solves it too; the card
+  says which move the review preferred. A move that loses more is taken back, with a sentence
+  on what it allows.
+- The move you played in the game is always taken back.
+
+**Hint** names the piece to move, then the move. **Show the answer** plays the review's line.
+The card tells you the answer, and what you played in the game, only after you have tried or
+asked to see it. **Back to the game** returns to the game where you were. The game, its result
+and its clocks are never changed, and no clock runs while you retry.
+
+Each try is kept with your puzzle attempts (it doesn't change the picker's count of puzzles
+solved), and the position is in **My mistakes** in the puzzle picker (see
+[Chess puzzles](puzzles.md#my-mistakes)), which brings it back on a schedule. It spends no
+tokens.
+
+### Play this out
+
+After an inaccuracy, a mistake or a blunder, Explain has **Play this out**, and each key moment
+in the review's summary has **play out**. It starts a new game against Solrac from the position
+**before** the move, so you can find the better way over the board:
+
+- You play the side you had in the game: yours in a game you played against Solrac, or in one
+  you imported whose tags name your username; otherwise the side that made the move.
+- Solrac plays at the level nearest your rating in Settings → Profile (a rating of 1220 is
+  level 6, about 1200). Without one, it plays at the strength you last played against. This
+  becomes Solrac's strength for your next games too; change it under Settings → Game
+  (Strength against you). Hover over the button to see the side and the level.
+- The game is **never rated**, even when it starts from the first move: it isn't a game
+  played whole.
+- With **Coach** on (Settings → Game → New games), the game is coached, as any game against
+  Solrac.
+- The clock is the one Settings → Game sets for new games. The game you were looking at stays
+  in the Games window if it was saved there.
+
 ## After a game
 
 When a game ends, a **Game over** notice offers **Play again**, **Analyse**, **Review this
@@ -117,7 +210,9 @@ where the game is over: step back first.
 Press ⌘E, click the evaluation bar or choose **View → Engine Thinking** to open the Engine
 Thinking window.
 It shows the evaluation bar, depth, nodes, speed, hash use, tablebase hits, time and the line
-the engine expects. While you play against Solrac it gives no hints on your turn.
+the engine expects. While you play against Solrac it gives no hints on your turn. In a coached
+game the hints are the Coach card's (see [A coached game](playing.md#a-coached-game)), and the
+window says so.
 
 On an iPad, the inspector's **Engine** tab shows the evaluation and the expected line, and the
 **Engine drawer** shows it above the Rail (below).

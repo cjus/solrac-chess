@@ -55,7 +55,7 @@ shrinks the window to fit, keeping its shape, and remembers that size instead.
 
 ![Settings, the Profile page](images/preferences-profile.png)
 
-Who you are, for Solrac. Both are optional, are kept on this computer, and stay when you
+Who you are, for Solrac. Each is optional, is kept on this computer, and stays when you
 reset all settings.
 
 - **Name**: the name on the games you play in Solrac, in place of "Player". Clear it to go
@@ -66,7 +66,17 @@ reset all settings.
   between two people, a loaded game, or Solrac at full strength) it assumes a club
   player's, and says so. Solrac's levels use Lichess's rapid ratings: a Chess.com or FIDE
   rating is usually lower than the same player's Lichess rating, so you may want to add a
-  little.
+  little. Your rating also sets **how Solrac explains**, in
+  [Explain](learning.md#explain), the [coach's](playing.md#a-coached-game) hints and warnings,
+  and the chat: below 1000 it explains each tactic it names and shows short lines, from 1000 it
+  explains only the rarer tactics, from 1600 it explains none and adds the evaluation in pawns,
+  and from 2000 it gives the evaluation in pawns alone. It is also the level Solrac suggests
+  when you play a position out ([Play this out](learning.md#play-this-out), thematic starts).
+- **Lichess username**: your name on Lichess, if you play there. With it, **Import from
+  Lichess** in the Games window brings in your last public games (see
+  [Your games from Lichess](games.md#sites)). Only the username is sent: no password, and
+  nothing else of yours. A username is letters, digits, `_` and `-`, with no spaces; while
+  what you type isn't one, a line under the field says so, and it isn't kept.
 
 ## Game {#game}
 
@@ -649,7 +659,8 @@ How Solrac explains things in the chat and on the board.
 
 - **Detail**: **Short** (the point in a sentence, with one short line shown on the board),
   **Normal** (a few sentences and a line or two, the choice to start) or **Verbose**
-  (everything).
+  (everything). Your rating ([Profile](#profile)) sets the words: which tactics are explained,
+  and evaluations in words or pawns.
 - **Pace**: **Standard**, **Relaxed** or **Slow**: how long Solrac pauses between sentences and
   after each move it shows on the board. The voice itself doesn't speak any slower.
 

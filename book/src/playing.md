@@ -45,6 +45,17 @@ games**:
   stronger one. The figure beside a slider is the rating Solrac plays at, or **Full** at full
   strength. Against you, it is **Strength against you**, under it in the same page (see
   Strength, below).
+- **Start from**, for a game you play against Solrac: **The usual position**, or a thematic
+  start to practise: a rook ending a pawn up, two rook-and-pawn against rook endings (building
+  a bridge, and the defence with the king in front), opposite-coloured bishops a pawn up, and
+  king and pawn against king. White moves first in each and has any extra material; choose
+  **Black** to practise the defence. Choosing one sets Solrac's strength against you to the
+  level nearest your rating (Settings → Profile), or the strength you last played against;
+  change it after if you like. It holds for this session's new games, and Solrac starts with
+  the usual position again next time. A game from a thematic start is never rated. The
+  positions were set up for Solrac; the list doesn't say who wins them.
+- **Coach**: **Coach me in my games against Solrac**, for a game you play against Solrac (see
+  [A coached game](#a-coached-game) below). It is off to start with, and Solrac remembers it.
 
 Choose them before you start: Solrac keeps them until you change them, even after you quit.
 The clock stands on the side **Settings → Scene → Clock** says.
@@ -179,6 +190,50 @@ such as "Full strength" or "1.00 s per move".
   says "Your move (Solrac is pondering)". At its lower levels, below about 1600, it doesn't ponder.
 - If Solrac stops with an engine error, the status line says so and a **Restart Solrac** button
   appears under it. Press it: the game carries on.
+
+## A coached game
+
+Turn on **Coach** under **Settings → Game → New games** to be coached in your games against
+Solrac. A game without it is as it always was: Solrac gives no hints on your turn. On a Mac,
+Windows or Linux computer the coach uses a second Solrac engine of its own, so the one you play
+against is never disturbed. It needs no network and spends no chat tokens: everything it says
+is made from that engine's quick look and the board, with no language model.
+
+On an iPad or an iPhone, which have room for one engine, the coach uses the one you play
+against, while it isn't playing: on your turn, and in the moment after your move before Solrac
+answers. So in a coached game there Solrac doesn't think on your time (it does in other games),
+and it starts thinking about its reply only once the coach has looked at your move.
+
+A **Coach** card stands at the top right of the board while the game is played. You can move it.
+
+- **Hint** (or the **H** key) on your turn helps a step at a time. The first press gives the
+  idea ("There is a fork.", "Your bishop on c4 is under attack.", "Your opponent threatens
+  mate."), the second the piece to move, marked in red on the board ("Move your knight on
+  f3."), and the third the move itself ("Play Nxe5."). The card counts the hints you take, and
+  the saved game records them in a `SolracHints` tag.
+- **A warning before a mistake.** After you move, the coach takes a quick look before Solrac
+  answers. If the move loses a good deal more than the best move would, the card says why in
+  one sentence ("That leaves your knight on f6 undefended.") and offers **Think again**, which
+  takes the move back, and **Play it**, which lets it stand. How much counts depends on your
+  rating (Settings → Profile, or else the level you play): at 1400 or so a mistake is warned of,
+  at 1900 and up only a blunder. Solrac's own moves are never warned of.
+- **Words for your rating.** A hint or a warning that names a tactic explains it in a sentence
+  when your rating suggests you may not know the word: a fork below 1000, a skewer or a
+  discovered attack below 1600 ("There is a fork. A fork is one piece attacking two at once:
+  only one can be saved.").
+- **The clock.** No one's clock runs while the coach looks or a warning shows. Think again gives
+  you back the time you had when you moved, so the time you spent thinking stays spent.
+- **Remarks.** Now and then, after your move, the card says something short: "Well found: that
+  was the only good move.", "There was a stronger move: Rxf7.", or that a piece of yours is still
+  under attack. At most one every four of your moves. When Solrac reads its replies aloud, it
+  reads these too, with captions.
+- **Not rated.** A coached game never counts towards your estimated rating. It is kept with the
+  others, marked as coached.
+
+The coach's look is quick and shallow, so it can miss a deep idea. **Review** after the game is
+the judge. A game you carry on after quitting Solrac is still coached; a game you load and play
+on from is not. A game you start with [**Play this out**](learning.md#play-this-out) or from a
+thematic start is coached when the Coach switch is on.
 
 ## Pausing a game
 

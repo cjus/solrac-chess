@@ -119,15 +119,20 @@ renewal. Download opens the download page; Solrac never replaces itself.
 Solrac for iPad is for playing and learning with Solrac. Everything you do while playing a game is
 there: all four kinds of game and every time control, the coaching chat with Talk and
 Hands-free, the starter set of chess puzzles, Review, and every chess set, environment and room
-paint. Some of the deep study tools are only in Solrac for Mac, Windows and Linux, the full study
-workstation:
+paint. So is the coach without tokens: a [coached game](playing.md#a-coached-game),
+[**Explain**](learning.md#explain) in the inspector's Moves tab with **Retry** and **Play this
+out**, [**Insights**](insights.md) (when you ask), and importing your own games from Lichess
+(see [Your games from Lichess](games.md#sites)). These use the iPad's one Solrac engine, the one you play, while no
+game needs it, and say why when they have to wait. Some of the deep study tools are only in
+Solrac for Mac, Windows and Linux, the full study workstation:
 
 - **Engine Mind** and the **Opening Explorer**'s games (the opening's name shows in the
   Opening, at the top of the inspector's Moves tab).
 - **Puzzle packs** beyond the starter set.
 - **Editing a game in Analyse**: comments, symbols and variations. On an iPad, **Replay** steps
   through a finished game and shows a review's marks and better lines.
-- **Importing PGN files.** Copying and sharing a game's PGN or FEN works on both.
+- **Importing PGN files.** Copying and sharing a game's PGN or FEN works on both, and so does
+  importing your games from Lichess.
 - **Playing on another computer**, and the Backups window.
 
 To see what Solrac for Mac, Windows and Linux adds, visit solrac-chess.com.
@@ -210,6 +215,14 @@ again, and **Settings → Avatar** has **Download** when you want it. See
 The first time you start Solrac it asks whether to set up chess puzzles, a one-time download of
 4 MB. See [Chess puzzles](puzzles.md) for what they are, how they are set up and how to solve
 them.
+
+## Today {#today}
+
+Once a day, after the welcome and Solrac's questions, **Today** may open with up to four things
+to do, made from your own games and puzzles: your mistakes due to retry, puzzles on what you
+miss most, a game against Solrac at your level, and your last game to review. Each is one
+click; **Done** closes it, and **Game → Today** opens it again. It uses no language model and
+no tokens. See [Today](today.md).
 
 ## Where to look things up
 

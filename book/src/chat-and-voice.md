@@ -71,10 +71,33 @@ kept. The chat can also have a window of its own (see below).
 - To make a point without moves ("the knight eyes d5", "f7 is weak"), it **puts still arrows
   and rings on the board**, green, red, yellow or blue, on the position the board shows. They
   stay until the next move, your next message, a step in the move list, or Esc.
-- During a game it gives ideas, not moves, and nothing on your turn from the engine.
+- During a game it gives ideas, not moves, and nothing on your turn from the engine. That holds
+  in a coached game too: there the Coach card's **Hint** gives the piece and the move when you
+  ask it (see [A coached game](playing.md#a-coached-game)).
 - During a chess puzzle it gives the puzzle's own hint when you ask (the piece to move, as
   **Hint** does), and never the solution: it shows no lines and doesn't analyse the puzzle.
 - It can switch between the 3D board and the 2D board.
+
+## What the coach knows of you {#knows}
+
+Each new game starts a new conversation, but the coach can still look up what Solrac knows of
+you, when you ask about your habits, your progress or what to work on ("what do I keep getting
+wrong?"). It is a short note, built on this computer from your games and puzzles at the moment
+it is asked, never from an earlier note:
+
+- your rating band, and where the rating comes from (**Settings → Profile**, or the level you
+  play against);
+- the mistakes you make most, as rates from [Insights](insights.md) ("forks missed: 7 of 19
+  chances"), only once Insights has enough games and chances to say; before that, "not yet
+  known";
+- how many of your own mistakes are due for practice, and the idea they miss most;
+- your last few games: the result, the opponent, where and when.
+
+Each part says the date it is from, and the coach is told not to guess what the note doesn't
+say. It is sent to the chat's language model only when the coach asks for it while you are
+using the chat, along with the rest of your message, as
+[What it costs and what is sent](#what-it-costs-and-what-is-sent) says; nothing else of your
+games leaves the computer. The same facts make [Today](today.md), which uses no model at all.
 
 ## Chat history
 
@@ -106,8 +129,9 @@ The chat is answered by a language model reached through PNXStudios' service, pa
 **tokens**, so there is no key to set up. It works with a licence seat on this machine or with a
 signed-in account. If you run out, the chat tells you so. What is sent to get a reply is what
 you type or say (as text) and the position and analysis the question needs, through PNX Studios'
-server to OpenRouter and the company whose language model answers. Your voice itself, your games
-library and your settings stay on your computer.
+server to OpenRouter and the company whose language model answers, and, when the coach looks it
+up, the short note on [what Solrac knows of you](#knows). Your voice itself, your games library
+and your settings stay on your computer.
 
 To use your own account with an AI company, or a model on your own computer, instead, see
 [Using your own AI](own-ai.md).
@@ -162,6 +186,10 @@ Under **Settings → Avatar → Explanation**, **Detail** chooses how much Solra
 many moves it plays on the board: **Short** is the point in a sentence with one short line of a
 few moves, **Normal** (the default) a few sentences with a line or two, and **Verbose**
 everything, with up to four lines of a dozen moves. The change applies from your next message.
+
+Your rating (**Settings → Profile**, or the level you play against) sets how it says it: each
+message tells the coach your rating and whether to explain tactics such as a fork or a skewer,
+and whether to give evaluations in words or in pawns.
 
 **Pace** (Standard, Relaxed or Slow; Relaxed is the default) sets how long Solrac pauses
 between sentences and after each move it plays on the board, so you can take in what was said

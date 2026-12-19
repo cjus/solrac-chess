@@ -82,3 +82,20 @@ When you finish, the card says whether it was a clean solve, and offers **Next p
 same theme and difficulty), **Try again** (the same puzzle) or **Back to picker**. The picker keeps how many you solved and how
 many days in a row you solved one. A puzzle solved after a wrong move, or with the solution shown,
 doesn't count as solved.
+
+## My mistakes {#my-mistakes}
+
+**My mistakes** in the picker practises positions from your own games: each place where a
+review found a mistake or a blunder of yours (see
+[Retry a mistake](learning.md#retry-a-mistake)). It says how many are due today; **Practise**
+plays them, the ones that fit your rating first (a weaker player gets the larger,
+easier-to-see losses first, a stronger one the subtler). Solved without a wrong move or a hint,
+a position comes back the next day, then after 3, 7, 14, 30 and 60 days as you keep solving it;
+a miss, a hint or the answer shown brings it back the next day. Only the first try of a day
+counts toward its schedule. Any move near the best solves it, not only the review's (see
+[Retry a mistake](learning.md#retry-a-mistake)). **Next mistake** goes on, and **Skip** leaves
+one for later. When the due ones are done, Solrac goes on to puzzles of the idea your mistakes
+miss most (a fork, say) at your level, if it has enough of them.
+
+It reads your mistakes from your reviewed games each time the picker opens, and spends no
+tokens.
