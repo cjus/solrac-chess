@@ -127,7 +127,7 @@ not the one you play, so it spends **no tokens** and works offline. On an iPad o
 which have room for one engine, Explain is in the inspector's **Moves** tab and uses the engine
 you play, which is free whenever no game is being played. While a review or something else has
 that engine, Explain says "Explain waits:" and why, and carries on by itself when it is free. A
-move it has already explained comes back at once. **Ask the coach** sends the chat a question
+move it has already explained comes back at once. **Ask Solrac** sends the chat a question
 about the same move, which, like any message, spends tokens and asks you to agree first the
 first time.
 
