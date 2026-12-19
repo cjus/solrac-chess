@@ -154,8 +154,9 @@ says there is more below, as it does on every list in Solrac that scrolls, on a 
 
 To make the inspector wider, drag the short bar on its left edge toward the board; drag it back
 to narrow it. The board and the chat bar make room. It never gets narrower than its buttons
-need, nor so wide that the board has to move above it, and it stays as you leave it until
-Solrac quits.
+need, nor so wide that the board has to move above it, and it stays as you leave it: Solrac
+keeps the width for next time, and in a smaller window or at a larger Text size it is held
+between those limits. Drag it all the way back to go to the narrowest.
 
 To see only the board, touch and hold an empty square, or anywhere round the board, until the
 ring round your finger fills: the menus, the inspector and the chat slide away together.
