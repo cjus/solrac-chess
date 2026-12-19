@@ -32,8 +32,10 @@ Its page scrolls (with a finger, or two fingers on a trackpad), and a small arro
 right corner shows while there is more below. Dragging the bar along its top moves it anywhere.
 It shows the list of pages first: tap one to open it, and **‹ Settings** to go back to the list.
 An open page's name is in the middle of the row along the sheet's top, between **‹ Settings**
-and **Done**, and its **?** is a round button at the page's upper right. **Done** (or Esc on a
-keyboard) puts it away. The sheet never dims the board, so you can see your changes as you make
+and **Done**, and its **?** is a round button at the page's upper right. On a page, **Done**
+goes back to the list, as **‹ Settings** does, so you can change one option after another; on
+the list, **Done** (or Esc on a keyboard) puts Settings away. The **?** opens Help, and closing
+Help brings Settings back on the same page. The sheet never dims the board, so you can see your changes as you make
 them, and two fingers on the board beside it zoom and turn the board as they always do, to
 look closer.
 

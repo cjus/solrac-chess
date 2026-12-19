@@ -25,6 +25,9 @@ The page is laid out like a shop. The tabs (**All**, **Sets**, **Boards**, **Tab
 for each kind, one row of cards with **See all** at its end; the other tabs show every card of
 theirs (on **Sounds**, the room's and the outside's under their own headings).
 
+The tabs are underlined names over a thin rule, as Scene's are, and they stay at the top of the
+page while the cards under them scroll. On an iPad they are one row to swipe along.
+
 Every add-on is a card: its picture, the item alone on white (a set's pieces close up, a board
 without its pieces, a table whole, a clock alone, a floor from above, a sound as the thing you hear), its name, its size or
 where it stands, and its button. An item that is also sold in a pack, such as **Megapack I**,
