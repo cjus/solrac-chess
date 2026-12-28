@@ -3,7 +3,7 @@
 **Downloads, features and news: [solrac-chess.com](https://solrac-chess.com)**
 
 Solrac is an AI chess coach you talk to, hands free, on a photorealistic 3D board. It's
-coming to the Mac first, then Windows and Linux.
+coming first to Windows and Mac, then to Apple iPadOS and Linux.
 
 [![Solrac, a white ceramic robot with glowing cyan eyes, cyan-lit ear units and glowing liquid in the tubes of its neck, against a dark slate backdrop](images/solrac.jpg)](https://solrac-chess.com)
 
